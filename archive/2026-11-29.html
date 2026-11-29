@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">31</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">3</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">7</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">5</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-11-29 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Sun Nov 29 2026 &middot; 31 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;gemini&quot;, &quot;automation&quot;, &quot;macos&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1260774#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[Google] 拿鞭子狠狠抽 Gemini.app</a></div>
+      <div class="item-title-zh">给Gemini.app装上鞭子</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gemini · automation · macos</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author developed a tool using Swift and macOS Accessibility API to automate Gemini.app tasks, bypassing limitations like step caps and manual approval. The tool is available on GitHub to improve agent-like productivity.</p>
+      <p class="summary-zh">作者利用Swift和macOS辅助功能API开发了一个工具，为Gemini.app添加“鞭子”，通过自动化处理手动审批和步数限制来提升效率。该工具已开源，旨在提升AI代理的生产力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;google&quot;, &quot;gemini&quot;, &quot;account&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://twitter.com/complex_maths/status/2126864616538165581" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google account banned due to Gemini usage</a></div>
+      <div class="item-title-zh">因使用Gemini导致谷歌账户被封禁</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · gemini · account</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A discussion on Hacker News regarding users facing account bans linked to their interactions with Google’s Gemini AI. The community shares experiences and possible reasons for the strict flagging.</p>
+      <p class="summary-zh">Hacker News上的讨论，关于用户因与谷歌Gemini AI的互动而面临账户被封禁的问题。社区成员分享了各自的经历以及被严格标记的可能原因。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;google&quot;, &quot;api&quot;, &quot;quota&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a></div>
+      <div class="item-title-zh">谷歌Antigravity ACP使用“自定义代理”消耗4倍配额</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · api · quota</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Technical discussion regarding efficiency issues in Google&#x27;s ACP system when using custom agents, leading to high token consumption. Users are analyzing the underlying cause of this quota discrepancy.</p>
+      <p class="summary-zh">关于谷歌ACP系统在使用自定义代理时效率问题的技术讨论，导致了Token消耗过高。用户正在分析这种配额差异的根本原因。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="TECH" data-tags="[&quot;ssh&quot;, &quot;bt&quot;, &quot;tools&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1260773#reply3" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 宝塔推出了全新 SSH 客户端，想听听大家的建议</a></div>
+      <div class="item-title-zh">宝塔推出全新SSH客户端，寻求社区建议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ssh · bt · tools</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">BT (Baota) has released an AI-integrated SSH terminal that consolidates SSH, SFTP, and local terminal management into one workspace. The company is seeking user feedback to refine features like AI troubleshooting and session management.</p>
+      <p class="summary-zh">宝塔推出了集成AI的SSH终端，将SSH、SFTP和本地终端整合在一个工作区。公司目前正寻求用户反馈，以改进AI排障和会话管理等功能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;shopping&quot;, &quot;deals&quot;, &quot;holiday&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best Cyber Monday deals you can already shop</a></div>
+      <div class="item-title-zh">现在即可参与的黑色星期五与网络星期一最佳折扣</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">shopping · deals · holiday</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Retailers are offering significant discounts ahead of Cyber Monday, providing one last opportunity to save on holiday goods. The article tracks the best deals on popular tech gear and household items.</p>
+      <p class="summary-zh">零售商在网络星期一前提供大幅折扣，为假日购物提供了最后一次省钱机会。文章追踪了流行科技产品和家居用品的最佳优惠。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;games&quot;, &quot;indie&quot;, &quot;development&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1260772#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 跟风做了一款无脑上头但很考验反应的小游戏：无限堆叠</a></div>
+      <div class="item-title-zh">分享创造：一款令人上头的反应小游戏——无限堆叠</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">games · indie · development</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer has created a minimalist, reaction-based stack game called &#x27;Infinite Stacking&#x27; available on WeChat and TapTap. It leverages the current hype around AI-assisted game development to provide a simple, addictive experience.</p>
+      <p class="summary-zh">开发者制作了一款名为“无限堆叠”的极简反应类小游戏，已在微信小程序和TapTap上线。利用当下AI辅助游戏开发的趋势，提供简单而上头的游戏体验。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;chrome&quot;, &quot;extension&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1260770#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 做了个 Chrome 扩展：给标签页音频加实时双语字幕（中日韩英可在本地识别）</a></div>
+      <div class="item-title-zh">开发了一个Chrome扩展：为浏览器标签页提供实时双语字幕</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">chrome · extension · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The developer introduced Lingather Live, a Chrome extension that generates real-time bilingual subtitles for browser-based audio. It supports various Asian languages locally without uploading private audio data.</p>
+      <p class="summary-zh">开发者介绍了Lingather Live，这是一个为浏览器音频提供实时双语字幕的Chrome扩展。它支持多种亚洲语言的本地识别，无需上传私密音频数据。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;smart-home&quot;, &quot;deals&quot;, &quot;iot&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best Cyber Monday deals on our favorite smart home gear</a></div>
+      <div class="item-title-zh">智能家居领域的最佳网络星期一优惠</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">smart-home · deals · iot</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article highlights continuing smart home discounts for Cyber Monday, focusing on robot vacuums and other connected devices. It suggests that this is the optimal time to upgrade home automation setups.</p>
+      <p class="summary-zh">文章汇总了网络星期一期间持续进行的智能家居优惠，重点关注扫地机器人等智能设备。建议此时是升级家庭自动化系统的最佳时机。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;coffee&quot;, &quot;gear&quot;, &quot;deals&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">The tech blogger’s portable espresso grinder of choice is on sale</a></div>
+      <div class="item-title-zh">科技博主首选的便携式浓缩咖啡磨豆机正在打折</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">coffee · gear · deals</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A tech blogger recommends a specific travel espresso grinder, currently on sale, as a practical solution for caffeine needs during tech events. It highlights the shift from bulky machines to high-quality portable gear.</p>
+      <p class="summary-zh">一位科技博主推荐了一款正在促销的便携式浓缩咖啡磨豆机，作为科技活动期间咖啡需求的实用解决方案。强调了从笨重设备向高质量便携装备的转变。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;gta6&quot;, &quot;gaming&quot;, &quot;culture&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests" target="_blank" rel="noopener" onclick="event.stopPropagation()">GTA VI’s Instagram clone is a time waster that’s worth your time</a></div>
+      <div class="item-title-zh">GTA VI的Instagram克隆版是一个值得消磨时间的好东西</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gta6 · gaming · culture</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article reviews an Instagram-like social media feature within GTA VI, noting how it serves as an engaging and immersive time-waster. It highlights the game&#x27;s attention to detail in simulating modern internet culture.</p>
+      <p class="summary-zh">文章评价了《GTA VI》中类似Instagram的社交媒体功能，指出它是一个引人入胜的沉浸式消遣工具。强调了游戏在模拟现代互联网文化方面的细节处理。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;security&quot;, &quot;2fa&quot;, &quot;privacy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Your family should have a shared two-factor authentication code</a></div>
+      <div class="item-title-zh">你的家庭应该拥有一个共享的双重身份验证代码</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">security · 2fa · privacy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A suggestion on Hacker News advocates for families to manage shared 2FA codes for joint accounts to improve security and access. The discussion covers practical implementation and safety trade-offs.</p>
+      <p class="summary-zh">Hacker News的一则建议提倡家庭应为联合账户管理共享的2FA代码，以提高安全性和访问便利性。讨论涵盖了实际实施方案及安全取舍。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="FINA" data-tags="[&quot;guggenheim&quot;, &quot;fund&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4972852-guggenheim-ultra-short-duration-fund-q3-2026-commentary?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Guggenheim Ultra Short Duration Fund Q3 2026 Commentary</a></div>
+      <div class="item-title-zh">古根海姆超短期久期基金2026年第三季度评论</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">guggenheim · fund · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This report provides an analysis of the Guggenheim Ultra Short Duration Fund&#x27;s performance for Q3 2026. It offers insights into the fund&#x27;s strategy and market outlook for investors.</p>
+      <p class="summary-zh">本报告分析了古根海姆超短期久期基金2026年第三季度的表现。它为投资者提供了基金策略和市场展望的见解。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;investment&quot;, &quot;stocks&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4972851-8-barrons-big-better-bets-than-t-bills-outclass-15-safer-november-dividogs?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">8 Barron&#x27;s Big Better Bets (Than T-Bills) Outclass 15 &#x27;Safer&#x27; November DiviDogs</a></div>
+      <div class="item-title-zh">8个比国库券更优的投资选择，胜过15只“安全”的11月高股息股</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">investment · stocks · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article compares various investment alternatives to T-Bills, highlighting eight options that outperformed safer dividend-paying stocks in November. It aims to guide investors seeking better returns in the current market.</p>
+      <p class="summary-zh">文章对比了国库券的各种替代投资方案，重点介绍了8个在11月表现优于所谓“安全”高股息股的选择。旨在引导寻求更好收益的投资者。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;retirement&quot;, &quot;finance&quot;, &quot;personal-finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?</a></div>
+      <div class="item-title-zh">66岁护士仅存500美元面临退休，谁之过？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · finance · personal-finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A 66-year-old nurse faces a retirement crisis with minimal savings, prompting a discussion on personal financial responsibility. The article highlights that retirement is a state of financial readiness rather than a specific age.</p>
+      <p class="summary-zh">一名66岁的护士仅存500美元，面临退休危机，引发了关于个人财务责任的讨论。文章强调退休是一种财务就绪状态，而非特定的年龄。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;bonds&quot;, &quot;fund&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4972850-nationwide-loomis-short-term-bond-fund-q3-2026-commentary?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nationwide Loomis Short Term Bond Fund Q3 2026 Commentary</a></div>
+      <div class="item-title-zh">全国洛米斯短期债券基金2026年第三季度评论</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bonds · fund · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This commentary outlines the Q3 2026 performance and strategic positioning of the Nationwide Loomis Short Term Bond Fund. It serves as a resource for investors monitoring their fixed-income portfolios.</p>
+      <p class="summary-zh">本评论概述了全国洛米斯短期债券基金2026年第三季度的表现及战略定位。它是投资者监控固定收益投资组合的参考资料。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;energy&quot;, &quot;mergers&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4971976-birchcliff-energy-still-attractive-as-ma-in-canada-heating-up?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Birchcliff Energy: Still Attractive As M&amp;A In Canada Is Heating Up</a></div>
+      <div class="item-title-zh">Birchcliff Energy：加拿大并购市场升温下依然具有吸引力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">energy · mergers · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">As M&amp;A activity increases in Canada, Birchcliff Energy remains a compelling investment opportunity. The article analyzes why the company holds value in the current market environment.</p>
+      <p class="summary-zh">随着加拿大并购活动的增加，Birchcliff Energy依然是一个具有吸引力的投资机会。文章分析了该公司在当前市场环境下保持价值的原因。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;fund&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4972849-timessquare-international-small-cap-strategy-q3-2026-commentary?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">TimesSquare International Small Cap Strategy Q3 2026 Commentary</a></div>
+      <div class="item-title-zh">时代广场国际小盘股策略2026年第三季度评论</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · fund · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This review details the performance and portfolio strategy of the TimesSquare International Small Cap fund for Q3 2026. It provides investors with a summary of the fund&#x27;s international market focus.</p>
+      <p class="summary-zh">本评论详细介绍了时代广场国际小盘股基金2026年第三季度的表现和投资组合策略。为投资者提供了基金国际市场侧重点的总结。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;relationships&quot;, &quot;family&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?</a></div>
+      <div class="item-title-zh">丈夫瞒着我每月给前妻汇款1500美元，这算隐瞒真相吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · relationships · family</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A woman discovers her husband has been secretly sending money to his ex-wife after she lost her job, despite their own significant savings. The piece discusses trust and honesty in financial management within a marriage.</p>
+      <p class="summary-zh">一位女性发现丈夫在对方失业后，瞒着自己每月向前妻汇款1500美元，尽管他们自己存款丰厚。文章讨论了婚姻中财务管理方面的信任与诚实问题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;singapore&quot;, &quot;payroll&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1260771#reply2" target="_blank" rel="noopener" onclick="event.stopPropagation()">[酷工作] 咨询下，新加坡雇主发工资，通过什么比较好</a></div>
+      <div class="item-title-zh">咨询：新加坡雇主发工资，通过什么渠道比较好？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">singapore · payroll · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This post asks for community recommendations on the best payment methods for receiving salaries from Singaporean employers. Users discuss various financial tools and platforms for cross-border payroll.</p>
+      <p class="summary-zh">该帖子寻求社区推荐，询问从新加坡雇主处收取工资的最佳方式。用户讨论了各种用于跨境工资发放的金融工具和平台。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;crispr&quot;, &quot;science&quot;, &quot;genetics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">CRISPR is now being used to control genes, not just edit them</a></div>
+      <div class="item-title-zh">CRISPR现在被用于控制基因，而不仅仅是编辑基因</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">crispr · science · genetics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New research shows CRISPR being adapted to regulate gene activity rather than just modifying DNA sequences. This advancement could lead to more precise and powerful medical treatments.</p>
+      <p class="summary-zh">新研究表明，CRISPR正被用于调节基因活动，而不仅仅是修改DNA序列。这一进展可能带来更精确和有效的医疗手段。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;cancer&quot;, &quot;science&quot;, &quot;medicine&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Vagus nerve stimulation slows growth and spread of pancreatic cancer</a></div>
+      <div class="item-title-zh">迷走神经刺激减缓胰腺癌的生长和扩散</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cancer · science · medicine</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A study reveals that stimulating the vagus nerve via an electrical implant can slow pancreatic cancer growth. This treatment approach aims to make tumors more receptive to immunotherapy.</p>
+      <p class="summary-zh">一项研究表明，通过电子植入物刺激迷走神经可以减缓胰腺癌的生长。这种治疗方法旨在提高肿瘤对免疫疗法的敏感度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;mit&quot;, &quot;innovation&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Download: Innovators Under 35 nominations are open, and a bionic window into the mind</a></div>
+      <div class="item-title-zh">《下载》：35岁以下创新者提名开启，以及大脑的仿生窗口</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mit · innovation · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The MIT Technology Review newsletter announces the opening of nominations for its Innovators Under 35 list for 2027. It also features research on bionic interfaces for mind-reading technologies.</p>
+      <p class="summary-zh">MIT科技评论通讯宣布2027年“35岁以下创新者”评选提名开启。同时介绍了关于思维读取技术的仿生界面研究。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;mit&quot;, &quot;awards&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Our 2027 Innovators Under 35 competition is now open</a></div>
+      <div class="item-title-zh">2027年“35岁以下创新者”大赛正式开启</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mit · awards · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MIT Technology Review is now accepting nominations for its annual Innovators Under 35 competition. The program identifies the world&#x27;s most promising young scientists and entrepreneurs.</p>
+      <p class="summary-zh">MIT科技评论现已开始接受2027年度“35岁以下创新者”大赛的提名。该项目旨在评选全球最具潜力的年轻科学家和企业家。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;prosthetics&quot;, &quot;science&quot;, &quot;neuroscience&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/" target="_blank" rel="noopener" onclick="event.stopPropagation()">How cutting-edge prosthetics can help probe the human mind</a></div>
+      <div class="item-title-zh">前沿假肢如何帮助探索人类思维</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">prosthetics · science · neuroscience</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article explores how advanced prosthetic technology is not only restoring function but also offering insights into human cognitive processes. It highlights the stories of individuals using these tools to navigate their lives.</p>
+      <p class="summary-zh">文章探讨了先进的假肢技术如何不仅能恢复功能，还能提供有关人类认知过程的见解。重点介绍了人们如何利用这些工具来重新掌控生活。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;history&quot;, &quot;science&quot;, &quot;chemistry&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">New Scientist Book Club: How urine changed the course of human history</a></div>
+      <div class="item-title-zh">New Scientist读书俱乐部：尿液如何改变人类历史进程</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">history · science · chemistry</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article discusses &#x27;The Age of Alchemy&#x27; by Kit Chapman, focusing on the historical importance of urine in scientific and alchemical discoveries. It highlights the transformative role of obscure materials in history.</p>
+      <p class="summary-zh">文章讨论了基特·查普曼的《炼金时代》，重点介绍了尿液在科学和炼金术发现中的历史重要性。突出了冷门材料在历史上所起的变革性作用。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;history&quot;, &quot;science&quot;, &quot;books&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601043-read-an-extract-from-the-age-of-alchemy-by-kit-chapman/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Read an extract from The Age of Alchemy by Kit Chapman</a></div>
+      <div class="item-title-zh">阅读《炼金时代》摘录：人类历史上最古老的炼金术书</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">history · science · books</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An excerpt from Kit Chapman’s award-winning book reveals the rediscovery of the Leiden Papyrus X. It provides a fascinating glimpse into ancient chemical practices and early scientific records.</p>
+      <p class="summary-zh">基特·查普曼获奖书籍的摘录揭示了莱顿纸莎草X卷的再发现。为古代化学实践和早期科学记录提供了引人入胜的视角。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;politics&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Israeli leadership rivals discuss differences but no more talks planned, reports say</a></div>
+      <div class="item-title-zh">报道称以色列领导人就分歧进行讨论，但暂无进一步会谈计划</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · politics · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot have discussed their significant political differences. Despite the dialogue, no further meetings have been scheduled at this time.</p>
+      <p class="summary-zh">看守总理内塔尼亚胡与反对派领袖艾森科特就双方重大分歧进行了讨论。尽管进行了对话，但目前尚未计划进行后续会谈。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;switzerland&quot;, &quot;politics&quot;, &quot;arms&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Switzerland votes to ease strict arms export rules</a></div>
+      <div class="item-title-zh">瑞士投票放宽严格的武器出口规则</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">switzerland · politics · arms</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Switzerland has voted to allow arms exports to 36 Western nations even if they are involved in conflicts. Critics express concern that this policy shift may compromise the country’s long-standing tradition of neutrality.</p>
+      <p class="summary-zh">瑞士投票决定允许向36个西方国家出口武器，即便这些国家处于冲突之中。批评者担心这一政策转变可能会损害该国长期以来的中立传统。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;taiwan&quot;, &quot;politics&quot;, &quot;elections&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Taiwan&#x27;s opposition fends off Beijing critic to hold Taipei mayoralty</a></div>
+      <div class="item-title-zh">台湾反对党击败北京批评者，保住台北市长职位</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">taiwan · politics · elections</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The opposition party in Taiwan has successfully retained the Taipei mayoralty despite pressure from the ruling DPP. The results provide insight into the current political landscape and voter sentiment.</p>
+      <p class="summary-zh">台湾反对党在台北市长选举中成功胜出，尽管面临执政党民进党的压力。选举结果为理解当前的政治格局和选民情绪提供了见解。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;earthquake&quot;, &quot;la&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks</a></div>
+      <div class="item-title-zh">洛杉矶遭受5.0级地震及多次余震袭击</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">earthquake · la · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A magnitude 5.0 earthquake struck Los Angeles, causing damage to infrastructure like LAX airport and local businesses. Authorities are currently assessing the extent of the impacts across the region.</p>
+      <p class="summary-zh">洛杉矶发生5.0级地震，对洛杉矶国际机场和当地企业等基础设施造成了破坏。当局目前正在评估整个地区受影响的程度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;justice&quot;, &quot;politics&quot;, &quot;history&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">&#x27;They just kept killing&#x27;: Ex-president&#x27;s murder trial to re-open memories of violent drug war</a></div>
+      <div class="item-title-zh">“他们一直杀人”：前总统谋杀案审判重新揭开暴力禁毒战争的记忆</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 16h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">justice · politics · history</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The murder trial of a former president brings back traumatic memories of a violent anti-drug campaign. It provides a platform for victims&#x27; families to seek accountability for past state-sanctioned violence.</p>
+      <p class="summary-zh">一位前总统的谋杀案审判重新唤起了暴力禁毒战争的创伤记忆。该审判为受害者家属寻求过去国家制裁暴力行为的问责提供了平台。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+<a class="archive-date" href="/archive/2026-11-16.html">2026-11-16</a>
+<a class="archive-date" href="/archive/2026-11-15.html">2026-11-15</a>
+<a class="archive-date" href="/archive/2026-11-14.html">2026-11-14</a>
+<a class="archive-date" href="/archive/2026-11-13.html">2026-11-13</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">31 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">15:57 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+<a class="archive-date" href="/archive/2026-11-16.html">2026-11-16</a>
+<a class="archive-date" href="/archive/2026-11-15.html">2026-11-15</a>
+<a class="archive-date" href="/archive/2026-11-14.html">2026-11-14</a>
+<a class="archive-date" href="/archive/2026-11-13.html">2026-11-13</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-11-29';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
