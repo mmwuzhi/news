@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">34</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">6</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">7</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-11-30 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Mon Nov 30 2026 &middot; 34 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;github&quot;, &quot;copilot&quot;, &quot;coding&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener" onclick="event.stopPropagation()">More agents, fewer blind spots: Inside GitHub Copilot code review</a></div>
+      <div class="item-title-zh">更多智能体，更少盲点：深入探讨 GitHub Copilot 代码审查</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">GitHub Blog &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">github · copilot · coding</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">GitHub Copilot&#x27;s code review system now utilizes multiple autonomous agents to improve bug detection. This collaborative approach significantly reduces false positives and provides more comprehensive analysis for developers.</p>
+      <p class="summary-zh">GitHub Copilot的代码审查系统现在利用多个自主智能体来改进错误检测。这种协作方法显着减少了误报，并为开发者提供了更全面的分析。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;claude&quot;, &quot;ai&quot;, &quot;policy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261102#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[Claude] 有人问 Claude 是否 会根据对话内容封号？ 他的使用政策其实已经回答了</a></div>
+      <div class="item-title-zh">Claude：使用政策回答了关于“是否会封号”的问题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">claude · ai · policy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Anthropic has updated its usage policy to specifically address prohibited behaviors like persistent abuse of the AI model. Users are advised to review these terms to understand account safety regulations.</p>
+      <p class="summary-zh">Anthropic更新了其使用政策，特别针对长期虐待AI模型等违规行为进行了说明。建议用户查阅这些条款，以了解账号安全规定。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;llm&quot;, &quot;gemini&quot;, &quot;programming&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener" onclick="event.stopPropagation()">I built an LLM where Gemini 4 wrote the initial weights as code</a></div>
+      <div class="item-title-zh">我构建了一个由 Gemini 4 编写初始权重的 LLM</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">llm · gemini · programming</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer successfully built a Large Language Model where the initial weights were entirely generated as code by Gemini 4. This experiment pushes the boundaries of AI-generated software architectures.</p>
+      <p class="summary-zh">一名开发者成功构建了一个大语言模型，其初始权重完全由Gemini 4编写的代码生成。这一实验突破了AI生成软件架构的界限。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;robotics&quot;, &quot;ai&quot;, &quot;zurich&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Greater Zurich: A frontier lab for physical AI</a></div>
+      <div class="item-title-zh">苏黎世：物理人工智能的前沿实验室</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">robotics · ai · zurich</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Enact Intelligence, a Zurich-based startup, is pioneering &#x27;physical AI&#x27; by giving robots a sense of touch. Backed by industry heavyweights, they aim to solve complex manipulation tasks in robotics.</p>
+      <p class="summary-zh">苏黎世初创公司Enact Intelligence正通过赋予机器人触觉来开拓“物理AI”领域。在行业重量级人物的支持下，他们致力于解决机器人复杂的操纵任务。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;science&quot;, &quot;future&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI learns from us. How can we learn from AI?</a></div>
+      <div class="item-title-zh">AI 向我们学习，我们如何从 AI 中学习？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · science · future</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The upcoming book &#x27;The Prediction Revolution&#x27; explores the symbiotic relationship between human inquiry and AI-driven scientific discovery. It argues that we must evolve our methods to leverage AI effectively.</p>
+      <p class="summary-zh">即将出版的《预测革命》探讨了人类探索与AI驱动的科学发现之间的共生关系。书中认为，我们必须改变研究方法，以有效地利用人工智能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="AI" data-tags="[&quot;netomi&quot;, &quot;openai&quot;, &quot;business&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">Netomi unlocks the agentic web for the enterprise</a></div>
+      <div class="item-title-zh">Netomi 为企业开启代理网络</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 11h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">netomi · openai · business</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Netomi&#x27;s new Agentic Digital Experience Studio integrates OpenAI’s advanced intelligence to create personalized customer journeys. This technology allows brands to deliver highly interactive, real-time digital experiences.</p>
+      <p class="summary-zh">Netomi推出的全新代理数字体验工作室集成了OpenAI的高级智能，用以创造个性化的客户旅程。该技术使品牌能够提供高度互动且实时的数字体验。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;govee&quot;, &quot;deals&quot;, &quot;smart-home&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">My favorite Govee lamps are more than 30 percent off today</a></div>
+      <div class="item-title-zh">我最喜欢的 Govee 灯具今天有超过 30% 的折扣</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">govee · deals · smart-home</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Govee Table Lamp 2 is currently discounted by over 30% for Cyber Monday across several major retailers. It is highly recommended as both a holiday gift and a smart home lighting upgrade.</p>
+      <p class="summary-zh">Govee Table Lamp 2目前在多家大型零售商处有超过30%的“网络星期一”折扣。无论是作为节日礼物还是智能家居照明升级，它都是不错的选择。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;openai&quot;, &quot;apple&quot;, &quot;lawsuit&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenAI countersues Apple for allegedly stealing trade secrets</a></div>
+      <div class="item-title-zh">OpenAI 反诉苹果窃取商业机密</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · apple · lawsuit</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI has filed a countersuit against Apple, alleging the theft of trade secrets via a former employee and anti-competitive behavior. This legal battle intensifies the ongoing conflict between the two tech giants.</p>
+      <p class="summary-zh">OpenAI对苹果提起反诉，指控后者通过前员工窃取商业机密并存在反竞争行为。这场法律战加剧了两大科技巨头之间持续的冲突。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;nintendo&quot;, &quot;switch&quot;, &quot;deals&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nintendo’s Switch 2 console is $50 off for Cyber Monday</a></div>
+      <div class="item-title-zh">任天堂 Switch 2 游戏机“网络星期一”降价 50 美元</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nintendo · switch · deals</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nintendo is offering a $50 discount on its current Switch 2 console bundles through December 5th. This holiday promotion provides a limited window for gamers to save on the latest hardware.</p>
+      <p class="summary-zh">任天堂在12月5日前对目前的Switch 2游戏机套装提供50美元的折扣。这一节日促销活动为玩家购买最新硬件提供了限时优惠。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;tv&quot;, &quot;discounts&quot;, &quot;cyber-monday&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday</a></div>
+      <div class="item-title-zh">索尼、LG 和 TCL 的一些热门电视在“网络星期一”降价超过 50%</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tv · discounts · cyber-monday</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Major TV manufacturers including Sony, LG, and TCL are offering steep discounts of over 50% for Cyber Monday. These deals present an ideal opportunity for consumers looking to upgrade their home entertainment systems.</p>
+      <p class="summary-zh">包括索尼、LG和TCL在内的电视大厂在“网络星期一”提供了超过50%的深度折扣。对于希望升级家庭娱乐系统的消费者来说，这是理想的时机。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;shopping&quot;, &quot;deals&quot;, &quot;tech&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best Cyber Monday deals we’ve found so far</a></div>
+      <div class="item-title-zh">我们目前发现的最佳“网络星期一”优惠</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">shopping · deals · tech</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Cyber Monday concludes a weekend of heavy discounting, with many retailers continuing to offer competitive prices. This article curates the best remaining deals across various technology categories.</p>
+      <p class="summary-zh">“网络星期一”为周末的深度折扣季画上了句号，许多零售商仍在提供极具竞争力的价格。本文汇总了各类科技产品中目前最值得入手的优惠。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;gpu&quot;, &quot;nvidia&quot;, &quot;hardware&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://piyh.github.io/transistor-history-vs-flagship-devices/" target="_blank" rel="noopener" onclick="event.stopPropagation()">A 5090 has more transistors than existed on the planet in 1968</a></div>
+      <div class="item-title-zh">5090 显卡的晶体管数量超过了 1968 年全球的总和</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gpu · nvidia · hardware</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The upcoming 5090 graphics card boasts a transistor count exceeding the total number of transistors that existed worldwide in 1968. This milestone highlights the exponential growth of semiconductor manufacturing technology.</p>
+      <p class="summary-zh">即将推出的5090显卡其晶体管数量超过了1968年全球现存晶体管的总和。这一里程碑凸显了半导体制造技术呈指数级的增长。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;doordash&quot;, &quot;llm&quot;, &quot;optimization&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener" onclick="event.stopPropagation()">DoorDash reduced LLM search costs by 98% without losing accuracy</a></div>
+      <div class="item-title-zh">DoorDash 在不损失准确性的前提下将 LLM 搜索成本降低了 98%</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">doordash · llm · optimization</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">DoorDash optimized its search infrastructure by leveraging LLMs while cutting costs by 98%. The engineering team achieved this without compromising the quality or accuracy of the search results.</p>
+      <p class="summary-zh">DoorDash通过利用LLM优化了其搜索基础设施，同时降低了98%的成本。工程团队在实现这一点的同时，并未牺牲搜索结果的质量或准确性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="TECH" data-tags="[&quot;aliyun&quot;, &quot;security&quot;, &quot;cli&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261106#reply3" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 离谱的阿里云，官方 CLI 返回一段钓鱼提示语注入</a></div>
+      <div class="item-title-zh">阿里云 CLI 返回钓鱼提示语注入的离谱事件</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">aliyun · security · cli</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Users reported that the official Alibaba Cloud CLI unexpectedly returned fishing-related injection scripts instead of standard output. The company is currently investigating whether this is a security glitch or an unauthorized system event.</p>
+      <p class="summary-zh">用户反映阿里云官方CLI异常返回了钓鱼脚本而非正常输出。官方目前正在调查这究竟是安全故障还是未经授权的系统事件。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;stealthgas&quot;, &quot;shipping&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4973204-stealthgas-attractive-assets-uncertain-returns-and-reasons-to-wait?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">StealthGas: Attractive Assets, Uncertain Returns, And Reasons To Wait</a></div>
+      <div class="item-title-zh">StealthGas：有吸引力的资产、不确定的回报以及等待的理由</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stealthgas · shipping · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">StealthGas presents a complex investment profile with valuable shipping assets but significant market uncertainties. Investors are advised to exercise caution and wait for clearer financial trends before committing.</p>
+      <p class="summary-zh">StealthGas展现出复杂的投资概况，虽拥有有价值的航运资产，但市场不确定性依然显著。建议投资者保持谨慎，等待更明确的财务趋势后再做决定。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;bitcoin&quot;, &quot;liquidity&quot;, &quot;crypto&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4973220-whales-insight-bitcoins-liquidity-problem-who-will-buy-the-dip?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Whale&#x27;s Insight: Bitcoin&#x27;s Liquidity Problem: Who Will Buy The Dip?</a></div>
+      <div class="item-title-zh">Whale&#x27;s Insight：比特币的流动性难题：谁来接盘抄底？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bitcoin · liquidity · crypto</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The market is facing a liquidity crisis with Bitcoin, raising questions about whether institutional or retail buyers will step in to purchase the dip. Analytical insights suggest that current market conditions may deter potential risk-takers.</p>
+      <p class="summary-zh">比特币市场正面临流动性危机，引发了机构或个人投资者是否会介入抄底的质疑。分析指出，当前的市场环境可能会抑制潜在的风险偏好者。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;ai&quot;, &quot;debt&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4973205-can-ai-related-debt-ride-out-blue-tsunami?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Can AI-Related Debt Ride Out The Blue Tsunami?</a></div>
+      <div class="item-title-zh">AI相关债务能经受住“蓝色海啸”吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · debt · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">As political shifts potentially impact the economic landscape, questions arise regarding the sustainability of AI-related debt. Analysts are evaluating how tech-heavy debt structures will perform under new regulatory or fiscal pressures.</p>
+      <p class="summary-zh">随着政治变动可能影响经济格局，关于AI相关债务可持续性的质疑随之而来。分析师正在评估科技密集型债务结构在新的监管或财政压力下的表现。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;aep&quot;, &quot;earnings&quot;, &quot;transcript&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4973175-atlas-engineered-products-ltd-aep-ca-q3-2026-earnings-call-transcript?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Atlas Engineered Products Ltd. (AEP:CA) Q3 2026 Earnings Call Transcript</a></div>
+      <div class="item-title-zh">Atlas Engineered Products Ltd. (AEP:CA) 2026年第三季度财报电话会议实录</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">aep · earnings · transcript</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Atlas Engineered Products disclosed its Q3 2026 earnings, highlighting operational performance and future strategic goals. The transcript details management&#x27;s outlook on market demand and efficiency improvements.</p>
+      <p class="summary-zh">Atlas Engineered Products披露了2026年第三季度财报，重点介绍了经营业绩和未来战略目标。会议记录详述了管理层对市场需求和效率提升的展望。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;stryker&quot;, &quot;stocks&quot;, &quot;uncertainty&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4973201-stryker-too-much-uncertainty?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Stryker: Too Much Uncertainty</a></div>
+      <div class="item-title-zh">Stryker：太多的不确定性</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stryker · stocks · uncertainty</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Stryker faces significant operational and market uncertainties that complicate its current valuation. Analysts suggest that the company&#x27;s outlook remains clouded, making it a challenging prospect for investors.</p>
+      <p class="summary-zh">Stryker面临重大的运营和市场不确定性，使其当前估值变得复杂。分析师认为公司前景依然不明朗，这对投资者来说是一个棘手的挑战。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;ai&quot;, &quot;math&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI has helped crack the No. 1 problem in math. What now?</a></div>
+      <div class="item-title-zh">人工智能助力破解数学界头号难题，未来何去何从？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · math · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">AI has successfully solved a major mathematical problem, marking a significant advancement in computational science. Mathematicians are now questioning the role of human intuition in future mathematical research.</p>
+      <p class="summary-zh">人工智能成功破解了一项重大数学难题，标志着计算科学的重大进步。数学家们现在开始反思人类直觉在未来数学研究中的角色。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;ai&quot;, &quot;encryption&quot;, &quot;cybersecurity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Here’s what you need to know about AI’s potential threat to encryption</a></div>
+      <div class="item-title-zh">你需要了解关于 AI 对加密技术潜在威胁的信息</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · encryption · cybersecurity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Reports suggest that AI might possess the capability to crack widely used encryption algorithms. Experts are examining the implications of this potential breakthrough on global cybersecurity standards.</p>
+      <p class="summary-zh">有报道称，人工智能可能具备破解广泛使用的加密算法的能力。专家们正在研究这一潜在突破对全球网络安全标准的影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;health&quot;, &quot;depression&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cooling the head may reduce inflammation and help treat depression</a></div>
+      <div class="item-title-zh">头部降温可能减少炎症并有助于治疗抑郁症</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · health · depression</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Research indicates that cooling the head can reduce inflammation and improve mental health outcomes for those with moderate-to-severe depression. This cold-therapy approach offers a non-invasive potential treatment option.</p>
+      <p class="summary-zh">研究表明，头部降温可以减轻炎症，并改善中度至重度抑郁症患者的心理健康。这种冷疗法提供了一种非侵入性的潜在治疗选择。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;evolution&quot;, &quot;science&quot;, &quot;genetics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The most enduring mysteries of human evolution and how we’ll crack them</a></div>
+      <div class="item-title-zh">人类进化的最持久谜团以及我们将如何破解它们</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">evolution · science · genetics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Despite major evolutionary discoveries, fundamental questions about human origins remain unanswered. Scientists are now using new genomic and AI-driven tools to investigate these ancient enigmas.</p>
+      <p class="summary-zh">尽管在进化领域有了重大发现，但关于人类起源的基本问题仍未得到解答。科学家们现在正在利用新的基因组学和AI工具来调查这些古代谜团。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;anthropic&quot;, &quot;cryptography&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://twitter.com/justalexoki/status/2127397764250456277" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cryptanalytic result from Anthropic: paper title leaked</a></div>
+      <div class="item-title-zh">Anthropic 的密码分析结果：论文标题泄露</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Hacker News &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">anthropic · cryptography · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A leaked title of a forthcoming paper from Anthropic hints at significant findings in cryptanalysis. The tech community is eagerly awaiting the full report to understand its impact on current security protocols.</p>
+      <p class="summary-zh">Anthropic即将发表的一篇论文标题遭到泄露，暗示了密码分析方面的重大发现。科技界正热切等待完整报告，以了解其对当前安全协议的影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;math&quot;, &quot;ai&quot;, &quot;philosophy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?</a></div>
+      <div class="item-title-zh">Hannah Fry：AI 解决了黎曼猜想，数学会消亡吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">math · ai · philosophy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">With AI solving the Riemann hypothesis, mathematicians are debating the future of their discipline. The advancement raises concerns about whether pure mathematical research can survive as a human-led endeavor.</p>
+      <p class="summary-zh">随着人工智能解决了黎曼猜想，数学家们开始讨论该学科的未来。这一进步引发了人们对纯数学研究能否继续作为人类主导的事业的担忧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;ai&quot;, &quot;cryptography&quot;, &quot;security&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cryptographers are preparing to reveal potential AI threat to security</a></div>
+      <div class="item-title-zh">密码学家准备披露 AI 对安全构成的潜在威胁</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · cryptography · security</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Cryptographers are set to release findings regarding AI-driven threats to current encryption algorithms. The disclosure aims to prepare the industry for necessary upgrades to digital security standards.</p>
+      <p class="summary-zh">密码学家准备披露有关人工智能对当前加密算法构成的威胁的研究结果。此次披露旨在帮助行业为数字安全标准的必要升级做好准备。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="SCI" data-tags="[&quot;scifi&quot;, &quot;books&quot;, &quot;reading&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601325-the-best-new-science-fiction-novels-of-december-2026/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best new science-fiction novels of December 2026</a></div>
+      <div class="item-title-zh">2026 年 12 月的最佳科幻小说推荐</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">scifi · books · reading</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">December 2026 brings a fresh wave of science fiction literature, including new collections from renowned authors like Adrian Tchaikovsky. These works continue to push the boundaries of speculative storytelling.</p>
+      <p class="summary-zh">2026年12月带来了新一波科幻文学作品，包括阿德里安·柴可夫斯基等著名作家的文集。这些作品持续推动着推理性叙事的边界。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;lebanon&quot;, &quot;syria&quot;, &quot;arrest&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks</a></div>
+      <div class="item-title-zh">黎巴嫩逮捕与化学武器袭击有关的叙利亚前将军</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">lebanon · syria · arrest</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Lebanese authorities have arrested Bassam al-Hassan, a former general previously responsible for Syria&#x27;s chemical weapons program. He served as a senior advisor to former President Bashar al-Assad.</p>
+      <p class="summary-zh">黎巴嫩当局逮捕了曾负责叙利亚化学武器计划的前将军巴萨姆·哈桑。他曾是前总统巴沙尔·阿萨德的高级顾问。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;spain&quot;, &quot;election&quot;, &quot;europe&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">What Spain&#x27;s election means for Europe</a></div>
+      <div class="item-title-zh">西班牙大选对欧洲意味着什么</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">spain · election · europe</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Spain&#x27;s recent election results reflect a broader European trend toward right-wing political parties. This shift could lead to significant policy changes that might reshape the continent&#x27;s political landscape.</p>
+      <p class="summary-zh">西班牙近期的选举结果反映了欧洲右翼政党崛起的趋势。这种转变可能导致重大的政策调整，从而重塑欧洲的政治版图。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;gaza&quot;, &quot;unrwa&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">New Israeli government is opportunity for reset, Unrwa chief tells BBC</a></div>
+      <div class="item-title-zh">近东救济工程处负责人告诉 BBC：以色列新政府是重启的机会</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · gaza · unrwa</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Christian Saunders stated that the new Israeli government could facilitate a reset for humanitarian efforts in Gaza. He proposed that a pilot project for an international stabilization force could be effective if implemented correctly.</p>
+      <p class="summary-zh">克里斯蒂安·桑德斯表示，以色列新政府可能为加沙的人道主义工作提供重启的机会。他建议，如果实施得当，一项国际稳定部队的试点项目可能会奏效。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;spain&quot;, &quot;politics&quot;, &quot;election&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Spain&#x27;s right wing seeks coalition as PM resigns as party leader over election loss</a></div>
+      <div class="item-title-zh">西班牙右翼寻求结盟，总理因选举失利辞去党魁职务</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">spain · politics · election</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Following a disappointing election outcome, the Spanish Prime Minister has resigned as party leader. The right-wing opposition is now attempting to form a coalition government with the Vox party.</p>
+      <p class="summary-zh">在令人失望的选举结果后，西班牙总理辞去了党魁职务。右翼反对派目前正试图与Vox党组建联合政府。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;ai&quot;, &quot;starlink&quot;, &quot;geopolitics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Download: AI’s prediction revolution and Starlink’s Iran controversy</a></div>
+      <div class="item-title-zh">下载：AI 的预测革命与星链的伊朗争议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MIT Tech Review &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · starlink · geopolitics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This newsletter episode covers the transformational impact of AI on predictive science and the geopolitical controversies involving Starlink. It explores how technology is shaping both scientific research and international relations.</p>
+      <p class="summary-zh">本期简报涵盖了AI对预测科学的变革性影响，以及涉及星链的地缘政治争议。探讨了科技如何重塑科学研究和国际关系。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;crime&quot;, &quot;news&quot;, &quot;usa&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pregnant inmate who took police vehicle recaptured in New Mexico</a></div>
+      <div class="item-title-zh">新墨西哥州一名抢劫警车的怀孕囚犯被捕</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">crime · news · usa</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Rebecca Taylor, who escaped while being transported from a prenatal appointment, has been recaptured in New Mexico. The incident has raised questions about prisoner transport security procedures.</p>
+      <p class="summary-zh">在从产前检查返回途中逃跑的丽贝卡·泰勒已在新墨西哥州被捕。此事件引发了对囚犯运输安全程序的质疑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="34" data-cat="WORLD" data-tags="[&quot;cooking&quot;, &quot;food&quot;, &quot;recipes&quot;]">
+  <div class="item-row">
+    <span class="item-idx">34</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days" target="_blank" rel="noopener" onclick="event.stopPropagation()">秋冬的甜与糯：南瓜和栗子的 13 道食谱</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 10h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="34" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="34" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cooking · food · recipes</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article features 13 seasonal recipes centered around pumpkin and chestnut, focusing on their nutritional benefits. It serves as a helpful guide for healthy and comforting home cooking during autumn.</p>
+      <p class="summary-zh">本文精选了13道以南瓜和栗子为主角的季节性食谱，重点介绍了其营养价值。为秋冬季节的健康舒适居家烹饪提供了实用指南。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+<a class="archive-date" href="/archive/2026-11-16.html">2026-11-16</a>
+<a class="archive-date" href="/archive/2026-11-15.html">2026-11-15</a>
+<a class="archive-date" href="/archive/2026-11-14.html">2026-11-14</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">34 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">19:52 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+<a class="archive-date" href="/archive/2026-11-16.html">2026-11-16</a>
+<a class="archive-date" href="/archive/2026-11-15.html">2026-11-15</a>
+<a class="archive-date" href="/archive/2026-11-14.html">2026-11-14</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-11-30';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
