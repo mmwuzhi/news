@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">34</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">4</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">7</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">7</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-03 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Thu Dec 03 2026 &middot; 34 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;gpt&quot;, &quot;v2ex&quot;, &quot;openai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261941#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[问与答] gpt 今天下午又重置了</a></div>
+      <div class="item-title-zh">问与答：GPT今天下午又重置了</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gpt · v2ex · openai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Users on V2EX are reporting that GPT reset again this afternoon. The thread serves as a discussion hub for those experiencing service disruptions.</p>
+      <p class="summary-zh">V2EX用户反馈GPT在今日下午出现重置情况。此贴旨在讨论该服务中断现象并收集用户信息。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;video&quot;, &quot;doubao&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261937#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] [RelayRouter] 留 ID 送 人民币 3.5 元额度 | Seedance 2.5 支持 4K 原生视频生成了，GLM-5.4 同步上架</a></div>
+      <div class="item-title-zh">RelayRouter推广：Seedance 2.5支持4K视频生成</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · video · doubao</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">RelayRouter has integrated the Seedance 2.5 model, which now supports native 4K video generation. The platform is offering new users a trial credit incentive.</p>
+      <p class="summary-zh">RelayRouter集成了支持原生4K视频生成的Seedance 2.5模型。平台目前为新注册用户提供体验额度奖励。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;business&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/the-demand-for-frontier-intelligence" target="_blank" rel="noopener" onclick="event.stopPropagation()">The demand for frontier intelligence</a></div>
+      <div class="item-title-zh">对前沿智能的需求增长</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 12h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · business · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI’s economic research details the increasing adoption of reasoning models in business environments. The report highlights how these tools are being leveraged across various professional roles.</p>
+      <p class="summary-zh">OpenAI的经济研究详细说明了商业环境中对推理模型日益增长的采用率。报告强调了这些工具在各类专业角色中的应用情况。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;productivity&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/business/customer-stories/leave-a-nest" target="_blank" rel="noopener" onclick="event.stopPropagation()">How Leave a Nest’s CIO caught an outdated slide with his dot</a></div>
+      <div class="item-title-zh">Leave a Nest的CIO如何通过AI发现过时幻灯片</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 12h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · productivity · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The CIO of Leave a Nest demonstrates how their AI &#x27;dot&#x27; assistant caught an outdated slide in a presentation. It also illustrates the assistant&#x27;s utility in streamlining internal IT requests.</p>
+      <p class="summary-zh">Leave a Nest的首席信息官展示了其人工智能助理“dot”如何在一份演示文档中发现过时幻灯片。它还说明了该助理在简化内部IT请求中的作用。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;webgame&quot;, &quot;gaming&quot;, &quot;free&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261940#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[游戏] [自荐] XEROSH 星入幻境：60 款免费网页游戏，中英双语，电脑手机打开就能玩</a></div>
+      <div class="item-title-zh">XEROSH星入幻境：60款免费网页游戏合集</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">webgame · gaming · free</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">XEROSH is a free web gaming portal featuring 60 titles ranging from racing to dungeon crawlers. It requires no downloads or registration and is accessible via both mobile and desktop browsers.</p>
+      <p class="summary-zh">XEROSH是一个包含60款免费网页游戏的平台，涵盖赛车、地牢等多种类型。该网站无需下载或注册，支持移动端和PC端直接访问。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;spotify&quot;, &quot;music&quot;, &quot;webapp&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261939#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 蹭了一下 Spotify Wrapped 的热点，做了个寻找音乐双胞胎的网站 AudioTwin</a></div>
+      <div class="item-title-zh">分享创造：利用热点打造AudioTwin网站</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">spotify · music · webapp</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Inspired by the Spotify Wrapped feature, AudioTwin helps users find others with similar musical tastes. The platform provides tools for music compatibility testing and generating shareable musical persona cards.</p>
+      <p class="summary-zh">受Spotify Wrapped启发，AudioTwin旨在帮助用户寻找品味相似的音乐伙伴。该网站提供音乐契合度测试及品味卡片生成功能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;oura&quot;, &quot;wearable&quot;, &quot;smartring&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/119957" target="_blank" rel="noopener" onclick="event.stopPropagation()">Oura Ring 5 体验：一枚替代不了手表的戒指</a></div>
+      <div class="item-title-zh">Oura Ring 5体验：一枚无法替代手表的戒指</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">少数派 &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">oura · wearable · smartring</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Oura Ring 5 provides excellent health tracking but lacks the utility of a full smartwatch. It serves as a specialized device rather than a comprehensive replacement.</p>
+      <p class="summary-zh">Oura Ring 5提供了出色的健康追踪功能，但缺乏智能手表的全能用途。它更适合作为专业辅助设备，而非智能手表的完全替代品。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;ebpf&quot;, &quot;security&quot;, &quot;linux&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Agent harnesses need their eBPF</a></div>
+      <div class="item-title-zh">代理插件需要eBPF</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ebpf · security · linux</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This discussion on Hacker News centers on the necessity of eBPF for agent-based security and observability tools. Experts debate its performance benefits and integration challenges.</p>
+      <p class="summary-zh">本讨论聚焦于eBPF对代理安全与监控工具的必要性。专家们探讨了其性能优势以及在集成过程中面临的挑战。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;nvidia&quot;, &quot;hightech&quot;, &quot;government&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia’s head lawyer just made Jensen Huang look even worse</a></div>
+      <div class="item-title-zh">Nvidia首席律师的言论让Jensen Huang处境更糟</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · hightech · government</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia’s general counsel, Tim Teter, faced questioning from the House committee regarding national security and customer relationships. His testimony appeared to deepen concerns about the company&#x27;s activities.</p>
+      <p class="summary-zh">Nvidia总法律顾问Tim Teter在众议院委员会面临有关国家安全和客户关系的质询。其证词似乎加剧了外界对公司业务的担忧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;pico&quot;, &quot;fujifilm&quot;, &quot;tech&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/119930" target="_blank" rel="noopener" onclick="event.stopPropagation()">派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等</a></div>
+      <div class="item-title-zh">派早报：PICO发布旗舰MR头显，富士发布X-T6</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">少数派 &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">pico · fujifilm · tech</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The daily tech roundup covers the launch of PICO’s Space Pro MR headset and Fujifilm’s X-T6 camera. It also notes AI developments from OpenAI and Apple Silicon support in Wine.</p>
+      <p class="summary-zh">每日科技简报涵盖了PICO发布Space Pro MR头显及富士X-T6相机。此外还提到了OpenAI的AI模型更新及Wine对Apple Silicon的支持。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;gamestop&quot;, &quot;gaming&quot;, &quot;auction&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction" target="_blank" rel="noopener" onclick="event.stopPropagation()">GameStop is auctioning off the ‘Game Informer Vault’</a></div>
+      <div class="item-title-zh">GameStop正在拍卖Game Informer档案库</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gamestop · gaming · auction</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">GameStop is auctioning off over 14,000 items from the Game Informer magazine archive. This collection represents decades of gaming history and culture.</p>
+      <p class="summary-zh">GameStop正在拍卖Game Informer杂志档案库中超过14000件藏品。该合集代表了数十年的游戏历史与文化。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;apple&quot;, &quot;iphone&quot;, &quot;foldable&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs" target="_blank" rel="noopener" onclick="event.stopPropagation()">The iPhone Duo might have more hinge issues</a></div>
+      <div class="item-title-zh">iPhone Duo显示屏出现铰链问题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">apple · iphone · foldable</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Early buyers of the iPhone Duo have reported screen cracks attributed to hinge defects. Apple is currently handling replacement requests for this foldable device.</p>
+      <p class="summary-zh">iPhone Duo早期买家反馈称屏幕开裂是由铰链缺陷引起的。苹果目前正在处理这款折叠屏设备的更换请求。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;investing&quot;, &quot;portfolio&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974334-john-hancock-multimanager-2020-lifetime-portfolio-q3-2026-commentary?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">John Hancock Multimanager 2020 Lifetime Portfolio Q3 2026 Commentary</a></div>
+      <div class="item-title-zh">John Hancock多管理人投资组合2026年第三季度评论</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · investing · portfolio</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This report provides a quarterly performance commentary for the John Hancock Multimanager 2020 Lifetime Portfolio. It analyzes market trends and management strategies for the specified period.</p>
+      <p class="summary-zh">本报告针对John Hancock多管理人2020生命周期投资组合提供第三季度业绩评论。内容分析了该时期的市场趋势及管理策略。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;finance&quot;, &quot;dividends&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974332-natural-resource-partners-stock-debt-free-just-tripled-its-payout?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Natural Resource Partners: Debt-Free And Just Tripled Its Payout</a></div>
+      <div class="item-title-zh">Natural Resource Partners：无债务且股息翻倍</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · finance · dividends</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Natural Resource Partners has achieved a debt-free status and recently tripled its dividend payout. This financial performance signals strong cash flow and shareholder returns.</p>
+      <p class="summary-zh">Natural Resource Partners已实现零负债，且近期将股息发放额提升至三倍。该表现凸显了公司强劲的现金流及股东回报能力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;market&quot;, &quot;investment&quot;, &quot;greenenergy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974339-silicon-soap-operas-blue-waves-green-opportunities?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Silicon Soap Operas, Blue Waves, And Green Opportunities</a></div>
+      <div class="item-title-zh">硅谷肥皂剧、蓝色浪潮与绿色机遇</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">market · investment · greenenergy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article explores the intersections of corporate drama, political shifts, and sustainable energy investment. It argues for the importance of green initiatives amidst changing industrial landscapes.</p>
+      <p class="summary-zh">本文探讨了企业风波、政治趋势与绿色能源投资之间的关联。文章强调了在产业格局变化下绿色倡议的重要性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;fiber&quot;, &quot;stocks&quot;, &quot;telecom&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974330-dycom-industries-stock-follow-fiber-to-50-percent-plus-upside?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Dycom Industries: Follow The Fiber To 50%+ In Upside</a></div>
+      <div class="item-title-zh">Dycom Industries：光纤业务带来的50%上涨潜力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fiber · stocks · telecom</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Dycom Industries is positioned for significant growth driven by the expansion of fiber infrastructure. Analysts suggest a high upside potential for the stock based on demand for high-speed connectivity.</p>
+      <p class="summary-zh">得益于光纤基础设施的扩张，Dycom Industries预计将实现显著增长。基于对高速连接的需求，分析师预测该股票具有较高上涨空间。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;insurance&quot;, &quot;finance&quot;, &quot;marriage&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?</a></div>
+      <div class="item-title-zh">为了保险提前结婚是否会失去仪式感？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">insurance · finance · marriage</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A reader questions the financial prudence of moving up a wedding date to secure health insurance after a layoff. MarketWatch provides advice on balancing practical needs with personal milestones.</p>
+      <p class="summary-zh">一位读者询问在失业后为了医保提前结婚是否明智。MarketWatch就如何在实际需求与人生里程碑之间取得平衡给出了建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;buffett&quot;, &quot;investment&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence</a></div>
+      <div class="item-title-zh">借鉴巴菲特：我找到了实现财务自由的“三颗魔豆”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">buffett · investment · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author reflects on Warren Buffett’s investing principles as a blueprint for financial independence. The focus is on long-term strategy rather than quick gains.</p>
+      <p class="summary-zh">作者回顾了巴菲特的投资原则，并将其视为实现财务自由的蓝图。核心在于长期策略而非短期收益。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;tax&quot;, &quot;investment&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?</a></div>
+      <div class="item-title-zh">拥有70万投资账户，通过税务亏损收割是否明智？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tax · investment · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An investor questions the advice of selling mutual funds to engage in tax-loss harvesting. The response discusses the nuances and potential pitfalls of this specific financial strategy.</p>
+      <p class="summary-zh">一位投资者询问通过清仓共同基金来进行税务亏损收割是否明智。本文讨论了该金融策略的细节及潜在风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;snowflake&quot;, &quot;stocks&quot;, &quot;earnings&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Snowflake’s stock pops as blowout sales forecast outweighs earnings miss</a></div>
+      <div class="item-title-zh">Snowflake因强劲的销售预测股价上涨</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">snowflake · stocks · earnings</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Snowflake reported a revenue beat but an earnings miss due to high costs associated with AI workloads. Investors focused on the positive future sales outlook, driving the stock price up.</p>
+      <p class="summary-zh">Snowflake营收超预期但利润因人工智能工作负载成本过高而不及预期。投资者专注于积极的销售前景，推动股价上涨。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;oncology&quot;, &quot;biotech&quot;, &quot;cancer&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974297-cg-oncology-inc-cgon-discusses-pivotminus-006-results-in-intermediate-risk-bladder-cancer?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">CG Oncology, Inc. (CGON) Discusses PIVOT-006 Results in Intermediate Risk Bladder Cancer Transcript</a></div>
+      <div class="item-title-zh">CG Oncology公司讨论PIVOT-006膀胱癌研究结果</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">oncology · biotech · cancer</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">CG Oncology presented the clinical results of their PIVOT-006 trial concerning intermediate-risk bladder cancer. The transcript covers safety data and potential implications for future treatment.</p>
+      <p class="summary-zh">CG Oncology公司介绍了PIVOT-006临床试验关于中等风险膀胱癌的研究成果。会议记录涵盖了安全性数据及对未来疗法的启示。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;climate&quot;, &quot;weather&quot;, &quot;elnino&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Super El Niño likely to continue until May 2027</a></div>
+      <div class="item-title-zh">超级厄尔尼诺现象可能持续至2027年5月</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">climate · weather · elnino</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The World Meteorological Organization warns that the current record-breaking El Niño will likely persist until at least March 2027. This poses risks of extreme weather events on a global scale.</p>
+      <p class="summary-zh">世界气象组织警告称，当前的破纪录厄尔尼诺现象很可能持续至2027年3月之后。这将给全球范围带来极端天气的风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;recycling&quot;, &quot;battery&quot;, &quot;sustainability&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Our discarded batteries contain billions’ worth of critical materials</a></div>
+      <div class="item-title-zh">废弃电池中蕴藏数十亿价值的原材料</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">recycling · battery · sustainability</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers highlight that discarded batteries contain vast amounts of critical materials that could be recycled. A shift toward a circular economy is necessary to extract this economic and environmental value.</p>
+      <p class="summary-zh">研究人员指出，废弃电池含有大量可回收的关键材料。转向循环经济对于提取这些经济与环境价值至关重要。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;health&quot;, &quot;medication&quot;, &quot;liver&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Wegovy will be available on the NHS for severe liver disease next year</a></div>
+      <div class="item-title-zh">Wegovy将于明年在英国纳入NHS医保，用于治疗严重肝病</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">health · medication · liver</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The GLP-1 drug Wegovy will be made available via the NHS in 2027 to treat severe fatty liver disease. This marks a major step in using obesity medication for specific liver health issues.</p>
+      <p class="summary-zh">GLP-1药物Wegovy将于2027年通过NHS医保提供，用于治疗严重的脂肪肝疾病。这是肥胖症药物在特定肝病治疗中的重要进展。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;health&quot;, &quot;creatine&quot;, &quot;women&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why women over the age of 40 should consider taking creatine</a></div>
+      <div class="item-title-zh">为什么40岁以上的女性应考虑摄入肌酸</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 12h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">health · creatine · women</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New research suggests creatine supplements may help women over 40 mitigate muscle loss due to perimenopausal hormonal changes. Expert columnists examine the benefits and safety of this supplementation.</p>
+      <p class="summary-zh">研究建议40岁以上女性可考虑摄入肌酸，以缓解更年期荷尔蒙变化引起的肌肉流失。专家专栏探讨了补充肌酸的好处与安全性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;health&quot;, &quot;climate&quot;, &quot;obesity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601866-hotter-summers-may-drive-obesity-by-making-it-harder-to-exercise/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Hotter summers may drive obesity by making it harder to exercise</a></div>
+      <div class="item-title-zh">炎热夏季可能因降低运动意愿而导致肥胖率上升</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">health · climate · obesity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A US study links hotter summers to increased obesity rates, partly due to reduced physical activity. Rising temperatures are making it significantly more difficult for people to exercise outdoors.</p>
+      <p class="summary-zh">一项美国研究将炎热夏季与肥胖率上升联系起来，部分原因是体力活动减少。高温使得人们在户外锻炼变得更加困难。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="SCI" data-tags="[&quot;energy&quot;, &quot;renewable&quot;, &quot;climate&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/" target="_blank" rel="noopener" onclick="event.stopPropagation()">How renewables can work together for cheaper power</a></div>
+      <div class="item-title-zh">可再生能源如何协作以降低电力成本</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 15h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">energy · renewable · climate</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Combining solar and wind power allows for a more stable and cost-effective energy supply. This synergy addresses the intermittency issues inherent in single-source renewable systems.</p>
+      <p class="summary-zh">太阳能与风能的结合可以提供更稳定、更具成本效益的能源供应。这种协同效应解决了单一可再生能源系统的间歇性问题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;recruitment&quot;, &quot;tokyo&quot;, &quot;hiring&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1261938#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[酷工作] ［东京］GSD 招 IT 软件开发工程师｜ Java / .NET / PHP / C++ / Python 均可，日语 N2 起</a></div>
+      <div class="item-title-zh">酷工作：东京GSD招聘IT软件开发工程师</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">recruitment · tokyo · hiring</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Tokyo-based GSD is hiring software engineers and project leaders for their IT business. The role requires N2 level Japanese proficiency and includes visa sponsorship assistance.</p>
+      <p class="summary-zh">位于东京的GSD公司正招聘软件工程师及项目负责人。岗位要求日语N2水平，并提供赴日工作签证协助。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;migration&quot;, &quot;humanitarian&quot;, &quot;africa&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">&#x27;Seven of my relatives secretly left on a boat from Senegal for Europe, they all died&#x27;</a></div>
+      <div class="item-title-zh">七名亲属死于前往欧洲的偷渡船</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">migration · humanitarian · africa</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A record 15,754 migrants arrived in the Canary Islands by boat in November alone. This tragic loss highlights the ongoing humanitarian crisis involving dangerous migration routes from West Africa.</p>
+      <p class="summary-zh">仅11月就有破纪录的15754名移民乘船抵达加那利群岛。这起悲剧凸显了西非危险移民路线背后的持续人道主义危机。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;nepal&quot;, &quot;flood&quot;, &quot;disaster&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nepal confirms thousands more deaths from August floods</a></div>
+      <div class="item-title-zh">尼泊尔确认8月洪水中有数千人死亡</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nepal · flood · disaster</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nepal has officially confirmed 4,000 deaths from the August floods, shifting them from the &#x27;missing&#x27; list. This allows affected families to resolve legal matters and receive support.</p>
+      <p class="summary-zh">尼泊尔官方确认8月洪灾造成4000人死亡，并将他们从失踪名单中移除。此举有助于受影响家庭处理法律事宜并获得援助。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;nobel&quot;, &quot;norway&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Norway ousts Nobel Peace Prize chair in rare move</a></div>
+      <div class="item-title-zh">挪威罕见罢免诺贝尔和平奖委员会主席</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nobel · norway · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">In a rare move, Norway has replaced Jørgen Watne Frydnes as the chair of the Nobel Peace Prize committee. Critics fear this change could threaten the committee&#x27;s independence.</p>
+      <p class="summary-zh">挪威罕见地撤换了诺贝尔和平奖委员会主席Jørgen Watne Frydnes。批评人士担心此举可能威胁到委员会的独立性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;retirement&quot;, &quot;marriage&quot;, &quot;conflicts&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?</a></div>
+      <div class="item-title-zh">关于丈夫退休承诺的冲突：我该抗争吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · marriage · conflicts</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A spouse is struggling with a broken promise regarding retirement plans, leading to a clash over personal expectations. The piece examines how to resolve long-standing interpersonal agreements.</p>
+      <p class="summary-zh">一位妻子面临丈夫违背退休承诺的问题，引发了对个人期待的冲突。文章探讨了如何调解长期存在的个人协议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;ukraine&quot;, &quot;russia&quot;, &quot;war&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say</a></div>
+      <div class="item-title-zh">俄罗斯对乌克兰袭击造成25人死亡，德国驻乌使馆受损</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ukraine · russia · war</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Russian drone strikes across Ukraine have resulted in 25 deaths and damaged the German embassy in Kyiv. President Zelensky has denounced the attacks as deliberate and brazen.</p>
+      <p class="summary-zh">俄罗斯对乌克兰发动的无人机袭击造成25人死亡，德国驻基辅大使馆受损。泽连斯基总统谴责这些袭击是蓄意且厚颜无耻的。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="34" data-cat="WORLD" data-tags="[&quot;ukraine&quot;, &quot;nato&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">34</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rubio warns Ukraine war risks spreading into other countries</a></div>
+      <div class="item-title-zh">卢比奥警告乌克兰战争有蔓延至他国的风险</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="34" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="34" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ukraine · nato · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">US Secretary of State Rubio warned NATO allies about the potential expansion of the war in Ukraine. The statement reflects growing anxiety over regional stability and security threats.</p>
+      <p class="summary-zh">美国国务卿卢比奥警告北约盟国乌克兰战争存在蔓延风险。这一表态反映了对地区稳定与安全威胁的日益担忧。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+<a class="archive-date" href="/archive/2026-11-16.html">2026-11-16</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">34 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">08:34 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+<a class="archive-date" href="/archive/2026-11-16.html">2026-11-16</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-03';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
