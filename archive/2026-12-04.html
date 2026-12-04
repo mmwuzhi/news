@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">32</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">2</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">6</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">8</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-04 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Fri Dec 04 2026 &middot; 32 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;math&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenAI solved a huge problem in computer science and didn’t even notice</a></div>
+      <div class="item-title-zh">OpenAI 意外解决计算机科学难题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">New Scientist &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · math · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An AI-generated mathematics paper from OpenAI reportedly contains a solution to a long-standing difficult problem. The discovery was so subtle that even OpenAI researchers did not initially realize the model&#x27;s achievement.</p>
+      <p class="summary-zh">OpenAI 发布的一篇 AI 生成的数学论文中，意外包含了一个长期未解难题的解决方案。据悉，该项发现极为隐蔽，连 OpenAI 的研究人员最初也未能察觉。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;pharma&quot;, &quot;medicine&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Here’s how AI is hijacking the drug industry from the inside</a></div>
+      <div class="item-title-zh">AI 如何从内部劫持医药行业</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · pharma · medicine</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Anthropic&#x27;s CEO and other experts suggest that AI is revolutionizing drug discovery from the ground up. The pharmaceutical industry is witnessing a shift as AI models take control of critical development phases.</p>
+      <p class="summary-zh">Anthropic CEO 等人指出，AI 正从研发核心重塑整个医药产业。随着 AI 模型介入关键环节，医药开发模式正在发生深刻变革。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="TECH" data-tags="[&quot;v2ex&quot;, &quot;magpie&quot;, &quot;ai&quot;, &quot;plugin&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262313#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 用豆包工作给 magpie 写了个 V2EX AI 插件</a></div>
+      <div class="item-title-zh">用豆包工作给 magpie 写了个 V2EX AI 插件</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">v2ex · magpie · ai · plugin</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author developed a V2EX plugin for magpie using Doubao&#x27;s AI tools to track model usage. The project was built entirely using Deepseek and is available on GitHub.</p>
+      <p class="summary-zh">作者利用豆包工作流和 Deepseek 开发了一款 V2EX 的 magpie 插件。该插件旨在方便用户监控模型使用额度，目前已在 GitHub 开源。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="TECH" data-tags="[&quot;macos&quot;, &quot;claude&quot;, &quot;devops&quot;, &quot;cloud&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262312#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] 在加拿大放了几台 Mac mini，专门给用 Claude Code 的开发者远程使用</a></div>
+      <div class="item-title-zh">在加拿大放置 Mac mini，为 Claude Code 开发者提供远程服务</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">macos · claude · devops · cloud</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author is renting out physical Mac minis located in Canada to developers needing stable macOS environments for Claude Code. This service avoids proxy issues associated with virtualized environments.</p>
+      <p class="summary-zh">作者在加拿大托管了物理 Mac mini，专门出租给有远程开发需求的 Claude Code 用户。相比虚拟环境，物理机能提供更稳定且免代理的使用体验。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;audio&quot;, &quot;webtool&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262311#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 做了个在线人声分离工具，一首歌大概一分钟出人声和伴奏，求拍砖</a></div>
+      <div class="item-title-zh">自制在线人声分离工具，支持多种音频格式</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · audio · webtool</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The creator launched an online tool called duostem.app to separate vocals and instrumentals from songs in about a minute. The project currently processes audio on a server and is seeking user feedback to improve accuracy.</p>
+      <p class="summary-zh">开发者推出了名为 duostem.app 的在线工具，可在一分钟内实现音频人声与伴奏的分离。该项目目前仍在测试阶段，作者希望能通过用户反馈优化算法。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;cloud&quot;, &quot;cdn&quot;, &quot;ai&quot;, &quot;discount&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262310#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 一手资源全网最底</a></div>
+      <div class="item-title-zh">CDN 与 AI 模型折扣资源推广</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cloud · cdn · ai · discount</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A provider is offering discounted rates for various cloud services including Alibaba, Tencent, AWS, and GCP. They also provide access to AI model services at reduced pricing.</p>
+      <p class="summary-zh">推广信息显示，多款主流云服务及 AI 模型资源正在进行折扣促销。服务覆盖阿里云、腾讯云、AWS 等多个平台。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;nvidia&quot;, &quot;ai&quot;, &quot;politics&quot;, &quot;regulation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jensen Huang’s testimony does not compute</a></div>
+      <div class="item-title-zh">Jensen Huang 的国会证词引发争议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · ai · politics · regulation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia CEO Jensen Huang faced intense scrutiny during his recent hearings in Washington. His performance, both in private sessions and public hearings, failed to satisfy many lawmakers.</p>
+      <p class="summary-zh">英伟达 CEO 黄仁勋近期在华盛顿接受国会质询时面临严格审查。无论是在闭门会议还是公开听证会上，他的回答均未能让立法者满意。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;google&quot;, &quot;smartwatch&quot;, &quot;shopping&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday</a></div>
+      <div class="item-title-zh">Pixel Watch 5 优惠活动延续</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · smartwatch · shopping</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Google Pixel Watch 5 remains discounted at Amazon following the Black Friday sale. Customers can still purchase the device for $284.99, a significant drop from its original price.</p>
+      <p class="summary-zh">黑色星期五促销结束后，谷歌 Pixel Watch 5 在亚马逊上的折扣依然有效。消费者仍能以 284.99 美元的优惠价格购买该款智能手表。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;amazon&quot;, &quot;kindle&quot;, &quot;ereader&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Kindle is finally a great gadget</a></div>
+      <div class="item-title-zh">Kindle 阅读器终于成为了出色的电子设备</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">amazon · kindle · ereader</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Kindle has evolved from a simple hardware rectangle into a truly impressive gadget. Recent improvements have finally made Amazon&#x27;s e-readers stand out in the tech market.</p>
+      <p class="summary-zh">Kindle 阅读器已从单一的硬件形态进化为一款真正令人印象深刻的设备。近期的一系列改进使这款电子阅读器在科技市场中脱颖而出。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;doordash&quot;, &quot;cybersecurity&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" target="_blank" rel="noopener" onclick="event.stopPropagation()">DoorDash systems were hacked using ‘automated AI tools’</a></div>
+      <div class="item-title-zh">DoorDash 系统遭“自动 AI 工具”攻击</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">doordash · cybersecurity · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">DoorDash suffered a data breach in November where hackers used automated AI tools to access user information. The company has begun contacting affected users whose address and contact data were exposed.</p>
+      <p class="summary-zh">DoorDash 系统在 11 月遭遇黑客入侵，对方利用自动化 AI 工具窃取了用户数据。目前公司已联系受影响的用户，被泄露的信息包含地址及联系方式。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="FINA" data-tags="[&quot;stock&quot;, &quot;downgrade&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974869-science-applications-international-the-bargain-days-are-behind-us-downgrade?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Science Applications International: The Bargain Days Are Behind Us (Downgrade)</a></div>
+      <div class="item-title-zh">Science Applications International 降级：廉价的日子已经过去</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stock · downgrade · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Science Applications International has been downgraded by analysts. The market indicates that previous bargain investment opportunities are no longer available.</p>
+      <p class="summary-zh">分析师下调了 Science Applications International 的评级。市场信号显示，该股此前的低价买入机会已不复存在。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="FINA" data-tags="[&quot;stock&quot;, &quot;finance&quot;, &quot;water&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974868-consolidated-water-strong-balance-sheet-still-waiting-for-hawaii?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Consolidated Water: Strong Balance Sheet, Still Waiting For Hawaii (Rating Downgrade)</a></div>
+      <div class="item-title-zh">Consolidated Water 评级下调：资产负债表稳健，但仍需等待夏威夷项目进展</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stock · finance · water</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Consolidated Water faces a rating downgrade despite its strong balance sheet. Investors remain cautious as the company awaits critical developments in Hawaii.</p>
+      <p class="summary-zh">尽管 Consolidated Water 财务状况稳健，但评级仍遭到下调。公司在夏威夷的项目进展缓慢，令投资者持审慎态度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;pony.ai&quot;, &quot;autonomous&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974867-pony-ai-commercial-success-may-not-translate-into-shareholder-returns?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pony AI: Commercial Success May Not Translate Into Shareholder Returns</a></div>
+      <div class="item-title-zh">Pony AI：商业成功未必能转化为股东回报</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">pony.ai · autonomous · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Analysts warn that while Pony AI may achieve commercial milestones, it does not necessarily guarantee profitability for shareholders. The company faces significant challenges in translating innovation into stock value.</p>
+      <p class="summary-zh">分析师指出，小马智行虽然在商业层面取得进展，但这未必能直接转化为股东的回报。公司在实现盈利和提升股价方面仍面临挑战。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;investment&quot;, &quot;yield&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974866-chimera-investment-high-yields-across-the-capital-structure-after-volatile-q3?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Chimera Investment Corporation: High Yields Across The Capital Structure After A Volatile Q3 2026</a></div>
+      <div class="item-title-zh">Chimera Investment Corporation：三季度波动后的高收益表现</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · investment · yield</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Chimera Investment Corporation reported high yields across its capital structure following a volatile third quarter in 2026. The company remains a focal point for income-oriented investors.</p>
+      <p class="summary-zh">Chimera Investment Corporation 在经历 2026 年第三季度的波动后，资本结构中仍保持了高收益率。该标的持续受到追求分红的投资者关注。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;investing&quot;, &quot;finance&quot;, &quot;taxes&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?</a></div>
+      <div class="item-title-zh">投资建议：卖出共同基金进行税损收割是否明智？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">investing · finance · taxes</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An investor is questioning their advisor&#x27;s suggestion to sell mutual funds to implement tax-loss harvesting. They are concerned about the actual success and necessity of this financial strategy.</p>
+      <p class="summary-zh">一位投资者对理财顾问提出的“卖出共同基金进行税损收割”的建议表示怀疑。他们希望了解该策略在实际操作中的有效性与可行性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;trustpilot&quot;, &quot;business&quot;, &quot;growth&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974878-trustpilot-group-plc-trtpf-north-american-strategy-deep-dive-efficient-growth-and-market?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trustpilot Group plc (TRTPF) North American Strategy Deep Dive: Efficient Growth and Market Opportunity - Slideshow</a></div>
+      <div class="item-title-zh">Trustpilot Group 北美战略深度解析</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">trustpilot · business · growth</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This presentation explores Trustpilot&#x27;s growth strategy and market opportunities in North America. It highlights the company&#x27;s commitment to efficient scaling in the competitive review platform market.</p>
+      <p class="summary-zh">本幻灯片深入分析了 Trustpilot 在北美的增长战略与市场机遇。文章重点强调了公司在竞争激烈的评价市场中实现高效扩张的计划。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;openai&quot;, &quot;nvidia&quot;, &quot;finance&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances</a></div>
+      <div class="item-title-zh">OpenAI 财务状况引忧虑，AI 概念股全线下跌</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · nvidia · finance · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Tech stocks like Nvidia and Oracle fell following reports that OpenAI&#x27;s financial performance is lagging behind internal projections. Market confidence in AI-related companies has been shaken by this news.</p>
+      <p class="summary-zh">受 OpenAI 财务表现不及内部预期这一报告影响，英伟达、甲骨文等 AI 相关股票出现下跌。市场对于 AI 行业增长的信心受到了一定冲击。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;retirement&quot;, &quot;finance&quot;, &quot;tax&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?</a></div>
+      <div class="item-title-zh">400 万美元 401(k) 退休金面临高额税收吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · finance · tax</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A couple nearing retirement is worried about the tax implications of their $4 million traditional 401(k). They are seeking advice on how to manage their pension and Social Security income effectively.</p>
+      <p class="summary-zh">一对即将退休的夫妇对他们名下 400 万美元的 401(k) 养老金可能带来的税务负担感到担忧。他们正在寻求管理养老金和社保收入的专业建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="SCI" data-tags="[&quot;biology&quot;, &quot;science&quot;, &quot;microbiome&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Your gut microbiome may be unique enough to single you out in a crowd</a></div>
+      <div class="item-title-zh">肠道微生物组的独特性可用于身份识别</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">biology · science · microbiome</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A study of nearly 500 people suggests that gut microbiome signatures are unique enough to identify individuals. This finding highlights the potential for biological tracing in scientific research.</p>
+      <p class="summary-zh">一项针对近 500 人的研究表明，每个人的肠道微生物组特征具有高度独特性，甚至可用于个人身份识别。这一发现展示了生物特征追踪的潜在科研价值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;theatre&quot;, &quot;music&quot;, &quot;arts&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">New Scientist recommends a modern take on Hamlet, with added Radiohead</a></div>
+      <div class="item-title-zh">新科学杂志推荐：融合 Radiohead 音乐的现代版《哈姆雷特》</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">theatre · music · arts</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The magazine recommends a creative adaptation of Shakespeare&#x27;s Hamlet, titled &#x27;Hail to the Thief&#x27;, which incorporates Radiohead&#x27;s music. This production offers a fresh perspective on human nature through a scientific and artistic lens.</p>
+      <p class="summary-zh">《新科学家》杂志推荐了名为《Hail to the Thief》的《哈姆雷特》改编剧。该剧巧妙融合了 Radiohead 的音乐与戏剧元素，以独特视角探讨人性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;tech&quot;, &quot;space&quot;, &quot;ai&quot;, &quot;medicine&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Download: Air-breathing satellites and AI’s drug industry takeover</a></div>
+      <div class="item-title-zh">今日下载：吸气式卫星与 AI 接管医药行业</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tech · space · ai · medicine</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This newsletter covers the development of air-breathing engines for low-Earth orbit satellites. It also examines how AI is increasingly dominating the pharmaceutical development industry.</p>
+      <p class="summary-zh">本期简报讨论了近地轨道卫星用的吸气式发动机技术，并分析了 AI 如何在医药研发行业中占据主导地位。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;ecology&quot;, &quot;nature&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602590-long-term-stewardship-the-overlooked-key-to-nature-recovery/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Long-term stewardship: the overlooked key to nature recovery</a></div>
+      <div class="item-title-zh">长期管理：被忽视的自然恢复关键</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ecology · nature · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Effective nature conservation requires long-term commitment, yet most funding remains short-term. Experts argue for sustainable stewardship to ensure habitats can mature properly.</p>
+      <p class="summary-zh">自然的有效恢复需要长期投入，但目前多数保护资金仅能提供短期支持。专家指出，可持续的管理策略才是生态环境恢复的关键。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;nature&quot;, &quot;environment&quot;, &quot;climate&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why saving nature takes more than conservation</a></div>
+      <div class="item-title-zh">为何拯救自然不仅仅是保护环境？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nature · environment · climate</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Conservation alone is insufficient to tackle habitat fragmentation and climate change. Experts suggest a more holistic and shared response is needed to halt wildlife decline.</p>
+      <p class="summary-zh">仅靠保护行动已不足以解决栖息地碎片化与气候变化问题。专家建议采取更全面、协作的方案，以遏制野生动植物数量的持续下降。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;space&quot;, &quot;tech&quot;, &quot;satellite&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Air-breathing engines are in a race for the lowest Earth orbits</a></div>
+      <div class="item-title-zh">近地轨道竞赛：吸气式发动机技术解析</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">space · tech · satellite</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nations are racing to dominate low-Earth orbit using new propulsion systems. Air-breathing engines allow satellites to scoop up atmospheric gases to sustain flight in extremely low orbits.</p>
+      <p class="summary-zh">多国正在轨道飞行领域展开竞争，吸气式发动机成为抢占近地轨道的关键。该技术通过收集大气气体提供动力，使卫星能在极低轨道运行。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="WORLD" data-tags="[&quot;forum&quot;, &quot;community&quot;, &quot;moderation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262309#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[问与答] 为什么会出现“发布这个内容需要你已经注册满 95 天”</a></div>
+      <div class="item-title-zh">问与答：关于论坛注册期限发帖限制的疑惑</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">forum · community · moderation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A user questions why they are unable to post on a forum despite having registered for a while. They suspect it might be due to sensitive content, even though their post seems benign.</p>
+      <p class="summary-zh">有用户发帖询问为何受到“需注册满 95 天”的发布限制。用户对于论坛的过滤规则感到疑惑，试图寻求社区的解答。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;social&quot;, &quot;society&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?</a></div>
+      <div class="item-title-zh">关于 66 岁护士贫困现状引发的网络舆论争议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">social · society · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The public discourse regarding a 66-year-old nurse with only $500 in savings has been harsh. Critics argue that judging the individual without knowing the full context is unfair.</p>
+      <p class="summary-zh">近期关于一名仅有 500 美元储蓄的 66 岁护士的讨论引发了舆论关注。评论者认为，在缺乏详细背景的情况下对当事人进行指责是不公正的。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;nvidia&quot;, &quot;trump&quot;, &quot;ai&quot;, &quot;chips&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trump defends Jensen Huang day after Nvidia CEO&#x27;s grilling in Congress</a></div>
+      <div class="item-title-zh">特朗普为黄仁勋辩护</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · trump · ai · chips</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">US President Trump defended Nvidia CEO Jensen Huang following Congressional scrutiny. Trump described AI chips as the world&#x27;s most powerful weapons and emphasized the need for national protection.</p>
+      <p class="summary-zh">在英伟达 CEO 黄仁勋受国会质询后，美国总统特朗普公开为其辩护。特朗普称人工智能芯片是“世界上最强大的武器”，并强调必须保护英伟达。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;russia&quot;, &quot;accident&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Five killed in explosives accident at Russian nuclear centre, officials say</a></div>
+      <div class="item-title-zh">俄罗斯核中心发生爆炸事故，五人死亡</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">russia · accident · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Five people were killed in an explosives accident at a research facility in Sarov, Russia. Officials have confirmed there is no environmental or public safety threat resulting from the incident.</p>
+      <p class="summary-zh">俄罗斯萨罗夫的一处研究设施发生爆炸事故，造成五人遇难。官方随后表示，此次事故不会对周边环境及公众安全构成威胁。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;bbc&quot;, &quot;media&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">BBC boss warns of &#x27;real jeopardy&#x27; for UK media as licence fee decision looms</a></div>
+      <div class="item-title-zh">英国媒体高管警告：执照费决策带来生存危机</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bbc · media · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The BBC faces significant uncertainty as the decision on the TV licence fee approaches. Executives warn that expanding the fee to streaming services could threaten the industry&#x27;s stability.</p>
+      <p class="summary-zh">随着电视执照费决策日趋临近，BBC 面临巨大的不确定性。高管警告称，将执照费扩展至流媒体服务可能会使行业陷入生存危机。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;recommendation&quot;, &quot;media&quot;, &quot;culture&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/120038" target="_blank" rel="noopener" onclick="event.stopPropagation()">本周看什么 | 最近值得一看的 9 部作品</a></div>
+      <div class="item-title-zh">本周看什么：近期 9 部优秀作品推荐</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">recommendation · media · culture</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article recommends nine recent works across film, documentaries, and reality shows. These curated titles are highlighted for their high quality and viewing value.</p>
+      <p class="summary-zh">少数派推荐了近期值得关注的九部作品，涵盖电影、纪录片及真人秀。这些内容凭借出色的质量获得了平台的重点推荐。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;crime&quot;, &quot;hongkong&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Hong Kong influencer Abby Choi&#x27;s ex-husband and in-laws convicted of her brutal murder</a></div>
+      <div class="item-title-zh">香港名媛蔡天凤谋杀案：前夫及前公婆被定罪</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 10h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">crime · hongkong · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The ex-husband and in-laws of Hong Kong influencer Abby Choi have been convicted of her murder. The case shocked the city due to the victim&#x27;s profile and the brutality of the crime.</p>
+      <p class="summary-zh">香港名媛蔡天凤谋杀案宣判，其前夫及其前公婆被定罪。由于案件性质极端残酷且受害者背景知名，该事件在当地引发了巨大震动。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;venezuela&quot;, &quot;politics&quot;, &quot;election&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Exiled opposition leader Edmundo González returns to Venezuela</a></div>
+      <div class="item-title-zh">委内瑞拉反对派领导人 Edmundo González 回国</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 11h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">venezuela · politics · election</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Exiled opposition leader Edmundo González has returned to Venezuela. He is widely considered the rightful winner of the disputed 2024 election against Nicolás Maduro.</p>
+      <p class="summary-zh">流亡的反对派领导人埃德蒙多·冈萨雷斯回到了委内瑞拉。许多人认为他是 2024 年选举的合法胜出者，该选举结果目前仍存在争议。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">32 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">15:37 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+<a class="archive-date" href="/archive/2026-11-17.html">2026-11-17</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-04';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

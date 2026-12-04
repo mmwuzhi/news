@@ -6,6 +6,416 @@
   "language": "zh-cn",
   "items": [
     {
+      "id": "https://www.v2ex.com/t/1262313#reply0",
+      "url": "https://www.v2ex.com/t/1262313#reply0",
+      "title": "用豆包工作给 magpie 写了个 V2EX AI 插件",
+      "content_html": "<p><strong>[分享创造] 用豆包工作给 magpie 写了个 V2EX AI 插件</strong></p><p>The author developed a V2EX plugin for magpie using Doubao&#x27;s AI tools to track model usage. The project was built entirely using Deepseek and is available on GitHub.</p><p>作者利用豆包工作流和 Deepseek 开发了一款 V2EX 的 magpie 插件。该插件旨在方便用户监控模型使用额度，目前已在 GitHub 开源。</p><p>Tags: v2ex · magpie · ai · plugin</p>",
+      "date_published": "2026-12-04T15:32:44+00:00",
+      "tags": [
+        "v2ex",
+        "magpie",
+        "ai",
+        "plugin"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4974869-science-applications-international-the-bargain-days-are-behind-us-downgrade?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4974869-science-applications-international-the-bargain-days-are-behind-us-downgrade?source=feed_all_articles",
+      "title": "Science Applications International 降级：廉价的日子已经过去",
+      "content_html": "<p><strong>Science Applications International: The Bargain Days Are Behind Us (Downgrade)</strong></p><p>Science Applications International has been downgraded by analysts. The market indicates that previous bargain investment opportunities are no longer available.</p><p>分析师下调了 Science Applications International 的评级。市场信号显示，该股此前的低价买入机会已不复存在。</p><p>Tags: stock · downgrade · finance</p>",
+      "date_published": "2026-12-04T15:30:02+00:00",
+      "tags": [
+        "stock",
+        "downgrade",
+        "finance"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262312#reply0",
+      "url": "https://www.v2ex.com/t/1262312#reply0",
+      "title": "在加拿大放置 Mac mini，为 Claude Code 开发者提供远程服务",
+      "content_html": "<p><strong>[推广] 在加拿大放了几台 Mac mini，专门给用 Claude Code 的开发者远程使用</strong></p><p>The author is renting out physical Mac minis located in Canada to developers needing stable macOS environments for Claude Code. This service avoids proxy issues associated with virtualized environments.</p><p>作者在加拿大托管了物理 Mac mini，专门出租给有远程开发需求的 Claude Code 用户。相比虚拟环境，物理机能提供更稳定且免代理的使用体验。</p><p>Tags: macos · claude · devops · cloud</p>",
+      "date_published": "2026-12-04T15:28:50+00:00",
+      "tags": [
+        "macos",
+        "claude",
+        "devops",
+        "cloud"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4974868-consolidated-water-strong-balance-sheet-still-waiting-for-hawaii?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4974868-consolidated-water-strong-balance-sheet-still-waiting-for-hawaii?source=feed_all_articles",
+      "title": "Consolidated Water 评级下调：资产负债表稳健，但仍需等待夏威夷项目进展",
+      "content_html": "<p><strong>Consolidated Water: Strong Balance Sheet, Still Waiting For Hawaii (Rating Downgrade)</strong></p><p>Consolidated Water faces a rating downgrade despite its strong balance sheet. Investors remain cautious as the company awaits critical developments in Hawaii.</p><p>尽管 Consolidated Water 财务状况稳健，但评级仍遭到下调。公司在夏威夷的项目进展缓慢，令投资者持审慎态度。</p><p>Tags: stock · finance · water</p>",
+      "date_published": "2026-12-04T15:28:21+00:00",
+      "tags": [
+        "stock",
+        "finance",
+        "water"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262311#reply0",
+      "url": "https://www.v2ex.com/t/1262311#reply0",
+      "title": "自制在线人声分离工具，支持多种音频格式",
+      "content_html": "<p><strong>[分享创造] 做了个在线人声分离工具，一首歌大概一分钟出人声和伴奏，求拍砖</strong></p><p>The creator launched an online tool called duostem.app to separate vocals and instrumentals from songs in about a minute. The project currently processes audio on a server and is seeking user feedback to improve accuracy.</p><p>开发者推出了名为 duostem.app 的在线工具，可在一分钟内实现音频人声与伴奏的分离。该项目目前仍在测试阶段，作者希望能通过用户反馈优化算法。</p><p>Tags: ai · audio · webtool</p>",
+      "date_published": "2026-12-04T15:26:58+00:00",
+      "tags": [
+        "ai",
+        "audio",
+        "webtool"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4974867-pony-ai-commercial-success-may-not-translate-into-shareholder-returns?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4974867-pony-ai-commercial-success-may-not-translate-into-shareholder-returns?source=feed_all_articles",
+      "title": "Pony AI：商业成功未必能转化为股东回报",
+      "content_html": "<p><strong>Pony AI: Commercial Success May Not Translate Into Shareholder Returns</strong></p><p>Analysts warn that while Pony AI may achieve commercial milestones, it does not necessarily guarantee profitability for shareholders. The company faces significant challenges in translating innovation into stock value.</p><p>分析师指出，小马智行虽然在商业层面取得进展，但这未必能直接转化为股东的回报。公司在实现盈利和提升股价方面仍面临挑战。</p><p>Tags: pony.ai · autonomous · finance</p>",
+      "date_published": "2026-12-04T15:25:12+00:00",
+      "tags": [
+        "pony.ai",
+        "autonomous",
+        "finance"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262310#reply0",
+      "url": "https://www.v2ex.com/t/1262310#reply0",
+      "title": "CDN 与 AI 模型折扣资源推广",
+      "content_html": "<p><strong>[推广] CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 一手资源全网最底</strong></p><p>A provider is offering discounted rates for various cloud services including Alibaba, Tencent, AWS, and GCP. They also provide access to AI model services at reduced pricing.</p><p>推广信息显示，多款主流云服务及 AI 模型资源正在进行折扣促销。服务覆盖阿里云、腾讯云、AWS 等多个平台。</p><p>Tags: cloud · cdn · ai · discount</p>",
+      "date_published": "2026-12-04T15:19:24+00:00",
+      "tags": [
+        "cloud",
+        "cdn",
+        "ai",
+        "discount"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4974866-chimera-investment-high-yields-across-the-capital-structure-after-volatile-q3?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4974866-chimera-investment-high-yields-across-the-capital-structure-after-volatile-q3?source=feed_all_articles",
+      "title": "Chimera Investment Corporation：三季度波动后的高收益表现",
+      "content_html": "<p><strong>Chimera Investment Corporation: High Yields Across The Capital Structure After A Volatile Q3 2026</strong></p><p>Chimera Investment Corporation reported high yields across its capital structure following a volatile third quarter in 2026. The company remains a focal point for income-oriented investors.</p><p>Chimera Investment Corporation 在经历 2026 年第三季度的波动后，资本结构中仍保持了高收益率。该标的持续受到追求分红的投资者关注。</p><p>Tags: finance · investment · yield</p>",
+      "date_published": "2026-12-04T15:18:52+00:00",
+      "tags": [
+        "finance",
+        "investment",
+        "yield"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262309#reply0",
+      "url": "https://www.v2ex.com/t/1262309#reply0",
+      "title": "问与答：关于论坛注册期限发帖限制的疑惑",
+      "content_html": "<p><strong>[问与答] 为什么会出现“发布这个内容需要你已经注册满 95 天”</strong></p><p>A user questions why they are unable to post on a forum despite having registered for a while. They suspect it might be due to sensitive content, even though their post seems benign.</p><p>有用户发帖询问为何受到“需注册满 95 天”的发布限制。用户对于论坛的过滤规则感到疑惑，试图寻求社区的解答。</p><p>Tags: forum · community · moderation</p>",
+      "date_published": "2026-12-04T15:17:12+00:00",
+      "tags": [
+        "forum",
+        "community",
+        "moderation"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "title": "关于 66 岁护士贫困现状引发的网络舆论争议",
+      "content_html": "<p><strong>‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?</strong></p><p>The public discourse regarding a 66-year-old nurse with only $500 in savings has been harsh. Critics argue that judging the individual without knowing the full context is unfair.</p><p>近期关于一名仅有 500 美元储蓄的 66 岁护士的讨论引发了舆论关注。评论者认为，在缺乏详细背景的情况下对当事人进行指责是不公正的。</p><p>Tags: social · society · finance</p>",
+      "date_published": "2026-12-04T15:15:00+00:00",
+      "tags": [
+        "social",
+        "society",
+        "finance"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4974878-trustpilot-group-plc-trtpf-north-american-strategy-deep-dive-efficient-growth-and-market?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4974878-trustpilot-group-plc-trtpf-north-american-strategy-deep-dive-efficient-growth-and-market?source=feed_all_articles",
+      "title": "Trustpilot Group 北美战略深度解析",
+      "content_html": "<p><strong>Trustpilot Group plc (TRTPF) North American Strategy Deep Dive: Efficient Growth and Market Opportunity - Slideshow</strong></p><p>This presentation explores Trustpilot&#x27;s growth strategy and market opportunities in North America. It highlights the company&#x27;s commitment to efficient scaling in the competitive review platform market.</p><p>本幻灯片深入分析了 Trustpilot 在北美的增长战略与市场机遇。文章重点强调了公司在竞争激烈的评价市场中实现高效扩张的计划。</p><p>Tags: trustpilot · business · growth</p>",
+      "date_published": "2026-12-04T15:12:23+00:00",
+      "tags": [
+        "trustpilot",
+        "business",
+        "growth"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "title": "特朗普为黄仁勋辩护",
+      "content_html": "<p><strong>Trump defends Jensen Huang day after Nvidia CEO&#x27;s grilling in Congress</strong></p><p>US President Trump defended Nvidia CEO Jensen Huang following Congressional scrutiny. Trump described AI chips as the world&#x27;s most powerful weapons and emphasized the need for national protection.</p><p>在英伟达 CEO 黄仁勋受国会质询后，美国总统特朗普公开为其辩护。特朗普称人工智能芯片是“世界上最强大的武器”，并强调必须保护英伟达。</p><p>Tags: nvidia · trump · ai · chips</p>",
+      "date_published": "2026-12-04T15:08:12+00:00",
+      "tags": [
+        "nvidia",
+        "trump",
+        "ai",
+        "chips"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "title": "Jensen Huang 的国会证词引发争议",
+      "content_html": "<p><strong>Jensen Huang’s testimony does not compute</strong></p><p>Nvidia CEO Jensen Huang faced intense scrutiny during his recent hearings in Washington. His performance, both in private sessions and public hearings, failed to satisfy many lawmakers.</p><p>英伟达 CEO 黄仁勋近期在华盛顿接受国会质询时面临严格审查。无论是在闭门会议还是公开听证会上，他的回答均未能让立法者满意。</p><p>Tags: nvidia · ai · politics · regulation</p>",
+      "date_published": "2026-12-04T15:03:43+00:00",
+      "tags": [
+        "nvidia",
+        "ai",
+        "politics",
+        "regulation"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "title": "OpenAI 财务状况引忧虑，AI 概念股全线下跌",
+      "content_html": "<p><strong>Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances</strong></p><p>Tech stocks like Nvidia and Oracle fell following reports that OpenAI&#x27;s financial performance is lagging behind internal projections. Market confidence in AI-related companies has been shaken by this news.</p><p>受 OpenAI 财务表现不及内部预期这一报告影响，英伟达、甲骨文等 AI 相关股票出现下跌。市场对于 AI 行业增长的信心受到了一定冲击。</p><p>Tags: openai · nvidia · finance · stocks</p>",
+      "date_published": "2026-12-04T15:03:00+00:00",
+      "tags": [
+        "openai",
+        "nvidia",
+        "finance",
+        "stocks"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "title": "Pixel Watch 5 优惠活动延续",
+      "content_html": "<p><strong>The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday</strong></p><p>The Google Pixel Watch 5 remains discounted at Amazon following the Black Friday sale. Customers can still purchase the device for $284.99, a significant drop from its original price.</p><p>黑色星期五促销结束后，谷歌 Pixel Watch 5 在亚马逊上的折扣依然有效。消费者仍能以 284.99 美元的优惠价格购买该款智能手表。</p><p>Tags: google · smartwatch · shopping</p>",
+      "date_published": "2026-12-04T15:01:58+00:00",
+      "tags": [
+        "google",
+        "smartwatch",
+        "shopping"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "title": "400 万美元 401(k) 退休金面临高额税收吗？",
+      "content_html": "<p><strong>We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?</strong></p><p>A couple nearing retirement is worried about the tax implications of their $4 million traditional 401(k). They are seeking advice on how to manage their pension and Social Security income effectively.</p><p>一对即将退休的夫妇对他们名下 400 万美元的 401(k) 养老金可能带来的税务负担感到担忧。他们正在寻求管理养老金和社保收入的专业建议。</p><p>Tags: retirement · finance · tax</p>",
+      "date_published": "2026-12-04T15:00:00+00:00",
+      "tags": [
+        "retirement",
+        "finance",
+        "tax"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "肠道微生物组的独特性可用于身份识别",
+      "content_html": "<p><strong>Your gut microbiome may be unique enough to single you out in a crowd</strong></p><p>A study of nearly 500 people suggests that gut microbiome signatures are unique enough to identify individuals. This finding highlights the potential for biological tracing in scientific research.</p><p>一项针对近 500 人的研究表明，每个人的肠道微生物组特征具有高度独特性，甚至可用于个人身份识别。这一发现展示了生物特征追踪的潜在科研价值。</p><p>Tags: biology · science · microbiome</p>",
+      "date_published": "2026-12-04T15:00:00+00:00",
+      "tags": [
+        "biology",
+        "science",
+        "microbiome"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "OpenAI 意外解决计算机科学难题",
+      "content_html": "<p><strong>OpenAI solved a huge problem in computer science and didn’t even notice</strong></p><p>An AI-generated mathematics paper from OpenAI reportedly contains a solution to a long-standing difficult problem. The discovery was so subtle that even OpenAI researchers did not initially realize the model&#x27;s achievement.</p><p>OpenAI 发布的一篇 AI 生成的数学论文中，意外包含了一个长期未解难题的解决方案。据悉，该项发现极为隐蔽，连 OpenAI 的研究人员最初也未能察觉。</p><p>Tags: openai · math · ai</p>",
+      "date_published": "2026-12-04T14:00:00+00:00",
+      "tags": [
+        "openai",
+        "math",
+        "ai"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "title": "Kindle 阅读器终于成为了出色的电子设备",
+      "content_html": "<p><strong>The Kindle is finally a great gadget</strong></p><p>The Kindle has evolved from a simple hardware rectangle into a truly impressive gadget. Recent improvements have finally made Amazon&#x27;s e-readers stand out in the tech market.</p><p>Kindle 阅读器已从单一的硬件形态进化为一款真正令人印象深刻的设备。近期的一系列改进使这款电子阅读器在科技市场中脱颖而出。</p><p>Tags: amazon · kindle · ereader</p>",
+      "date_published": "2026-12-04T14:00:00+00:00",
+      "tags": [
+        "amazon",
+        "kindle",
+        "ereader"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "新科学杂志推荐：融合 Radiohead 音乐的现代版《哈姆雷特》",
+      "content_html": "<p><strong>New Scientist recommends a modern take on Hamlet, with added Radiohead</strong></p><p>The magazine recommends a creative adaptation of Shakespeare&#x27;s Hamlet, titled &#x27;Hail to the Thief&#x27;, which incorporates Radiohead&#x27;s music. This production offers a fresh perspective on human nature through a scientific and artistic lens.</p><p>《新科学家》杂志推荐了名为《Hail to the Thief》的《哈姆雷特》改编剧。该剧巧妙融合了 Radiohead 的音乐与戏剧元素，以独特视角探讨人性。</p><p>Tags: theatre · music · arts</p>",
+      "date_published": "2026-12-04T14:00:00+00:00",
+      "tags": [
+        "theatre",
+        "music",
+        "arts"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "title": "DoorDash 系统遭“自动 AI 工具”攻击",
+      "content_html": "<p><strong>DoorDash systems were hacked using ‘automated AI tools’</strong></p><p>DoorDash suffered a data breach in November where hackers used automated AI tools to access user information. The company has begun contacting affected users whose address and contact data were exposed.</p><p>DoorDash 系统在 11 月遭遇黑客入侵，对方利用自动化 AI 工具窃取了用户数据。目前公司已联系受影响的用户，被泄露的信息包含地址及联系方式。</p><p>Tags: doordash · cybersecurity · ai</p>",
+      "date_published": "2026-12-04T13:57:34+00:00",
+      "tags": [
+        "doordash",
+        "cybersecurity",
+        "ai"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "title": "俄罗斯核中心发生爆炸事故，五人死亡",
+      "content_html": "<p><strong>Five killed in explosives accident at Russian nuclear centre, officials say</strong></p><p>Five people were killed in an explosives accident at a research facility in Sarov, Russia. Officials have confirmed there is no environmental or public safety threat resulting from the incident.</p><p>俄罗斯萨罗夫的一处研究设施发生爆炸事故，造成五人遇难。官方随后表示，此次事故不会对周边环境及公众安全构成威胁。</p><p>Tags: russia · accident · news</p>",
+      "date_published": "2026-12-04T13:27:11+00:00",
+      "tags": [
+        "russia",
+        "accident",
+        "news"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "title": "今日下载：吸气式卫星与 AI 接管医药行业",
+      "content_html": "<p><strong>The Download: Air-breathing satellites and AI’s drug industry takeover</strong></p><p>This newsletter covers the development of air-breathing engines for low-Earth orbit satellites. It also examines how AI is increasingly dominating the pharmaceutical development industry.</p><p>本期简报讨论了近地轨道卫星用的吸气式发动机技术，并分析了 AI 如何在医药研发行业中占据主导地位。</p><p>Tags: tech · space · ai · medicine</p>",
+      "date_published": "2026-12-04T13:10:00+00:00",
+      "tags": [
+        "tech",
+        "space",
+        "ai",
+        "medicine"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602590-long-term-stewardship-the-overlooked-key-to-nature-recovery/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602590-long-term-stewardship-the-overlooked-key-to-nature-recovery/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "长期管理：被忽视的自然恢复关键",
+      "content_html": "<p><strong>Long-term stewardship: the overlooked key to nature recovery</strong></p><p>Effective nature conservation requires long-term commitment, yet most funding remains short-term. Experts argue for sustainable stewardship to ensure habitats can mature properly.</p><p>自然的有效恢复需要长期投入，但目前多数保护资金仅能提供短期支持。专家指出，可持续的管理策略才是生态环境恢复的关键。</p><p>Tags: ecology · nature · science</p>",
+      "date_published": "2026-12-04T12:52:11+00:00",
+      "tags": [
+        "ecology",
+        "nature",
+        "science"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "为何拯救自然不仅仅是保护环境？",
+      "content_html": "<p><strong>Why saving nature takes more than conservation</strong></p><p>Conservation alone is insufficient to tackle habitat fragmentation and climate change. Experts suggest a more holistic and shared response is needed to halt wildlife decline.</p><p>仅靠保护行动已不足以解决栖息地碎片化与气候变化问题。专家建议采取更全面、协作的方案，以遏制野生动植物数量的持续下降。</p><p>Tags: nature · environment · climate</p>",
+      "date_published": "2026-12-04T12:51:01+00:00",
+      "tags": [
+        "nature",
+        "environment",
+        "climate"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "title": "英国媒体高管警告：执照费决策带来生存危机",
+      "content_html": "<p><strong>BBC boss warns of &#x27;real jeopardy&#x27; for UK media as licence fee decision looms</strong></p><p>The BBC faces significant uncertainty as the decision on the TV licence fee approaches. Executives warn that expanding the fee to streaming services could threaten the industry&#x27;s stability.</p><p>随着电视执照费决策日趋临近，BBC 面临巨大的不确定性。高管警告称，将执照费扩展至流媒体服务可能会使行业陷入生存危机。</p><p>Tags: bbc · media · politics</p>",
+      "date_published": "2026-12-04T12:00:42+00:00",
+      "tags": [
+        "bbc",
+        "media",
+        "politics"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://sspai.com/post/120038",
+      "url": "https://sspai.com/post/120038",
+      "title": "本周看什么：近期 9 部优秀作品推荐",
+      "content_html": "<p><strong>本周看什么 | 最近值得一看的 9 部作品</strong></p><p>The article recommends nine recent works across film, documentaries, and reality shows. These curated titles are highlighted for their high quality and viewing value.</p><p>少数派推荐了近期值得关注的九部作品，涵盖电影、纪录片及真人秀。这些内容凭借出色的质量获得了平台的重点推荐。</p><p>Tags: recommendation · media · culture</p>",
+      "date_published": "2026-12-04T10:39:05+00:00",
+      "tags": [
+        "recommendation",
+        "media",
+        "culture"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "title": "AI 如何从内部劫持医药行业",
+      "content_html": "<p><strong>Here’s how AI is hijacking the drug industry from the inside</strong></p><p>Anthropic&#x27;s CEO and other experts suggest that AI is revolutionizing drug discovery from the ground up. The pharmaceutical industry is witnessing a shift as AI models take control of critical development phases.</p><p>Anthropic CEO 等人指出，AI 正从研发核心重塑整个医药产业。随着 AI 模型介入关键环节，医药开发模式正在发生深刻变革。</p><p>Tags: ai · pharma · medicine</p>",
+      "date_published": "2026-12-04T10:00:00+00:00",
+      "tags": [
+        "ai",
+        "pharma",
+        "medicine"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "title": "近地轨道竞赛：吸气式发动机技术解析",
+      "content_html": "<p><strong>Air-breathing engines are in a race for the lowest Earth orbits</strong></p><p>Nations are racing to dominate low-Earth orbit using new propulsion systems. Air-breathing engines allow satellites to scoop up atmospheric gases to sustain flight in extremely low orbits.</p><p>多国正在轨道飞行领域展开竞争，吸气式发动机成为抢占近地轨道的关键。该技术通过收集大气气体提供动力，使卫星能在极低轨道运行。</p><p>Tags: space · tech · satellite</p>",
+      "date_published": "2026-12-04T10:00:00+00:00",
+      "tags": [
+        "space",
+        "tech",
+        "satellite"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "title": "香港名媛蔡天凤谋杀案：前夫及前公婆被定罪",
+      "content_html": "<p><strong>Hong Kong influencer Abby Choi&#x27;s ex-husband and in-laws convicted of her brutal murder</strong></p><p>The ex-husband and in-laws of Hong Kong influencer Abby Choi have been convicted of her murder. The case shocked the city due to the victim&#x27;s profile and the brutality of the crime.</p><p>香港名媛蔡天凤谋杀案宣判，其前夫及其前公婆被定罪。由于案件性质极端残酷且受害者背景知名，该事件在当地引发了巨大震动。</p><p>Tags: crime · hongkong · news</p>",
+      "date_published": "2026-12-04T04:38:48+00:00",
+      "tags": [
+        "crime",
+        "hongkong",
+        "news"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "title": "委内瑞拉反对派领导人 Edmundo González 回国",
+      "content_html": "<p><strong>Exiled opposition leader Edmundo González returns to Venezuela</strong></p><p>Exiled opposition leader Edmundo González has returned to Venezuela. He is widely considered the rightful winner of the disputed 2024 election against Nicolás Maduro.</p><p>流亡的反对派领导人埃德蒙多·冈萨雷斯回到了委内瑞拉。许多人认为他是 2024 年选举的合法胜出者，该选举结果目前仍存在争议。</p><p>Tags: venezuela · politics · election</p>",
+      "date_published": "2026-12-04T04:22:31+00:00",
+      "tags": [
+        "venezuela",
+        "politics",
+        "election"
+      ],
+      "_category": "WORLD"
+    },
+    {
       "id": "https://www.v2ex.com/t/1261941#reply0",
       "url": "https://www.v2ex.com/t/1261941#reply0",
       "title": "问与答：GPT今天下午又重置了",
@@ -2136,474 +2546,6 @@
         "ecommerce"
       ],
       "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale",
-      "url": "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale",
-      "title": "黑色星期五优惠：Zepath可充电AA电池12节装仅需24美元",
-      "content_html": "<p><strong>You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24</strong></p><p>Shoppers can grab a cost-effective 12-pack of rechargeable AA batteries on Amazon for Black Friday. This deal includes a charger, making it a great sustainable choice for gifts.</p><p>黑色星期五期间，消费者可以在亚马逊上以实惠的价格购买12节装的可充电AA电池。该套装含充电器，是节日礼物的可持续选择。</p><p>Tags: deals · hardware · batteries</p>",
-      "date_published": "2026-11-27T15:30:00+00:00",
-      "tags": [
-        "deals",
-        "hardware",
-        "batteries"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://cr.yp.to/proofs/falseccp.html",
-      "url": "https://cr.yp.to/proofs/falseccp.html",
-      "title": "错误的计算机检查证明",
-      "content_html": "<p><strong>False Computer-Checked Proofs</strong></p><p>This article explores the nuances of automated proof checking and the potential for errors in computational verification. It highlights the importance of human oversight in complex logic systems.</p><p>本文探讨了自动证明检查的细节，以及计算验证中出现错误的风险。它强调了在复杂逻辑系统中人工监督的重要性。</p><p>Tags: math · computation · logic</p>",
-      "date_published": "2026-11-27T15:26:09+00:00",
-      "tags": [
-        "math",
-        "computation",
-        "logic"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "title": "约翰·辛普森：随着严寒来临，乌克兰虽弯腰但未折断",
-      "content_html": "<p><strong>John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in</strong></p><p>As freezing temperatures descend on Ukraine, the nation prepares for another difficult winter of conflict. Experts assess the resilience of the Ukrainian people and the uncertainty surrounding the war&#x27;s conclusion.</p><p>随着严寒席卷乌克兰，该国正为又一个艰难的冬季做准备。专家们评估了乌克兰人民的韧性以及战争终局的不确定性。</p><p>Tags: ukraine · war · winter</p>",
-      "date_published": "2026-11-27T15:18:51+00:00",
-      "tags": [
-        "ukraine",
-        "war",
-        "winter"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-      "url": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-      "title": "黑色星期五优惠：AirPods Pro 3 暴降100美元",
-      "content_html": "<p><strong>Apple’s AirPods Pro 3 are a whopping $100 off for Black Friday</strong></p><p>Apple&#x27;s AirPods Pro 3 are seeing an unprecedented price drop to $149 for Black Friday. This marks one of the lowest price points ever for the company&#x27;s latest earbuds.</p><p>苹果AirPods Pro 3在黑色星期五期间降至史无前例的149美元。这标志着该公司最新款耳机创下了历史最低价。</p><p>Tags: apple · deals · audio</p>",
-      "date_published": "2026-11-27T15:15:28+00:00",
-      "tags": [
-        "apple",
-        "deals",
-        "audio"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "title": "感恩节游行改期，行进乐队陷入费用困境",
-      "content_html": "<p><strong>Marching bands scramble to cover costs after Thanksgiving parade rearranged</strong></p><p>Severe weather in New York forced the rescheduling of the Macy&#x27;s parade by two days. This caused significant logistical and financial headaches for participating marching bands.</p><p>纽约的恶劣天气迫使梅西百货游行改期两天。这给参与游行的行进乐队带来了巨大的物流和财务麻烦。</p><p>Tags: news · newyork · events</p>",
-      "date_published": "2026-11-27T15:15:19+00:00",
-      "tags": [
-        "news",
-        "newyork",
-        "events"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://bouncemarket.minhanhday.com/",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "title": "展示：bouncemarket——一个关于弹跳球的实时预测市场游戏",
-      "content_html": "<p><strong>Show HN: bouncemarket – a live prediction market game for a bouncing ball</strong></p><p>A new live prediction market game called bouncemarket allows users to bet on the physics of a bouncing ball. It combines real-time data with speculative gameplay.</p><p>名为bouncemarket的新型实时预测市场游戏允许用户对弹跳球的物理特性下注。它将实时数据与投机性玩法相结合。</p><p>Tags: game · web · market</p>",
-      "date_published": "2026-11-27T15:01:50+00:00",
-      "tags": [
-        "game",
-        "web",
-        "market"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "迷走神经刺激减缓胰腺癌的生长与扩散",
-      "content_html": "<p><strong>Vagus nerve stimulation slows growth and spread of pancreatic cancer</strong></p><p>Researchers have found that stimulating the vagus nerve can make pancreatic cancer tumors more responsive to immunotherapy. This promising study in mice offers new avenues for cancer treatment.</p><p>研究人员发现，刺激迷走神经可以使胰腺癌肿瘤对免疫疗法更加敏感。这项小鼠实验为癌症治疗提供了新思路。</p><p>Tags: science · cancer · health</p>",
-      "date_published": "2026-11-27T14:00:00+00:00",
-      "tags": [
-        "science",
-        "cancer",
-        "health"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "title": "下载：35岁以下创新者提名开放，通往大脑的仿生窗口",
-      "content_html": "<p><strong>The Download: Innovators Under 35 nominations are open, and a bionic window into the mind</strong></p><p>MIT Tech Review has opened nominations for their 2027 Innovators Under 35 list. The issue also explores cutting-edge research in brain-machine interfaces and prosthetics.</p><p>麻省理工科技评论已开启2027年“35岁以下创新者”名单的提名。该期内容还探讨了脑机接口和仿生假肢领域的前沿研究。</p><p>Tags: innovation · science · mit</p>",
-      "date_published": "2026-11-27T13:00:00+00:00",
-      "tags": [
-        "innovation",
-        "science",
-        "mit"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.kimi.ai/news/kimi-for-science-program",
-      "url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "title": "Kimi for Science：创造更多可能的科学想法",
-      "content_html": "<p><strong>Kimi for Science: More scientific ideas, made possible</strong></p><p>The Kimi platform for science is expanding, aiming to facilitate new scientific discoveries. It leverages AI to help researchers develop and explore complex hypotheses.</p><p>Kimi科学平台正在扩张，旨在促进新的科学发现。它利用人工智能帮助研究人员开发和探索复杂的假设。</p><p>Tags: ai · science · research</p>",
-      "date_published": "2026-11-27T12:03:11+00:00",
-      "tags": [
-        "ai",
-        "science",
-        "research"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "title": "2027年35岁以下创新者大赛正式开启",
-      "content_html": "<p><strong>Our 2027 Innovators Under 35 competition is now open</strong></p><p>Nominations are now being accepted for the 2027 Innovators Under 35 competition. The program seeks to highlight young pioneers in science and technology worldwide.</p><p>2027年“35岁以下创新者”大赛现已接受报名。该计划旨在表彰全球科技领域的年轻先驱。</p><p>Tags: innovation · mit · science</p>",
-      "date_published": "2026-11-27T10:48:47+00:00",
-      "tags": [
-        "innovation",
-        "mit",
-        "science"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "title": "尖端假肢如何帮助探索人类大脑",
-      "content_html": "<p><strong>How cutting-edge prosthetics can help probe the human mind</strong></p><p>Prosthetic devices are becoming increasingly sophisticated, offering insights into how the human brain adapts to sensory feedback. These tools are changing the lives of patients and advancing neuroscience.</p><p>假肢技术正变得日益精密，提供了关于人脑如何适应感官反馈的见解。这些工具正在改变患者的生活并推动神经科学的发展。</p><p>Tags: science · health · neuroscience</p>",
-      "date_published": "2026-11-27T10:00:00+00:00",
-      "tags": [
-        "science",
-        "health",
-        "neuroscience"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "新科学家书友会：尿液如何改变人类历史进程",
-      "content_html": "<p><strong>New Scientist Book Club: How urine changed the course of human history</strong></p><p>The &#x27;Age of Alchemy&#x27; book, which won a prestigious science prize, reveals the surprising historical role of urine in chemistry and culture. The New Scientist Book Club explores these fascinating insights.</p><p>荣获科学奖项的《炼金术时代》一书，揭示了尿液在化学和文化史上令人惊讶的角色。新科学家书友会探索了这些迷人的见解。</p><p>Tags: science · history · books</p>",
-      "date_published": "2026-11-27T09:30:00+00:00",
-      "tags": [
-        "science",
-        "history",
-        "books"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601043-read-an-extract-from-the-age-of-alchemy-by-kit-chapman/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601043-read-an-extract-from-the-age-of-alchemy-by-kit-chapman/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "阅读《炼金术时代》选段",
-      "content_html": "<p><strong>Read an extract from The Age of Alchemy by Kit Chapman</strong></p><p>This extract discusses the rediscovery of the Leiden Papyrus X. It highlights how ancient texts provide crucial context for the history of alchemy.</p><p>本选段讨论了莱顿纸莎草纸X的重新发现。它强调了古代文献如何为炼金术历史提供关键背景。</p><p>Tags: science · books · history</p>",
-      "date_published": "2026-11-27T09:25:00+00:00",
-      "tags": [
-        "science",
-        "books",
-        "history"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "title": "量子模拟器中观察到前所未见的粒子",
-      "content_html": "<p><strong>Zelensky criticises &#x27;strange&#x27; Trump-Putin friendship in BBC interview</strong></p><p>Physicists have identified a new class of particles in a quantum simulator that defies traditional classification. This discovery challenges our fundamental understanding of quantum mechanics.</p><p>物理学家在量子模拟器中识别出了一种挑战传统分类的新型粒子。这一发现挑战了我们对量子力学的基本理解。</p><p>Tags: science · physics · quantum</p>",
-      "date_published": "2026-11-27T09:07:48+00:00",
-      "tags": [
-        "science",
-        "physics",
-        "quantum"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "本周看什么：近期值得一看的8部作品",
-      "content_html": "<p><strong>Particles not seen before have been observed in a quantum simulator</strong></p><p>This curated list provides recommendations for eight must-watch films, series, and documentaries. It offers a diverse selection of international content for entertainment enthusiasts.</p><p>这份精选清单推荐了8部值得一看的电影、剧集和纪录片。它为娱乐爱好者提供了多样化的国际内容选择。</p><p>Tags: entertainment · movies · recommendations</p>",
-      "date_published": "2026-11-27T09:00:00+00:00",
-      "tags": [
-        "entertainment",
-        "movies",
-        "recommendations"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://sspai.com/post/119658",
-      "url": "https://sspai.com/post/119658",
-      "title": "领导人在西班牙最后一场选举辩论中发生冲突，住房问题主导议程",
-      "content_html": "<p><strong>本周看什么 | 最近值得一看的 8 部作品</strong></p><p>The final debate ahead of Spain&#x27;s election focused heavily on the housing crisis. Political leaders clashed over policy solutions to address the difficulty of home ownership.</p><p>西班牙选举前的最后一场辩论集中讨论了住房危机。政治领导人就解决拥有住房困难的政策方案发生了冲突。</p><p>Tags: spain · politics · news</p>",
-      "date_published": "2026-11-27T08:32:46+00:00",
-      "tags": [
-        "spain",
-        "politics",
-        "news"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://sspai.com/post/119632",
-      "url": "https://sspai.com/post/119632",
-      "title": "DART小行星偏转实验影响的首批图像",
-      "content_html": "<p><strong>派早报：1Password 确认内部系统遭入侵等</strong></p><p>The first images illustrating the physical impact of the DART experiment on an asteroid have been released. These visuals provide critical data on planetary defense strategies.</p><p>展示DART实验对小行星物理影响的首批图像已经发布。这些视觉资料为行星防御策略提供了关键数据。</p><p>Tags: space · science · nasa</p>",
-      "date_published": "2026-11-27T00:27:38+00:00",
-      "tags": [
-        "space",
-        "science",
-        "nasa"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "title": "泽连斯基在BBC采访中批评特朗普与普京的“奇怪”友谊",
-      "content_html": "<p><strong>First images of the impact of DART asteroid deflection experiment</strong></p><p>President Zelensky expresses frustration with the pace of peace talks in an interview with the BBC. He highlights his concerns regarding the diplomatic stance of the US towards Russia.</p><p>泽连斯基在接受BBC采访时对和平谈判的进展表示沮丧。他强调了对美国对俄外交立场的担忧。</p><p>Tags: zelensky · ukraine · politics</p>",
-      "date_published": "2026-11-26T17:24:37+00:00",
-      "tags": [
-        "zelensky",
-        "ukraine",
-        "politics"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260172#reply0",
-      "url": "https://www.v2ex.com/t/1260172#reply0",
-      "title": "有没有可以帮做网站的",
-      "content_html": "<p><strong>[分享创造] 有没有可以帮做网站的</strong></p><p>A user is seeking assistance to develop an internal training and examination platform for their company. They are looking for recommendations or solutions to build this web-based system.</p><p>用户正在寻求开发一套企业内部培训与考试平台的解决方案。他们希望获得相关的工具推荐或开发建议。</p><p>Tags: web · platform · development</p>",
-      "date_published": "2026-11-26T17:24:36+00:00",
-      "tags": [
-        "web",
-        "platform",
-        "development"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972318-rogers-sugar-inc-rsi-ca-q4-2026-earnings-call-transcript?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972318-rogers-sugar-inc-rsi-ca-q4-2026-earnings-call-transcript?source=feed_all_articles",
-      "title": "Rogers Sugar Inc. (RSI:CA) 2026财年第四季度财报电话会议实录",
-      "content_html": "<p><strong>Rogers Sugar Inc. (RSI:CA) Q4 2026 Earnings Call Transcript</strong></p><p>This article provides the transcript for the 2026 Q4 earnings call of Rogers Sugar Inc. It details the financial performance and future outlook of the company.</p><p>本文提供了罗杰斯糖业公司2026年第四季度财报会议的转录稿。内容涵盖了公司财务表现及未来预期。</p><p>Tags: earnings · finance · stocks</p>",
-      "date_published": "2026-11-26T17:11:32+00:00",
-      "tags": [
-        "earnings",
-        "finance",
-        "stocks"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://devnull.land/amd-specific-llama-cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "title": "针对 Llama.cpp 的 AMD 专用补丁",
-      "content_html": "<p><strong>AMD Specific Patches for Llama.cpp</strong></p><p>A technical discussion regarding specialized software patches designed to optimize Llama.cpp for AMD hardware. It focuses on improving AI model performance on non-Nvidia architectures.</p><p>这是一篇关于为 Llama.cpp 提供 AMD 硬件专用优化补丁的技术讨论。重点在于提升 AI 模型在非英伟达架构上的运行效率。</p><p>Tags: llm · amd · optimization</p>",
-      "date_published": "2026-11-26T17:11:29+00:00",
-      "tags": [
-        "llm",
-        "amd",
-        "optimization"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972297-halfords-group-plc-hlfdy-q2-2027-earnings-call-transcript?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972297-halfords-group-plc-hlfdy-q2-2027-earnings-call-transcript?source=feed_all_articles",
-      "title": "Halfords Group plc (HLFDY) 2027财年第二季度财报电话会议实录",
-      "content_html": "<p><strong>Halfords Group plc (HLFDY) Q2 2027 Earnings Call Transcript</strong></p><p>This report contains the transcript from the 2027 Q2 earnings conference call for Halfords Group. It outlines their recent fiscal results and operational strategies.</p><p>本报告包含 Halfords Group 2027财年第二季度财报电话会议的实录。文中概述了其近期经营业绩及战略方向。</p><p>Tags: earnings · retail · finance</p>",
-      "date_published": "2026-11-26T17:11:16+00:00",
-      "tags": [
-        "earnings",
-        "retail",
-        "finance"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-      "url": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-      "title": "MacBook Neo 在黑色星期五期间罕见降价 100 美元",
-      "content_html": "<p><strong>The MacBook Neo is receiving a rare $100 discount for Black Friday</strong></p><p>Retailers like Amazon and Costco are offering a $100 discount on the MacBook Neo for Black Friday. Customers can choose from various storage capacities and color options at this reduced price.</p><p>亚马逊和开市客等零售商在黑色星期五期间为 MacBook Neo 提供 100 美元的折扣。消费者可以选择多种存储空间和颜色组合。</p><p>Tags: apple · macbook · deals</p>",
-      "date_published": "2026-11-26T17:07:00+00:00",
-      "tags": [
-        "apple",
-        "macbook",
-        "deals"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-      "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-      "title": "安卓应用开发者即将被迫公开其家庭住址",
-      "content_html": "<p><strong>Android app developers will soon have to share their address publicly</strong></p><p>Google is requiring independent Android developers to publicly disclose their physical addresses and phone numbers starting next year. This policy aims to comply with EU digital regulations but will be applied globally.</p><p>谷歌要求独立安卓开发者从明年起公开其住址和电话号码。此政策旨在符合欧盟数字法规，并将全球范围内实施。</p><p>Tags: android · google · privacy</p>",
-      "date_published": "2026-11-26T17:06:24+00:00",
-      "tags": [
-        "android",
-        "google",
-        "privacy"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972335-tracking-bill-ackmans-pershing-square-13f-portfolio-q3-2026-update?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972335-tracking-bill-ackmans-pershing-square-13f-portfolio-q3-2026-update?source=feed_all_articles",
-      "title": "跟踪比尔·阿克曼的潘兴广场 13F 投资组合：2026 年第三季度更新",
-      "content_html": "<p><strong>Tracking Bill Ackman&#x27;s Pershing Square 13F Portfolio: Q3 2026 Update</strong></p><p>An analysis of the 13F filing for Bill Ackman&#x27;s Pershing Square fund in Q3 2026. It highlights the major stock positions and changes within the portfolio.</p><p>本文分析了比尔·阿克曼潘兴广场基金 2026 年第三季度的 13F 持仓报告。文中重点介绍了其主要持股变动情况。</p><p>Tags: stocks · portfolio · investment</p>",
-      "date_published": "2026-11-26T17:05:06+00:00",
-      "tags": [
-        "stocks",
-        "portfolio",
-        "investment"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260171#reply3",
-      "url": "https://www.v2ex.com/t/1260171#reply3",
-      "title": "你们用 FRP 时最怕遇到什么问题？我在做一个平台，想听真话",
-      "content_html": "<p><strong>[程序员] 你们用 FRP 时最怕遇到什么问题？我在做一个平台，想听真话</strong></p><p>A developer behind a project called SpaceFrp is asking the community for feedback on their pain points when using FRP tools. The discussion covers reliability, connection management, and user experience.</p><p>SpaceFrp 项目开发者正向社区征集使用内网穿透工具时的真实痛点。讨论涵盖了稳定性、隧道管理及用户体验等方面。</p><p>Tags: frp · networking · development</p>",
-      "date_published": "2026-11-26T17:03:45+00:00",
-      "tags": [
-        "frp",
-        "networking",
-        "development"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972334-trump-pulls-the-strings-fed-foots-the-bill?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972334-trump-pulls-the-strings-fed-foots-the-bill?source=feed_all_articles",
-      "title": "特朗普掌控大局，美联储买单",
-      "content_html": "<p><strong>Trump Pulls The Strings, Fed Foots The Bill</strong></p><p>A critical look at the economic policy landscape, suggesting a dynamic where political influence dictates fiscal actions supported by the Federal Reserve. It examines the potential implications for the US economy.</p><p>本文批判性地审视了当前的经济政策格局，暗示了政治影响力主导财政决策、美联储配合买单的局面。文中分析了其对美国经济的潜在影响。</p><p>Tags: economy · fed · politics</p>",
-      "date_published": "2026-11-26T17:03:09+00:00",
-      "tags": [
-        "economy",
-        "fed",
-        "politics"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972321-usinas-siderurgicas-de-minas-gerais-s-a-usnzy-shareholder-analyst-call-transcript?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972321-usinas-siderurgicas-de-minas-gerais-s-a-usnzy-shareholder-analyst-call-transcript?source=feed_all_articles",
-      "title": "Usinas Siderúrgicas de Minas Gerais S.A. (USNZY) 股东/分析师电话会议实录",
-      "content_html": "<p><strong>Usinas Siderúrgicas de Minas Gerais S.A. (USNZY) Shareholder/Analyst Call Transcript</strong></p><p>This transcript covers the shareholder and analyst call for Usinas Siderúrgicas de Minas Gerais, detailing the company&#x27;s recent operational performance. It provides insights into their market position and future outlook.</p><p>该实录涵盖了米纳斯吉拉斯钢铁公司（USNZY）的股东及分析师会议内容，详述了公司的近期运营表现。提供了关于其市场地位和未来前景的深度见解。</p><p>Tags: steel · stocks · finance</p>",
-      "date_published": "2026-11-26T17:01:33+00:00",
-      "tags": [
-        "steel",
-        "stocks",
-        "finance"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026",
-      "url": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026",
-      "title": "我们已经发现的最佳黑色星期五优惠",
-      "content_html": "<p><strong>The best Black Friday deals we’ve already found</strong></p><p>Early Black Friday deals have begun across various retailers before the official holiday date. While discounts are available, consumers are advised to check if prices are genuinely at historic lows.</p><p>黑色星期五正式开始前，各零售商已纷纷提前开启促销活动。虽然折扣丰富，但建议消费者谨慎核实价格是否真正处于历史低点。</p><p>Tags: deals · shopping · tech</p>",
-      "date_published": "2026-11-26T16:55:00+00:00",
-      "tags": [
-        "deals",
-        "shopping",
-        "tech"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://github.com/samueleverett01/bss-permanent-separations",
-      "url": "https://github.com/samueleverett01/bss-permanent-separations",
-      "title": "NP_R ≠ PAR_R",
-      "content_html": "<p><strong>NP_R ≠ PAR_R</strong></p><p>A complex discussion regarding theoretical computer science topics, specifically focusing on the differentiation between complexity classes. It invites technical discourse among experts.</p><p>这是一个关于理论计算机科学的深度讨论，专门探讨复杂性类之间的差异。该内容旨在引发专家的技术交流。</p><p>Tags: computerscience · math · theory</p>",
-      "date_published": "2026-11-26T16:50:55+00:00",
-      "tags": [
-        "computerscience",
-        "math",
-        "theory"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260170#reply0",
-      "url": "https://www.v2ex.com/t/1260170#reply0",
-      "title": "[开源] 写完文档，一键投递多自媒体平台",
-      "content_html": "<p><strong>[分享创造] [开源] 写完文档，一键投递多自媒体平台，自动传图+生成小红书/抖音 3:4 卡片，欢迎佬给项目点点 star</strong></p><p>The author introduces Vmark, an open-source document editor designed to simplify cross-platform content publishing. It features automated image conversion and batch uploading to multiple media platforms.</p><p>作者推出了开源文档编辑器 Vmark，旨在简化多平台内容发布流程。它具备自动图片转存和一键批量投递至多个媒体平台的功能。</p><p>Tags: opensource · editor · productivity</p>",
-      "date_published": "2026-11-26T16:48:42+00:00",
-      "tags": [
-        "opensource",
-        "editor",
-        "productivity"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260169#reply0",
-      "url": "https://www.v2ex.com/t/1260169#reply0",
-      "title": "[推广] 711Proxy 动态住宅 IP 送 10 个 1G CDK",
-      "content_html": "<p><strong>[推广] [福利] 711Proxy 动态住宅 IP 送 10 个 1G CDK，先到先得｜渠道价 100G 300 元，官网要 $99</strong></p><p>A user is promoting the 711Proxy service by offering free trial traffic codes to the V2EX community. The post includes details about the proxy quality and available locations.</p><p>一位用户正在 V2EX 社区推广 711Proxy 服务，并提供免费流量兑换码。文中包含了关于代理服务质量及覆盖地区的信息。</p><p>Tags: proxy · networking · tools</p>",
-      "date_published": "2026-11-26T16:43:53+00:00",
-      "tags": [
-        "proxy",
-        "networking",
-        "tools"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-      "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-      "title": "联邦法官阻止 FCC 提前审查 ABC 广播牌照",
-      "content_html": "<p><strong>Federal judge blocks the FCC from reviewing ABC’s licenses early</strong></p><p>A federal judge has issued an injunction preventing the FCC from initiating an early review of ABC’s broadcast licenses. The court also rejected the FCC&#x27;s motion to dismiss ABC&#x27;s First Amendment lawsuit.</p><p>联邦法官下达禁令，阻止 FCC 对 ABC 广播牌照进行提前审查。法院同时驳回了 FCC 试图驳回 ABC 宪法第一修正案诉讼的动议。</p><p>Tags: law · fcc · media</p>",
-      "date_published": "2026-11-26T16:38:00+00:00",
-      "tags": [
-        "law",
-        "fcc",
-        "media"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260168#reply2",
-      "url": "https://www.v2ex.com/t/1260168#reply2",
-      "title": "google 申请转区失败导致无法使用反重力的解决方案",
-      "content_html": "<p><strong>[程序员] google 申请转区失败导致无法使用反重力的解决方案</strong></p><p>A workaround for users failing to change their Google account region. By creating a new account and using a Google family plan, users can share subscriptions across accounts.</p><p>针对谷歌账户转区失败的问题，文中提出了一种变通方案。通过创建新账户并加入家庭组，用户可以实现套餐共享。</p><p>Tags: google · tutorial · subscription</p>",
-      "date_published": "2026-11-26T16:31:44+00:00",
-      "tags": [
-        "google",
-        "tutorial",
-        "subscription"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "title": "我讨厌黄仁勋回归英伟达，但我喜欢它为我的退休金所做的一切。我是个伪君子吗？",
-      "content_html": "<p><strong>I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?</strong></p><p>A personal reflection on the moral dilemma of benefiting financially from Nvidia&#x27;s success despite personal dislike for the CEO&#x27;s return. The author questions if this makes them a hypocrite.</p><p>文章探讨了在个人不喜欢黄仁勋重返英伟达的情况下，从公司成功中获利的道德困境。作者自问这是否构成虚伪。</p><p>Tags: nvidia · investment · opinion</p>",
-      "date_published": "2026-11-26T16:30:00+00:00",
-      "tags": [
-        "nvidia",
-        "investment",
-        "opinion"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "title": "我 70 多岁了，打算买辆新宝马 X1。我应该把唯一的儿子写在所有权证上吗？",
-      "content_html": "<p><strong>I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?</strong></p><p>An elderly individual seeks financial and estate planning advice regarding whether to include their son on the title of a new vehicle purchase. The dilemma highlights long-term planning considerations.</p><p>一位年过七旬的老人就新车产权登记问题寻求财务规划建议。该困境凸显了长期规划中的复杂考量。</p><p>Tags: finance · planning · advice</p>",
-      "date_published": "2026-11-26T16:00:00+00:00",
-      "tags": [
-        "finance",
-        "planning",
-        "advice"
-      ],
-      "_category": "FINA"
     }
   ]
 }
