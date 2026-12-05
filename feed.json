@@ -6,6 +6,383 @@
   "language": "zh-cn",
   "items": [
     {
+      "id": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "title": "Hallmark推出的PlayStation手柄挂饰是一款仅售20美元的精美游戏机复刻品",
+      "content_html": "<p><strong>Hallmark’s PlayStation ornament is a great console replica for just $20</strong></p><p>Hallmark has released a miniature PlayStation console ornament that appeals to 90s nostalgia. Despite its original $29 price tag, it remains a charming collectible for gaming fans.</p><p>Hallmark推出了一款PlayStation微缩挂饰，精准触动了90后玩家的怀旧情结。尽管定价稍高，但其精细的复刻表现仍使其成为游戏粉丝的理想收藏品。</p><p>Tags: sony · playstation · collectible</p>",
+      "date_published": "2026-12-05T15:58:00+00:00",
+      "tags": [
+        "sony",
+        "playstation",
+        "collectible"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262463#reply0",
+      "url": "https://www.v2ex.com/t/1262463#reply0",
+      "title": "终于在新手机上成功登录了 Talkatone",
+      "content_html": "<p><strong>[分享发现] 我靠，终于在新手机上登录上 talkatone 了</strong></p><p>The user struggled to log into Talkatone on a new iPhone due to IP restrictions. By using a residential IP proxy and global routing, they successfully bypassed the registration errors.</p><p>用户在更换新手机后遇到Talkatone登录失败问题，反复尝试无果。最终通过动态住宅代理节点配合全局代理设置，成功通过验证码登录。</p><p>Tags: talkatone · iphone · proxy</p>",
+      "date_published": "2026-12-05T15:42:26+00:00",
+      "tags": [
+        "talkatone",
+        "iphone",
+        "proxy"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "title": "巴基斯坦矿场遭武装袭击，造成五人死亡及外国人质被绑架",
+      "content_html": "<p><strong>Five killed and foreign hostages seized in militant attack on Pakistan mine</strong></p><p>Militants launched an attack on the Reko Diq mining project in Balochistan, Pakistan. Reports indicate that foreign nationals, including Australians and South Africans, have been taken hostage.</p><p>巴基斯坦俾路支省的Reko Diq矿业项目遭遇武装袭击，造成五人死亡。据报道，包括澳大利亚和南非公民在内的多名外籍人员遭到绑架。</p><p>Tags: pakistan · attack · hostage</p>",
+      "date_published": "2026-12-05T15:39:33+00:00",
+      "tags": [
+        "pakistan",
+        "attack",
+        "hostage"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262462#reply1",
+      "url": "https://www.v2ex.com/t/1262462#reply1",
+      "title": "微内核.NET框架 XiHan.Framework v5.0.0 正式发布",
+      "content_html": "<p><strong>[.NET] 微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布</strong></p><p>The .NET micro-kernel framework XiHan.Framework has reached version 5.0.0, codenamed &#x27;Bath of Fire&#x27;. The developer rebuilt the system from the ground up to improve architectural integrity.</p><p>微内核.NET框架XiHan.Framework v5.0.0正式发布，代号“浴火”。开发者此次选择推倒重来，从底层重新设计以优化框架架构。</p><p>Tags: .net · framework · coding</p>",
+      "date_published": "2026-12-05T15:38:02+00:00",
+      "tags": [
+        ".net",
+        "framework",
+        "coding"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975141-natural-grocers-by-vitamin-cottage-worth-premium?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975141-natural-grocers-by-vitamin-cottage-worth-premium?source=feed_all_articles",
+      "title": "Natural Grocers by Vitamin Cottage 具备溢价潜力",
+      "content_html": "<p><strong>Natural Grocers by Vitamin Cottage Is Worth A Premium</strong></p><p>Natural Grocers is viewed as an investment with premium potential in the retail sector. The analysis suggests the company&#x27;s business model justifies its current market valuation.</p><p>Natural Grocers被视为零售领域具有溢价潜力的投资标的。分析认为其商业模式的稳定性支撑了目前的市场估值。</p><p>Tags: finance · retail · investment</p>",
+      "date_published": "2026-12-05T15:35:37+00:00",
+      "tags": [
+        "finance",
+        "retail",
+        "investment"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262461#reply1",
+      "url": "https://www.v2ex.com/t/1262461#reply1",
+      "title": "求助：北京联通宽带有便宜的套餐推荐吗？",
+      "content_html": "<p><strong>[宽带症候群] 请问有大佬知道北京联通宽带有什么便宜的套餐吗？</strong></p><p>The user is looking for affordable China Unicom broadband plans in Beijing due to poor performance from their current provider. They are considering enterprise plans or alternative regional options.</p><p>用户因现有移动网络体验不佳，正寻求北京联通的低价宽带套餐。讨论内容涵盖了政企套餐及异地宽带等潜在解决方案。</p><p>Tags: broadband · beijing · network</p>",
+      "date_published": "2026-12-05T15:33:09+00:00",
+      "tags": [
+        "broadband",
+        "beijing",
+        "network"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262460#reply0",
+      "url": "https://www.v2ex.com/t/1262460#reply0",
+      "title": "分享：现在80%的重装软件工作都已交给AI",
+      "content_html": "<p><strong>[分享发现] 现在 80%的重装软件工作都丢给 ai 了</strong></p><p>Users are increasingly leveraging AI to automate the process of reinstalling software on new machines. By creating custom scripts or &#x27;skills&#x27; saved on Git, users can restore most of their environment quickly.</p><p>用户开始利用AI实现电脑软件重装的自动化，通过将配置提炼为Git脚本，大部分安装任务可自动完成。这种方法极大地简化了设备迁移后的环境恢复过程。</p><p>Tags: ai · automation · productivity</p>",
+      "date_published": "2026-12-05T15:32:34+00:00",
+      "tags": [
+        "ai",
+        "automation",
+        "productivity"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975140-patterson-uti-better-equipment-still-has-to-earn-its-replacement-cost?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975140-patterson-uti-better-equipment-still-has-to-earn-its-replacement-cost?source=feed_all_articles",
+      "title": "Patterson-UTI：优质设备仍需证明其置换成本的合理性",
+      "content_html": "<p><strong>Patterson-UTI: Better Equipment Still Has To Earn Its Replacement Cost</strong></p><p>This financial analysis examines whether the operational gains of Patterson-UTI&#x27;s equipment justify their replacement costs. It explores the long-term capital expenditure strategy for the company.</p><p>该财务分析探讨了Patterson-UTI的设备运营收益是否足以抵消其重置成本。文章深入剖析了该公司的长期资本支出策略。</p><p>Tags: finance · stocks · patterson-uti</p>",
+      "date_published": "2026-12-05T15:31:11+00:00",
+      "tags": [
+        "finance",
+        "stocks",
+        "patterson-uti"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4974709-a-ceo-a-day-keeps-the-bear-away?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4974709-a-ceo-a-day-keeps-the-bear-away?source=feed_all_articles",
+      "title": "一位CEO抵挡一只熊市",
+      "content_html": "<p><strong>A CEO A Day Keeps The Bear Away</strong></p><p>The article discusses the impact of strong corporate leadership on navigating market volatility. It argues that the right CEO can protect shareholder value even during bearish conditions.</p><p>文章探讨了卓越的企业领导力如何帮助公司抵御市场波动。观点认为，一位优秀的CEO即便在熊市中也能有效维护股东利益。</p><p>Tags: finance · ceo · market</p>",
+      "date_published": "2026-12-05T15:30:00+00:00",
+      "tags": [
+        "finance",
+        "ceo",
+        "market"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles",
+      "title": "Ionis Pharmaceuticals：股价已反映出 Tryngolza 的重建预期",
+      "content_html": "<p><strong>Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza&#x27;s Rebuild</strong></p><p>Investors have already priced in the potential recovery and restructuring of Ionis Pharmaceuticals&#x27; drug, Tryngolza. Further growth may depend on actual clinical milestones rather than market speculation.</p><p>分析指出，Ionis Pharmaceuticals药物Tryngolza的重建预期已被市场完全消化。未来的增长动力可能更多取决于实际的临床试验进展。</p><p>Tags: finance · biotech · ionis</p>",
+      "date_published": "2026-12-05T15:22:06+00:00",
+      "tags": [
+        "finance",
+        "biotech",
+        "ionis"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975122-credo-why-im-buying-the-crash?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975122-credo-why-im-buying-the-crash?source=feed_all_articles",
+      "title": "Credo：为什么我选择在崩盘时买入",
+      "content_html": "<p><strong>Credo: Why I&#x27;m Buying The Crash</strong></p><p>A market commentator explains their rationale for buying Credo stock during a recent downturn. They believe the market overreacted, creating a favorable entry point for long-term investors.</p><p>评论员阐述了在Credo股价崩盘时买入的投资逻辑。作者认为市场过度反应，目前是一个适合长期投资者进场的窗口期。</p><p>Tags: finance · stocks · investing</p>",
+      "date_published": "2026-12-05T15:19:33+00:00",
+      "tags": [
+        "finance",
+        "stocks",
+        "investing"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262458#reply0",
+      "url": "https://www.v2ex.com/t/1262458#reply0",
+      "title": "生活：关于周末计划冲突的随笔",
+      "content_html": "<p><strong>[生活] 观隔壁周末计划矛盾贴有感</strong></p><p>The author discusses common tensions regarding weekend planning between couples. It suggests various urban and outdoor activities to balance different leisure preferences.</p><p>文章探讨了伴侣间对周末计划的分歧，并建议通过寻找城市公园或户外徒步等平衡性活动来解决矛盾。</p><p>Tags: lifestyle · planning · leisure</p>",
+      "date_published": "2026-12-05T15:13:26+00:00",
+      "tags": [
+        "lifestyle",
+        "planning",
+        "leisure"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "如何训练你的机器人：对话 Odyssey CEO Oliver Cameron",
+      "content_html": "<p><strong>How to train your robot, with Odyssey CEO Oliver Cameron</strong></p><p>Odyssey CEO Oliver Cameron discusses the development of &#x27;world models&#x27; for controlling robots at AWS re:Invent. The conversation covers the challenges and future of AI in physical mechanical systems.</p><p>在AWS re:Invent大会上，Odyssey CEO Oliver Cameron介绍了如何构建用于控制机器人的“世界模型”。讨论重点涉及AI在物理机械系统中的应用挑战与未来方向。</p><p>Tags: ai · robotics · odyssey</p>",
+      "date_published": "2026-12-05T15:00:00+00:00",
+      "tags": [
+        "ai",
+        "robotics",
+        "odyssey"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "title": "厌倦了AI热潮的波动？基金经理建议买入这4只“瓶颈”股票",
+      "content_html": "<p><strong>Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.</strong></p><p>A fund manager suggests investing in &#x27;chokepoint&#x27; companies essential to the AI supply chain. These include TSMC and Japanese robotics firms that hold critical control over hardware production.</p><p>基金经理建议投资者关注AI供应链中的“瓶颈”企业，如台积电及日本机器人公司。这些企业在硬件生产领域掌握着不可替代的关键地位。</p><p>Tags: ai · stocks · investment</p>",
+      "date_published": "2026-12-05T13:31:00+00:00",
+      "tags": [
+        "ai",
+        "stocks",
+        "investment"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "title": "新研究：适度饮酒者更长寿，但这可能与财富而非红酒有关",
+      "content_html": "<p><strong>Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.</strong></p><p>A study suggests a link between moderate alcohol consumption and longer lifespans. However, researchers note that wealth, rather than the drink itself, is likely the primary contributing factor.</p><p>一项新研究表明适度饮酒与长寿相关。然而，研究人员指出，财富水平可能才是影响寿命的核心变量，而非酒精本身。</p><p>Tags: science · health · research</p>",
+      "date_published": "2026-12-05T13:30:00+00:00",
+      "tags": [
+        "science",
+        "health",
+        "research"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "title": "沃伦·巴菲特离世后，伯克希尔·哈撒韦的未来之路如何？",
+      "content_html": "<p><strong>Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan</strong></p><p>Following the passing of Warren Buffett, market observers are analyzing the future stability and strategy of Berkshire Hathaway. The report highlights potential shifts in leadership and investment philosophy.</p><p>沃伦·巴菲特离世后，市场持续关注伯克希尔·哈撒韦的未来走向。分析指出公司在领导层更替和投资策略上可能面临转型。</p><p>Tags: finance · buffett · berkshire</p>",
+      "date_published": "2026-12-05T13:24:00+00:00",
+      "tags": [
+        "finance",
+        "buffett",
+        "berkshire"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+      "title": "社会保障退休年龄已统一为67岁，未来或将进一步调整",
+      "content_html": "<p><strong>Social Security’s full retirement age is now 67 for everyone — and it may need to change again</strong></p><p>The US Social Security full retirement age has reached 67. Experts warn that the trust funds are depleting rapidly, likely necessitating further adjustments to sustain the system.</p><p>美国社会保障的全额退休年龄已固定在67岁。专家警告称社保基金正面临枯竭，未来可能需要进一步改革以维持系统运作。</p><p>Tags: finance · socialsecurity · policy</p>",
+      "date_published": "2026-12-05T13:16:00+00:00",
+      "tags": [
+        "finance",
+        "socialsecurity",
+        "policy"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "title": "纸牌游戏正在迎来“第二春”",
+      "content_html": "<p><strong>Solitaire is having a moment</strong></p><p>The classic game of Solitaire is seeing a resurgence in popularity despite the dominance of complex virtual reality experiences. Its simplicity makes it a timeless choice for modern gamers seeking distraction.</p><p>尽管虚拟现实体验占据主流，经典的纸牌游戏依然热度不减。其简单易上手的特性使之成为现代人休闲解压的首选。</p><p>Tags: gaming · solitaire · casual</p>",
+      "date_published": "2026-12-05T13:00:00+00:00",
+      "tags": [
+        "gaming",
+        "solitaire",
+        "casual"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "title": "一款存储几乎所有内容的优秀新应用",
+      "content_html": "<p><strong>A great new app for saving almost anything</strong></p><p>The article reviews a versatile new app designed for archiving digital information. It is highlighted as a top recommendation for organizing the clutter of modern digital life.</p><p>文章推荐了一款功能强大的新型数字归档应用。该工具被认为是整理现代数字化生活中碎片化信息的高效利器。</p><p>Tags: apps · productivity · organization</p>",
+      "date_published": "2026-12-05T13:00:00+00:00",
+      "tags": [
+        "apps",
+        "productivity",
+        "organization"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "title": "OpenSSH：默认生成的密钥类型切换为 ECDSA NISTP384",
+      "content_html": "<p><strong>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</strong></p><p>OpenSSH has updated its default settings to prioritize ECDSA NISTP384 keys. This change aims to improve cryptographic security for remote server access.</p><p>OpenSSH已调整默认设置，优先采用ECDSA NISTP384作为默认密钥类型。此举旨在提升远程服务器访问的加密安全等级。</p><p>Tags: security · openssh · encryption</p>",
+      "date_published": "2026-12-05T12:51:07+00:00",
+      "tags": [
+        "security",
+        "openssh",
+        "encryption"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "title": "OpenEMR 电子健康记录平台正面临严峻攻击",
+      "content_html": "<p><strong>OpenEMR Electronic Health Record Platform Under Siege</strong></p><p>The OpenEMR platform, used for managing electronic medical records, is facing ongoing cyber security threats. Concerns are rising regarding the potential exposure of sensitive patient data.</p><p>医疗记录平台OpenEMR正面临网络安全威胁。外界对敏感患者数据可能泄露的风险表示高度关切。</p><p>Tags: security · health · hacking</p>",
+      "date_published": "2026-12-05T12:37:21+00:00",
+      "tags": [
+        "security",
+        "health",
+        "hacking"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "在霍尔木兹海峡击落美军战斗机后，飞行员获救",
+      "content_html": "<p><strong>Pilot rescued after US fighter jet downed in Strait of Hormuz</strong></p><p>A US fighter jet was downed in the Strait of Hormuz, with the pilot successfully rescued. Donald Trump stated that the pilot is in good condition despite the mystery surrounding the crash.</p><p>一架美军战斗机在霍尔木兹海峡坠毁，飞行员已获救。特朗普表示飞行员状况良好，但事故的具体原因仍未查明。</p><p>Tags: military · usa · straitofhormuz</p>",
+      "date_published": "2026-12-05T12:28:39+00:00",
+      "tags": [
+        "military",
+        "usa",
+        "straitofhormuz"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "title": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？",
+      "content_html": "<p><strong>From &#x27;Signalgate&#x27; to White House press secretary: Who is Trump&#x27;s new spokesman Mike Waltz?</strong></p><p>Mike Waltz has been appointed as Donald Trump’s new White House press secretary. He steps into the role following a period of vacancy and high-profile turnover within the administration.</p><p>迈克·沃尔兹被任命为特朗普的新任白宫新闻秘书。在职位长期空缺及人员频繁变动后，他将承担起这一行政沟通的关键角色。</p><p>Tags: politics · trump · whitehouse</p>",
+      "date_published": "2026-12-05T10:04:08+00:00",
+      "tags": [
+        "politics",
+        "trump",
+        "whitehouse"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "title": "加利福尼亚州要求企业必须为客户提供人工支持服务",
+      "content_html": "<p><strong>California to require businesses to provide customers with human support</strong></p><p>California has passed legislation requiring businesses to offer human customer support options. This aims to ensure accessibility and better service for users who struggle with automated AI interfaces.</p><p>加利福尼亚州通过立法，强制企业必须提供人工客服渠道。此举旨在改善用户体验，解决人们在面对自动化AI服务时的无助感。</p><p>Tags: california · law · customerservice</p>",
+      "date_published": "2026-12-05T08:00:58+00:00",
+      "tags": [
+        "california",
+        "law",
+        "customerservice"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "title": "中国高速公路隧道发生火灾，造成26人死亡",
+      "content_html": "<p><strong>Highway tunnel fire in China kills 26, state media reports</strong></p><p>A fire broke out in a tunnel in southern China after a lorry caught fire, resulting in 26 fatalities. State media confirmed the tragedy occurred on a major highway.</p><p>中国南方某省的一条高速公路隧道内，一辆货车发生火灾，导致26人丧生。官方媒体已证实了该起事故的消息。</p><p>Tags: china · accident · news</p>",
+      "date_published": "2026-12-05T06:05:38+00:00",
+      "tags": [
+        "china",
+        "accident",
+        "news"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "title": "特朗普前顾问约翰·博尔顿因不当处理机密材料被判刑",
+      "content_html": "<p><strong>Ex-Trump adviser John Bolton jailed for mishandling classified material</strong></p><p>John Bolton, former national security adviser to Trump, has been sentenced to six months in prison. The charges relate to the unauthorized disclosure of classified diary entries.</p><p>特朗普的前国家安全顾问约翰·博尔顿因非法泄露机密日记内容，被判处六个月监禁。</p><p>Tags: politics · law · trump</p>",
+      "date_published": "2026-12-05T03:48:08+00:00",
+      "tags": [
+        "politics",
+        "law",
+        "trump"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "title": "Chamberlain 获得永久性数据许可，并可能利用其训练AI",
+      "content_html": "<p><strong>Chamberlain is giving itself a permanent license to your data and may use it to train AI</strong></p><p>Chamberlain Group is updating its terms of service to claim a permanent license for user data. The company may use this data to train future AI features, raising privacy concerns.</p><p>Chamberlain集团计划更新服务条款，获取用户数据的永久许可权。公司可能利用这些数据训练AI模型，引发了隐私保护的广泛担忧。</p><p>Tags: ai · privacy · iot</p>",
+      "date_published": "2026-12-04T23:32:35+00:00",
+      "tags": [
+        "ai",
+        "privacy",
+        "iot"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "自然恢复需要城市生物多样性管理",
+      "content_html": "<p><strong>Nature recovery needs urban biodiversity management</strong></p><p>The article emphasizes the importance of managing urban biodiversity for global recovery. Local actions in places like London&#x27;s parks are crucial for climate resilience and environmental health.</p><p>文章强调了城市生物多样性管理对于全球自然修复的关键意义。在公园等城市绿地采取保护行动，对提升气候韧性至关重要。</p><p>Tags: environment · biodiversity · urban</p>",
+      "date_published": "2026-12-04T16:24:31+00:00",
+      "tags": [
+        "environment",
+        "biodiversity",
+        "urban"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://openai.com/index/expanding-ai-access-california-government",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "为加州公务员扩大AI访问权限",
+      "content_html": "<p><strong>Expanding AI access for California’s public servants</strong></p><p>OpenAI is offering ChatGPT Enterprise to California state and local agencies with waived platform fees. This initiative aims to integrate generative AI into public sector workflows.</p><p>OpenAI宣布向加州政府机构提供免费的ChatGPT企业版平台服务。旨在通过推广AI应用，提升公共部门的工作效率。</p><p>Tags: ai · openai · government</p>",
+      "date_published": "2026-12-04T16:00:00+00:00",
+      "tags": [
+        "ai",
+        "openai",
+        "government"
+      ],
+      "_category": "AI"
+    },
+    {
       "id": "https://www.v2ex.com/t/1262313#reply0",
       "url": "https://www.v2ex.com/t/1262313#reply0",
       "title": "用豆包工作给 magpie 写了个 V2EX AI 插件",
@@ -2000,552 +2377,6 @@
         "history"
       ],
       "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260644#reply0",
-      "url": "https://www.v2ex.com/t/1260644#reply0",
-      "title": "大哥们，有没有连锁咖啡的单品推荐",
-      "content_html": "<p><strong>[咖啡] 大哥们 有没有连锁咖啡的单品推荐</strong></p><p>The user is looking for recommendations for chain-brand black coffee that isn&#x27;t overly bitter or medicinal. They have tried several popular brands but are seeking alternatives that are smoother and easier to drink.</p><p>用户寻求连锁咖啡店的纯黑咖啡推荐，希望寻找口感较淡、苦味适中的产品。目前已尝试过多个主流品牌，希望能避开有“中药感”的产品。</p><p>Tags: coffee · recommendation · life</p>",
-      "date_published": "2026-11-28T15:42:05+00:00",
-      "tags": [
-        "coffee",
-        "recommendation",
-        "life"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972589-forced-selling-secure-cash-flow-why-we-are-buying-pffa-today?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972589-forced-selling-secure-cash-flow-why-we-are-buying-pffa-today?source=feed_all_articles",
-      "title": "强制抛售与稳定现金流：为何我们今天购买 PFFA",
-      "content_html": "<p><strong>Forced Selling, Secure Cash Flow: Why We Are Buying PFFA Today</strong></p><p>This article analyzes the strategic rationale for investing in PFFA due to forced selling and the resulting secure cash flow potential. It offers insight into current market opportunities for income-focused investors.</p><p>本文分析了因强制抛售带来的投资机会，并解释了为何 PFFA 具备稳健的现金流潜力。文章为注重收益的投资者提供了市场见解。</p><p>Tags: pffa · investing · finance</p>",
-      "date_published": "2026-11-28T15:30:00+00:00",
-      "tags": [
-        "pffa",
-        "investing",
-        "finance"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972777-tcw-metwest-sustainable-securitized-fund-q3-2026-commentary?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972777-tcw-metwest-sustainable-securitized-fund-q3-2026-commentary?source=feed_all_articles",
-      "title": "TCW MetWest 可持续证券化基金 2026 年第三季度评论",
-      "content_html": "<p><strong>TCW MetWest Sustainable Securitized Fund Q3 2026 Commentary</strong></p><p>The commentary reviews the performance and strategic positioning of the TCW MetWest Sustainable Securitized Fund during Q3 2026. It provides investors with a detailed outlook on the fund&#x27;s market activities.</p><p>该评论回顾了 TCW MetWest 可持续证券化基金在 2026 年第三季度的表现与策略定位。内容旨在为投资者提供详细的市场活动展望。</p><p>Tags: tcw · fund · investment</p>",
-      "date_published": "2026-11-28T15:30:00+00:00",
-      "tags": [
-        "tcw",
-        "fund",
-        "investment"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972776-voya-solution-portfolios-target-date-q3-2026-commentary?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972776-voya-solution-portfolios-target-date-q3-2026-commentary?source=feed_all_articles",
-      "title": "Voya 目标日期组合 2026 年第三季度评论",
-      "content_html": "<p><strong>Voya Solution Portfolios (Target Date) Q3 2026 Commentary</strong></p><p>This quarterly review highlights the performance updates and asset allocation strategies for Voya&#x27;s Target Date portfolios in Q3 2026. It serves as a guide for investors assessing their long-term retirement planning.</p><p>这份季度评论介绍了 Voya 目标日期组合在 2026 年第三季度的表现更新及资产配置策略。它为评估长期退休计划的投资者提供了参考指南。</p><p>Tags: voya · retirement · investment</p>",
-      "date_published": "2026-11-28T15:20:00+00:00",
-      "tags": [
-        "voya",
-        "retirement",
-        "investment"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "title": "几乎所有的黑色星期五特惠活动仍将在本周末持续",
-      "content_html": "<p><strong>Almost every great Black Friday deal is still happening this weekend</strong></p><p>Black Friday has ended, but many retailers are extending their discounts through the weekend. Consumers still have the chance to grab deals before they potentially expire or transition into Cyber Monday offers.</p><p>黑色星期五虽已过去，但许多零售商将优惠活动延长至周末。消费者仍有机会在活动结束或转为网络星期一优惠前进行抢购。</p><p>Tags: shopping · deals · blackfriday</p>",
-      "date_published": "2026-11-28T15:17:57+00:00",
-      "tags": [
-        "shopping",
-        "deals",
-        "blackfriday"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "title": "柯达超可爱 Charmera 钥匙扣相机仅售 30 美元",
-      "content_html": "<p><strong>Kodak’s ultra-cute Charmera keychain camera is on sale for just $30</strong></p><p>The Kodak Charmera is currently on sale for $30, making it an affordable and charming gift. While its photo quality is lackluster, its retro design and portability offer significant nostalgic appeal.</p><p>柯达 Charmera 钥匙扣相机现正以 30 美元的价格促销，是一款性价比极高的礼品。尽管成像质量一般，但其复古设计和便携性深受喜爱。</p><p>Tags: kodak · camera · deals</p>",
-      "date_published": "2026-11-28T15:13:51+00:00",
-      "tags": [
-        "kodak",
-        "camera",
-        "deals"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972775-bny-mellon-global-equity-income-fund-q3-2026-commentary?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972775-bny-mellon-global-equity-income-fund-q3-2026-commentary?source=feed_all_articles",
-      "title": "BNY 梅隆全球股票收益基金 2026 年第三季度评论",
-      "content_html": "<p><strong>BNY Mellon Global Equity Income Fund Q3 2026 Commentary</strong></p><p>The report provides a summary of the BNY Mellon Global Equity Income Fund&#x27;s performance during Q3 2026. It outlines the management&#x27;s perspective on global equity markets and income generation strategies.</p><p>该报告总结了 BNY 梅隆全球股票收益基金在 2026 年第三季度的表现。内容阐述了管理层对全球股市及收益生成策略的看法。</p><p>Tags: bny · finance · stocks</p>",
-      "date_published": "2026-11-28T15:10:00+00:00",
-      "tags": [
-        "bny",
-        "finance",
-        "stocks"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260643#reply0",
-      "url": "https://www.v2ex.com/t/1260643#reply0",
-      "title": "[推广] 我做了一个照片转视频工具 Viddit AI",
-      "content_html": "<p><strong>[推广] 我做了个照片转视频工具 Viddit AI：上传图片，生成带声音的短片</strong></p><p>The developer introduces Viddit AI, a tool that converts still photos into short, animated videos with sound. The platform allows users to switch between various AI models to achieve the best creative results.</p><p>开发者介绍了 Viddit AI 工具，该工具可将静态图片转换为带有声音的短视频。平台允许用户切换不同模型，以获得最佳创作效果。</p><p>Tags: ai · video · tool</p>",
-      "date_published": "2026-11-28T15:07:20+00:00",
-      "tags": [
-        "ai",
-        "video",
-        "tool"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260642#reply0",
-      "url": "https://www.v2ex.com/t/1260642#reply0",
-      "title": "[分享提示词] 一个免费的纹身提示生成器，无需注册",
-      "content_html": "<p><strong>[分享提示词] A free tattoo prompt generator with a D20 roll mode, no account needed</strong></p><p>A new browser-based tool allows users to generate custom tattoo prompts using a D20 roll mechanism. It is free to use, requires no account, and offers highly customizable design parameters.</p><p>一款基于网页的新工具允许用户通过 D20 掷骰机制生成个性化纹身描述。该工具免费且无需注册，支持多种参数定制。</p><p>Tags: tattoo · ai · generator</p>",
-      "date_published": "2026-11-28T15:04:21+00:00",
-      "tags": [
-        "tattoo",
-        "ai",
-        "generator"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972772-the-chefs-warehouse-the-best-k-shaped-distributor-isnt-always-the-best-stock?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972772-the-chefs-warehouse-the-best-k-shaped-distributor-isnt-always-the-best-stock?source=feed_all_articles",
-      "title": "Chefs' Warehouse：最好的分销商并不总是最好的股票",
-      "content_html": "<p><strong>The Chefs&#x27; Warehouse: The Best K-Shaped Distributor Isn&#x27;t Always The Best Stock</strong></p><p>The article discusses the performance of The Chefs&#x27; Warehouse, noting that market leadership in distribution doesn&#x27;t automatically equate to superior stock performance. It offers a cautious perspective for investors.</p><p>本文探讨了 The Chefs&#x27; Warehouse 的表现，指出分销领域的行业领先地位并不等同于优异的股票回报。文章为投资者提供了谨慎的投资建议。</p><p>Tags: stock · market · finance</p>",
-      "date_published": "2026-11-28T15:03:49+00:00",
-      "tags": [
-        "stock",
-        "market",
-        "finance"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260641#reply1",
-      "url": "https://www.v2ex.com/t/1260641#reply1",
-      "title": "[问与答] 好像遇到诈骗了，这种网站容易破吗？",
-      "content_html": "<p><strong>[问与答] 好像遇到诈骗了 好哥哥们这种网站容易破吗？</strong></p><p>A user is seeking advice on how to handle a potential scam website. The community response focuses on legal and technical ways to deal with online fraudulent activities.</p><p>用户咨询如何应对疑似诈骗网站。社区建议主要集中在通过合法及技术手段处理此类线上欺诈行为上。</p><p>Tags: security · scam · web</p>",
-      "date_published": "2026-11-28T15:02:18+00:00",
-      "tags": [
-        "security",
-        "scam",
-        "web"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260640#reply0",
-      "url": "https://www.v2ex.com/t/1260640#reply0",
-      "title": "[分享发现] 做了个免费浏览器游戏站 XEROSH",
-      "content_html": "<p><strong>[分享发现] [站长自荐] 做了个免费浏览器游戏站 XEROSH：赛车、地牢、双人对战，打开就能玩</strong></p><p>The developer shares their indie game website, XEROSH, which hosts over 30 free browser-based games. The platform features diverse genres like racing, puzzle, and fighting games, all accessible without installation.</p><p>开发者分享了个人制作的独立游戏网站 XEROSH，提供 30 多款免费浏览器游戏。平台涵盖赛车、地牢及对战等类型，无需下载即可游玩。</p><p>Tags: games · web · indie</p>",
-      "date_published": "2026-11-28T15:01:01+00:00",
-      "tags": [
-        "games",
-        "web",
-        "indie"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "title": "物理突破模拟器",
-      "content_html": "<p><strong>Physics Breakthrough Simulator</strong></p><p>The article discusses a new physics simulator that enables researchers to observe breakthrough phenomena. It highlights how digital simulations are advancing experimental physics.</p><p>本文介绍了一种助力物理学研究的全新突破模拟器。文章强调了数字模拟技术如何推动实验物理学的进步。</p><p>Tags: physics · science · simulation</p>",
-      "date_published": "2026-11-28T14:52:45+00:00",
-      "tags": [
-        "physics",
-        "science",
-        "simulation"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "title": "向慈善机构捐款最省税的方式是什么？",
-      "content_html": "<p><strong>What’s the most tax-efficient way to donate to charity?</strong></p><p>The article explores tax-efficient methods for charitable donations, helping donors maximize the impact of their contributions. It provides practical strategies for managing philanthropic goals.</p><p>文章探讨了慈善捐款的节税方式，帮助捐赠者最大化其贡献的价值。它提供了管理慈善目标的实用策略。</p><p>Tags: charity · tax · finance</p>",
-      "date_published": "2026-11-28T14:27:00+00:00",
-      "tags": [
-        "charity",
-        "tax",
-        "finance"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "title": "阿富汗爆炸致 10 名学生死亡，100 多人受伤",
-      "content_html": "<p><strong>Afghanistan explosion kills 10 students and injures more than 100, official says</strong></p><p>A tragic explosion occurred in Afghanistan, resulting in significant casualties among students. Officials attribute the incident to negligence at a nearby explosives depot.</p><p>阿富汗发生一起悲剧性爆炸，造成大量学生伤亡。官方将事故原因归咎于附近爆炸物仓库的管理疏忽。</p><p>Tags: afghanistan · news · accident</p>",
-      "date_published": "2026-11-28T14:10:01+00:00",
-      "tags": [
-        "afghanistan",
-        "news",
-        "accident"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "title": "黑色星期五期间 30 美元以下最值得买的产品",
-      "content_html": "<p><strong>Here are the best Black Friday deals you can still grab for $30 or less</strong></p><p>Despite rising tech costs, there are still excellent deals under $30 for Black Friday shoppers. The article lists useful gadgets like smart plugs that provide great value.</p><p>尽管科技产品价格上涨，但黑色星期五期间仍有许多 30 美元以下的高性价比商品。文章推荐了包括智能插头在内的实用小家电。</p><p>Tags: shopping · deals · tech</p>",
-      "date_published": "2026-11-28T14:03:00+00:00",
-      "tags": [
-        "shopping",
-        "deals",
-        "tech"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "title": "Alexa 相框：去除了你讨厌功能的 Echo Show",
-      "content_html": "<p><strong>The Alexa Photo Frame is the Echo Show without the bits you hate</strong></p><p>The new Alexa Photo Frame offers a streamlined experience by focusing on the core utility of displaying photos. It removes the extra clutter often associated with Echo Show devices.</p><p>新款 Alexa 相框通过专注于照片显示的核心功能，提供了更简洁的使用体验。它去除了 Echo Show 设备中常被诟病的冗余功能。</p><p>Tags: alexa · hardware · photos</p>",
-      "date_published": "2026-11-28T14:00:00+00:00",
-      "tags": [
-        "alexa",
-        "hardware",
-        "photos"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "title": "阿根廷阻止福克兰群岛石油钻探的努力被驳回",
-      "content_html": "<p><strong>Argentina&#x27;s bid to stop Falklands oil drilling rejected</strong></p><p>A legal attempt by Argentina to block oil exploration near the Falkland Islands has been rejected. Joint venture companies are now cleared to proceed with their project.</p><p>阿根廷阻止福克兰群岛附近石油勘探的法律尝试被驳回。合资公司现已获准继续开展其能源项目。</p><p>Tags: argentina · oil · politics</p>",
-      "date_published": "2026-11-28T13:36:36+00:00",
-      "tags": [
-        "argentina",
-        "oil",
-        "politics"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "title": "如何调校那台黑色星期五新买的电视以获得最佳效果",
-      "content_html": "<p><strong>Here’s how to make that new Black Friday TV look its best</strong></p><p>Buying a new TV is only the first step; proper calibration is essential for optimal viewing. The article provides simple tips for adjusting brightness and settings for the best experience.</p><p>购买新电视只是第一步，正确的校准对观看体验至关重要。文章提供了调整亮度和显示设置以获得最佳画面的简单建议。</p><p>Tags: tv · calibration · setup</p>",
-      "date_published": "2026-11-28T13:00:00+00:00",
-      "tags": [
-        "tv",
-        "calibration",
-        "setup"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "title": "Hugging Face 上含有隐藏恶意软件的 GGUF LLM 模型已感染 2400 名受害者",
-      "content_html": "<p><strong>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</strong></p><p>A serious security vulnerability has been identified on Hugging Face, where LLM models contain hidden malware. The breach has already affected thousands of users.</p><p>Hugging Face 平台发现严重安全漏洞，有大语言模型被植入恶意软件。此次安全事件已导致数千名用户受损。</p><p>Tags: ai · malware · security</p>",
-      "date_published": "2026-11-28T11:57:04+00:00",
-      "tags": [
-        "ai",
-        "malware",
-        "security"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "title": "Audible 取消已购有声书的下载选项",
-      "content_html": "<p><strong>Audible removes download option for purchased audiobooks</strong></p><p>Audible has removed the ability for users to download their purchased audiobooks in certain formats. This move has sparked user backlash regarding digital ownership rights.</p><p>Audible 已取消用户下载已购有声书特定格式的功能。此举引发了用户对于数字所有权及版权的强烈抵制。</p><p>Tags: audible · copyright · tech</p>",
-      "date_published": "2026-11-28T11:51:27+00:00",
-      "tags": [
-        "audible",
-        "copyright",
-        "tech"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://github.com/p-e-w/heretic/issues/601",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "title": "告别",
-      "content_html": "<p><strong>Farewell</strong></p><p>A reflection on departures, possibly concerning a platform change or a community transition. It serves as a personal note from the author to their readers.</p><p>这是一篇关于离别的文章，可能涉及平台变动或社区过渡。这是作者向读者留下的个人告别感言。</p><p>Tags: personal · farewell · life</p>",
-      "date_published": "2026-11-28T11:42:26+00:00",
-      "tags": [
-        "personal",
-        "farewell",
-        "life"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "title": "OpenAI 起诉苹果窃取商业机密",
-      "content_html": "<p><strong>OpenAI counter-sues Apple over alleged theft of trade secrets</strong></p><p>OpenAI has filed a countersuit against Apple, alleging the theft of trade secrets via a former employee. This legal battle intensifies the ongoing competition between the two tech giants.</p><p>OpenAI 对苹果公司提起反诉，指控其通过一名员工窃取商业机密。这场法律诉讼进一步加剧了这两大科技巨头之间的竞争。</p><p>Tags: openai · apple · lawsuit</p>",
-      "date_published": "2026-11-28T11:35:34+00:00",
-      "tags": [
-        "openai",
-        "apple",
-        "lawsuit"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "title": "Claude Code 破坏：初步基准测试",
-      "content_html": "<p><strong>Claude Code sabotage: preliminary benchmarking</strong></p><p>The article presents preliminary benchmarking data regarding potential issues with Claude Code. It evaluates the stability and performance of the tool in complex coding environments.</p><p>文章展示了关于 Claude Code 潜在问题的初步基准测试数据。它评估了该工具在复杂编码环境下的稳定性与性能表现。</p><p>Tags: claude · coding · ai</p>",
-      "date_published": "2026-11-28T10:37:40+00:00",
-      "tags": [
-        "claude",
-        "coding",
-        "ai"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "title": "无国界医生称两名员工在以色列对加沙医疗诊所的袭击中丧生",
-      "content_html": "<p><strong>Two staff killed in Israeli strike on Gaza medical clinic, MSF says</strong></p><p>Israeli forces reportedly struck a medical clinic in Gaza, resulting in the deaths of two MSF staff members. The incident has drawn international condemnation.</p><p>据报道，以色列对加沙一所医疗诊所发动袭击，导致两名无国界医生组织员工丧生。该事件引发了国际社会的强烈谴责。</p><p>Tags: israel · gaza · conflict</p>",
-      "date_published": "2026-11-28T10:34:58+00:00",
-      "tags": [
-        "israel",
-        "gaza",
-        "conflict"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "CRISPR 现在用于控制基因，而不仅仅是编辑它们",
-      "content_html": "<p><strong>CRISPR is now being used to control genes, not just edit them</strong></p><p>New CRISPR-based trials are moving beyond simple gene editing to active gene regulation. This breakthrough allows scientists to turn genes on or off, potentially treating diseases more effectively.</p><p>基于 CRISPR 的新临床试验正在超越简单的基因编辑，转向更积极的基因调控。这一突破使科学家能够开关基因，从而更有效地治疗疾病。</p><p>Tags: crispr · genetics · health</p>",
-      "date_published": "2026-11-28T09:00:00+00:00",
-      "tags": [
-        "crispr",
-        "genetics",
-        "health"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://sspai.com/post/119651",
-      "url": "https://sspai.com/post/119651",
-      "title": "「黑五」值得买：不容错过的数码硬件优惠",
-      "content_html": "<p><strong>「黑五」值得买：不容错过的数码硬件优惠</strong></p><p>A guide to the best hardware deals available during Black Friday. It categorizes gadgets that offer significant discounts and high user utility.</p><p>本指南汇总了黑色星期五期间最值得入手的数码硬件。文章按类别挑选了优惠幅度大且实用性高的产品。</p><p>Tags: blackfriday · hardware · deals</p>",
-      "date_published": "2026-11-28T03:30:00+00:00",
-      "tags": [
-        "blackfriday",
-        "hardware",
-        "deals"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "title": "西班牙首相及其竞争对手在最后投票阶段动员支持者",
-      "content_html": "<p><strong>Spanish PM and rivals rally supporters in final pitch for votes</strong></p><p>As the Spanish election approaches, the Prime Minister and opposition leaders make their final appeals to voters. Political tensions are high as both sides seek support.</p><p>随着西班牙大选临近，现任首相与反对派领导人正在进行最后的投票动员。双方都在积极争取选民，政治气氛极其紧张。</p><p>Tags: politics · spain · election</p>",
-      "date_published": "2026-11-27T21:55:53+00:00",
-      "tags": [
-        "politics",
-        "spain",
-        "election"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972615-trustpilot-group-plc-trtpf-discusses-growth-profitability-and-ai-driven-u-s-demand-transcript?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972615-trustpilot-group-plc-trtpf-discusses-growth-profitability-and-ai-driven-u-s-demand-transcript?source=feed_all_articles",
-      "title": "Trustpilot集团讨论增长、盈利能力与AI驱动的美国需求",
-      "content_html": "<p><strong>Trustpilot Group plc (TRTPF) Discusses Growth, Profitability and AI Driven U.S. Demand Transcript</strong></p><p>Trustpilot Group plc recently held discussions regarding its corporate growth strategies and path to profitability. The session also highlighted an increasing demand for their services driven by AI integration in the U.S. market.</p><p>Trustpilot集团近日讨论了其企业增长战略与盈利路径。会议重点强调了AI整合如何推动美国市场对其服务需求的增长。</p><p>Tags: trustpilot · ai · finance</p>",
-      "date_published": "2026-11-27T17:01:25+00:00",
-      "tags": [
-        "trustpilot",
-        "ai",
-        "finance"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972533-oracle-my-fair-value-just-collapsed?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972533-oracle-my-fair-value-just-collapsed?source=feed_all_articles",
-      "title": "甲骨文：我的公允价值预测崩塌了",
-      "content_html": "<p><strong>Oracle: My Fair Value Just Collapsed</strong></p><p>This article analyzes a significant shift in the valuation outlook for Oracle. The author argues that previous fair value assessments for the tech giant have proven incorrect.</p><p>本文分析了甲骨文公司估值前景的重大转变。作者指出，此前对该科技巨头的公允价值评估已被证明是不准确的。</p><p>Tags: oracle · stocks · valuation</p>",
-      "date_published": "2026-11-27T17:00:00+00:00",
-      "tags": [
-        "oracle",
-        "stocks",
-        "valuation"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972595-micron-3-9x-earnings-is-insane?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972595-micron-3-9x-earnings-is-insane?source=feed_all_articles",
-      "title": "美光科技：3.9倍的市盈率简直疯狂",
-      "content_html": "<p><strong>Micron: 3.9x Earnings Is Insane</strong></p><p>The author examines Micron Technology&#x27;s current stock valuation, labeling a 3.9x price-to-earnings ratio as absurdly low. They suggest this presents a significant investment opportunity.</p><p>作者审视了美光科技目前的股票估值，认为3.9倍的市盈率极低。他们建议这代表了一个重大的投资机会。</p><p>Tags: micron · stocks · earnings</p>",
-      "date_published": "2026-11-27T16:56:07+00:00",
-      "tags": [
-        "micron",
-        "stocks",
-        "earnings"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972608-bullish-signals-appear-across-precious-metals-sector?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972608-bullish-signals-appear-across-precious-metals-sector?source=feed_all_articles",
-      "title": "贵金属领域出现看涨信号",
-      "content_html": "<p><strong>Bullish Signals Appear Across The Precious Metals Sector</strong></p><p>Recent market analysis indicates that bullish trends are emerging across the precious metals sector. Investors are watching these patterns for potential long-term gains.</p><p>近期市场分析显示，贵金属领域正在出现看涨趋势。投资者正密切关注这些模式以寻求潜在的长期收益。</p><p>Tags: gold · silver · markets</p>",
-      "date_published": "2026-11-27T16:45:00+00:00",
-      "tags": [
-        "gold",
-        "silver",
-        "markets"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4972592-bitcoin-another-chance-to-buy-at-low-prices?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4972592-bitcoin-another-chance-to-buy-at-low-prices?source=feed_all_articles",
-      "title": "比特币：再次低价买入的机会",
-      "content_html": "<p><strong>Bitcoin: Another Chance To Buy At Low Prices</strong></p><p>The author discusses the recent dip in Bitcoin&#x27;s price, suggesting it is an attractive entry point for investors. They view current volatility as a buying opportunity.</p><p>作者讨论了比特币价格近期的下跌，建议投资者把握当前的入场时机。他们将目前的波动视为买入机会。</p><p>Tags: bitcoin · crypto · investing</p>",
-      "date_published": "2026-11-27T16:42:34+00:00",
-      "tags": [
-        "bitcoin",
-        "crypto",
-        "investing"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "title": "黑色星期五的最佳苹果设备折扣：AirPods、MacBook等",
-      "content_html": "<p><strong>The best Black Friday deals on AirPods, MacBooks, and other Apple gear</strong></p><p>Black Friday offers significant discounts on popular Apple products like AirPods and MacBooks. These deals help consumers offset recent price increases for essential tech gear.</p><p>黑色星期五为AirPods和MacBook等热门苹果产品提供了显著折扣。这些优惠有助于消费者抵消近期电子产品价格上涨的影响。</p><p>Tags: apple · blackfriday · deals</p>",
-      "date_published": "2026-11-27T16:30:37+00:00",
-      "tags": [
-        "apple",
-        "blackfriday",
-        "deals"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260475#reply0",
-      "url": "https://www.v2ex.com/t/1260475#reply0",
-      "title": "分享创造：将DeepSeek、豆包及其API接入网页侧边栏",
-      "content_html": "<p><strong>[分享创造] 上次把 DeepSeek 放在网页旁，这次把豆包和自己的 API 也接进来了</strong></p><p>The author shares a browser extension project that integrates DeepSeek, Doubao, and custom APIs into a sidebar. This tool streamlines the workflow by allowing users to interact with multiple AI models without leaving the page.</p><p>作者分享了一个浏览器扩展项目，将DeepSeek、豆包和自定义API整合到侧边栏。该工具通过允许用户在不离开页面的情况下与多个AI模型交互，简化了工作流。</p><p>Tags: ai · browser-extension · api</p>",
-      "date_published": "2026-11-27T16:23:25+00:00",
-      "tags": [
-        "ai",
-        "browser-extension",
-        "api"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260474#reply0",
-      "url": "https://www.v2ex.com/t/1260474#reply0",
-      "title": "推广：ChatGPT/Claude/Gemini订阅充值，V友最高优惠200元",
-      "content_html": "<p><strong>[推广] ChatGPT / Claude / Gemini 订阅自助充值｜V 友最高减 ¥200</strong></p><p>This post promotes a digital service platform offering subscription top-ups for major AI services. V2EX community members are eligible for exclusive discounts on their purchases.</p><p>该帖推广了一个为主要AI服务提供订阅充值的数字平台。V2EX社区成员购买时可享受专属折扣。</p><p>Tags: chatgpt · claude · gemini</p>",
-      "date_published": "2026-11-27T16:11:46+00:00",
-      "tags": [
-        "chatgpt",
-        "claude",
-        "gemini"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "title": "肯尼亚末日邪教头目再因123起死亡案件被判刑",
-      "content_html": "<p><strong>Kenyan doomsday cult leader convicted over further 123 deaths</strong></p><p>Paul Mackenzie, leader of a Kenyan doomsday cult, has been found guilty of causing the deaths of 123 more followers. This follows his previous conviction related to the mass murder of children.</p><p>肯尼亚末日邪教头目保罗·麦肯齐因导致另外123名追随者死亡被判有罪。此前他因涉嫌大规模杀害儿童已被判刑。</p><p>Tags: kenya · crime · news</p>",
-      "date_published": "2026-11-27T16:06:37+00:00",
-      "tags": [
-        "kenya",
-        "crime",
-        "news"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260473#reply0",
-      "url": "https://www.v2ex.com/t/1260473#reply0",
-      "title": "分享创造：制作了一个MAGI-2 AI视频生成器",
-      "content_html": "<p><strong>[分享创造] 做了一个 MAGI-2 AI 视频生成器</strong></p><p>The developer introduces MAGI-2, an open-source AI model designed for long-form, coherent narrative video generation. It emphasizes native audio-visual synchronization and multi-modal reference inputs.</p><p>开发者介绍了MAGI-2，这是一款开源AI模型，旨在生成长时程、连贯叙事的视频。它强调原生音画同步及多模态参考输入。</p><p>Tags: ai · video-generation · opensource</p>",
-      "date_published": "2026-11-27T16:04:33+00:00",
-      "tags": [
-        "ai",
-        "video-generation",
-        "opensource"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260472#reply3",
-      "url": "https://www.v2ex.com/t/1260472#reply3",
-      "title": "问与答：社交圈太小，如何认识更多异性？",
-      "content_html": "<p><strong>[问与答] 社交圈太小，怎么才能认识更多异性？</strong></p><p>A user struggling with social anxiety seeks advice on expanding their social circle and meeting new people. Community members share tips on finding hobbies and stepping out of one&#x27;s comfort zone.</p><p>一名有社交焦虑的用户寻求关于扩大社交圈和结识新朋友的建议。社区成员分享了寻找爱好和走出舒适区的经验。</p><p>Tags: social · advice · lifestyle</p>",
-      "date_published": "2026-11-27T15:59:45+00:00",
-      "tags": [
-        "social",
-        "advice",
-        "lifestyle"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1260469#reply2",
-      "url": "https://www.v2ex.com/t/1260469#reply2",
-      "title": "分享创造：使用Claude Code重构1500行函数，测试全过但仍存隐忧",
-      "content_html": "<p><strong>[分享创造] 让 Claude Code 重构了一个 1500 多行的函数，测试全过了，但我还是不太放心</strong></p><p>The author details using Claude Code to refactor a massive codebase and shares validation methods to ensure business logic integrity. They invite others to discuss more robust verification strategies for AI-written code.</p><p>作者详细介绍了利用Claude Code重构庞大代码库的经过，并分享了验证逻辑完整性的方法。他们邀请大家讨论AI辅助编程中更可靠的验收策略。</p><p>Tags: claude · refactoring · ai</p>",
-      "date_published": "2026-11-27T15:54:47+00:00",
-      "tags": [
-        "claude",
-        "refactoring",
-        "ai"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "title": "黄仁勋重返英伟达引发波动，哪些股票涨幅最大？",
-      "content_html": "<p><strong>These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia</strong></p><p>Nvidia&#x27;s stock experienced high volatility during a week marked by leadership updates. Despite a mid-week surge, the stock remains down significantly for the month and the year.</p><p>英伟达股价在一周内波动剧烈，伴随着管理层的变动。尽管周中出现飙升，但该股月度和年度累计跌幅仍较大。</p><p>Tags: nvidia · stocks · market</p>",
-      "date_published": "2026-11-27T15:52:00+00:00",
-      "tags": [
-        "nvidia",
-        "stocks",
-        "market"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "title": "在流行购物网站发现使用WebRTC的信用卡窃取脚本",
-      "content_html": "<p><strong>Credit card skimming scripts using WebRTC found on popular shopping sites</strong></p><p>Security researchers have identified malicious scripts targeting credit card data on major shopping sites. These scripts utilize WebRTC to bypass traditional detection methods.</p><p>安全研究人员在主要购物网站上发现了针对信用卡数据的恶意脚本。这些脚本利用WebRTC绕过了传统的检测方法。</p><p>Tags: security · web · ecommerce</p>",
-      "date_published": "2026-11-27T15:40:31+00:00",
-      "tags": [
-        "security",
-        "web",
-        "ecommerce"
-      ],
-      "_category": "TECH"
     }
   ]
 }

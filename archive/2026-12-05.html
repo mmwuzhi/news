@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">34</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">8</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-05 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Sat Dec 05 2026 &middot; 34 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;automation&quot;, &quot;productivity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262460#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享发现] 现在 80%的重装软件工作都丢给 ai 了</a></div>
+      <div class="item-title-zh">分享：现在80%的重装软件工作都已交给AI</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · automation · productivity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Users are increasingly leveraging AI to automate the process of reinstalling software on new machines. By creating custom scripts or &#x27;skills&#x27; saved on Git, users can restore most of their environment quickly.</p>
+      <p class="summary-zh">用户开始利用AI实现电脑软件重装的自动化，通过将配置提炼为Git脚本，大部分安装任务可自动完成。这种方法极大地简化了设备迁移后的环境恢复过程。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;robotics&quot;, &quot;odyssey&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation" target="_blank" rel="noopener" onclick="event.stopPropagation()">How to train your robot, with Odyssey CEO Oliver Cameron</a></div>
+      <div class="item-title-zh">如何训练你的机器人：对话 Odyssey CEO Oliver Cameron</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · robotics · odyssey</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Odyssey CEO Oliver Cameron discusses the development of &#x27;world models&#x27; for controlling robots at AWS re:Invent. The conversation covers the challenges and future of AI in physical mechanical systems.</p>
+      <p class="summary-zh">在AWS re:Invent大会上，Odyssey CEO Oliver Cameron介绍了如何构建用于控制机器人的“世界模型”。讨论重点涉及AI在物理机械系统中的应用挑战与未来方向。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;privacy&quot;, &quot;iot&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" target="_blank" rel="noopener" onclick="event.stopPropagation()">Chamberlain is giving itself a permanent license to your data and may use it to train AI</a></div>
+      <div class="item-title-zh">Chamberlain 获得永久性数据许可，并可能利用其训练AI</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 16h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · privacy · iot</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Chamberlain Group is updating its terms of service to claim a permanent license for user data. The company may use this data to train future AI features, raising privacy concerns.</p>
+      <p class="summary-zh">Chamberlain集团计划更新服务条款，获取用户数据的永久许可权。公司可能利用这些数据训练AI模型，引发了隐私保护的广泛担忧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;openai&quot;, &quot;government&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener" onclick="event.stopPropagation()">Expanding AI access for California’s public servants</a></div>
+      <div class="item-title-zh">为加州公务员扩大AI访问权限</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · openai · government</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI is offering ChatGPT Enterprise to California state and local agencies with waived platform fees. This initiative aims to integrate generative AI into public sector workflows.</p>
+      <p class="summary-zh">OpenAI宣布向加州政府机构提供免费的ChatGPT企业版平台服务。旨在通过推广AI应用，提升公共部门的工作效率。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;math&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenAI solved a huge problem in computer science and didn’t even notice</a></div>
+      <div class="item-title-zh">OpenAI 在无意中解决了一个计算机科学领域的重大难题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · math · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An AI-generated mathematics paper from OpenAI appears to have solved a long-standing, difficult problem. It seems the researchers themselves were unaware of the significance of the model&#x27;s discovery.</p>
+      <p class="summary-zh">OpenAI的一篇AI生成论文意外解决了数学领域的难题。令人惊讶的是，OpenAI的研究团队似乎并未意识到该模型已取得此项突破。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;sony&quot;, &quot;playstation&quot;, &quot;collectible&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">Hallmark’s PlayStation ornament is a great console replica for just $20</a></div>
+      <div class="item-title-zh">Hallmark推出的PlayStation手柄挂饰是一款仅售20美元的精美游戏机复刻品</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">sony · playstation · collectible</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Hallmark has released a miniature PlayStation console ornament that appeals to 90s nostalgia. Despite its original $29 price tag, it remains a charming collectible for gaming fans.</p>
+      <p class="summary-zh">Hallmark推出了一款PlayStation微缩挂饰，精准触动了90后玩家的怀旧情结。尽管定价稍高，但其精细的复刻表现仍使其成为游戏粉丝的理想收藏品。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;talkatone&quot;, &quot;iphone&quot;, &quot;proxy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262463#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享发现] 我靠，终于在新手机上登录上 talkatone 了</a></div>
+      <div class="item-title-zh">终于在新手机上成功登录了 Talkatone</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">talkatone · iphone · proxy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The user struggled to log into Talkatone on a new iPhone due to IP restrictions. By using a residential IP proxy and global routing, they successfully bypassed the registration errors.</p>
+      <p class="summary-zh">用户在更换新手机后遇到Talkatone登录失败问题，反复尝试无果。最终通过动态住宅代理节点配合全局代理设置，成功通过验证码登录。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;.net&quot;, &quot;framework&quot;, &quot;coding&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262462#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[.NET] 微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布</a></div>
+      <div class="item-title-zh">微内核.NET框架 XiHan.Framework v5.0.0 正式发布</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">.net · framework · coding</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The .NET micro-kernel framework XiHan.Framework has reached version 5.0.0, codenamed &#x27;Bath of Fire&#x27;. The developer rebuilt the system from the ground up to improve architectural integrity.</p>
+      <p class="summary-zh">微内核.NET框架XiHan.Framework v5.0.0正式发布，代号“浴火”。开发者此次选择推倒重来，从底层重新设计以优化框架架构。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;broadband&quot;, &quot;beijing&quot;, &quot;network&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262461#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[宽带症候群] 请问有大佬知道北京联通宽带有什么便宜的套餐吗？</a></div>
+      <div class="item-title-zh">求助：北京联通宽带有便宜的套餐推荐吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">broadband · beijing · network</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The user is looking for affordable China Unicom broadband plans in Beijing due to poor performance from their current provider. They are considering enterprise plans or alternative regional options.</p>
+      <p class="summary-zh">用户因现有移动网络体验不佳，正寻求北京联通的低价宽带套餐。讨论内容涵盖了政企套餐及异地宽带等潜在解决方案。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;gaming&quot;, &quot;solitaire&quot;, &quot;casual&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/entertainment/1050453/solitaire-games-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">Solitaire is having a moment</a></div>
+      <div class="item-title-zh">纸牌游戏正在迎来“第二春”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gaming · solitaire · casual</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The classic game of Solitaire is seeing a resurgence in popularity despite the dominance of complex virtual reality experiences. Its simplicity makes it a timeless choice for modern gamers seeking distraction.</p>
+      <p class="summary-zh">尽管虚拟现实体验占据主流，经典的纸牌游戏依然热度不减。其简单易上手的特性使之成为现代人休闲解压的首选。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;apps&quot;, &quot;productivity&quot;, &quot;organization&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer" target="_blank" rel="noopener" onclick="event.stopPropagation()">A great new app for saving almost anything</a></div>
+      <div class="item-title-zh">一款存储几乎所有内容的优秀新应用</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">apps · productivity · organization</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article reviews a versatile new app designed for archiving digital information. It is highlighted as a top recommendation for organizing the clutter of modern digital life.</p>
+      <p class="summary-zh">文章推荐了一款功能强大的新型数字归档应用。该工具被认为是整理现代数字化生活中碎片化信息的高效利器。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;security&quot;, &quot;openssh&quot;, &quot;encryption&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></div>
+      <div class="item-title-zh">OpenSSH：默认生成的密钥类型切换为 ECDSA NISTP384</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">security · openssh · encryption</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenSSH has updated its default settings to prioritize ECDSA NISTP384 keys. This change aims to improve cryptographic security for remote server access.</p>
+      <p class="summary-zh">OpenSSH已调整默认设置，优先采用ECDSA NISTP384作为默认密钥类型。此举旨在提升远程服务器访问的加密安全等级。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;security&quot;, &quot;health&quot;, &quot;hacking&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.vulncheck.com/blog/openemr-under-siege" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenEMR Electronic Health Record Platform Under Siege</a></div>
+      <div class="item-title-zh">OpenEMR 电子健康记录平台正面临严峻攻击</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">security · health · hacking</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The OpenEMR platform, used for managing electronic medical records, is facing ongoing cyber security threats. Concerns are rising regarding the potential exposure of sensitive patient data.</p>
+      <p class="summary-zh">医疗记录平台OpenEMR正面临网络安全威胁。外界对敏感患者数据可能泄露的风险表示高度关切。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;retail&quot;, &quot;investment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975141-natural-grocers-by-vitamin-cottage-worth-premium?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Natural Grocers by Vitamin Cottage Is Worth A Premium</a></div>
+      <div class="item-title-zh">Natural Grocers by Vitamin Cottage 具备溢价潜力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · retail · investment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Natural Grocers is viewed as an investment with premium potential in the retail sector. The analysis suggests the company&#x27;s business model justifies its current market valuation.</p>
+      <p class="summary-zh">Natural Grocers被视为零售领域具有溢价潜力的投资标的。分析认为其商业模式的稳定性支撑了目前的市场估值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;stocks&quot;, &quot;patterson-uti&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975140-patterson-uti-better-equipment-still-has-to-earn-its-replacement-cost?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Patterson-UTI: Better Equipment Still Has To Earn Its Replacement Cost</a></div>
+      <div class="item-title-zh">Patterson-UTI：优质设备仍需证明其置换成本的合理性</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · stocks · patterson-uti</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This financial analysis examines whether the operational gains of Patterson-UTI&#x27;s equipment justify their replacement costs. It explores the long-term capital expenditure strategy for the company.</p>
+      <p class="summary-zh">该财务分析探讨了Patterson-UTI的设备运营收益是否足以抵消其重置成本。文章深入剖析了该公司的长期资本支出策略。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;ceo&quot;, &quot;market&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4974709-a-ceo-a-day-keeps-the-bear-away?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">A CEO A Day Keeps The Bear Away</a></div>
+      <div class="item-title-zh">一位CEO抵挡一只熊市</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · ceo · market</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article discusses the impact of strong corporate leadership on navigating market volatility. It argues that the right CEO can protect shareholder value even during bearish conditions.</p>
+      <p class="summary-zh">文章探讨了卓越的企业领导力如何帮助公司抵御市场波动。观点认为，一位优秀的CEO即便在熊市中也能有效维护股东利益。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;biotech&quot;, &quot;ionis&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza&#x27;s Rebuild</a></div>
+      <div class="item-title-zh">Ionis Pharmaceuticals：股价已反映出 Tryngolza 的重建预期</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · biotech · ionis</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Investors have already priced in the potential recovery and restructuring of Ionis Pharmaceuticals&#x27; drug, Tryngolza. Further growth may depend on actual clinical milestones rather than market speculation.</p>
+      <p class="summary-zh">分析指出，Ionis Pharmaceuticals药物Tryngolza的重建预期已被市场完全消化。未来的增长动力可能更多取决于实际的临床试验进展。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;stocks&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975122-credo-why-im-buying-the-crash?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Credo: Why I&#x27;m Buying The Crash</a></div>
+      <div class="item-title-zh">Credo：为什么我选择在崩盘时买入</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · stocks · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A market commentator explains their rationale for buying Credo stock during a recent downturn. They believe the market overreacted, creating a favorable entry point for long-term investors.</p>
+      <p class="summary-zh">评论员阐述了在Credo股价崩盘时买入的投资逻辑。作者认为市场过度反应，目前是一个适合长期投资者进场的窗口期。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;ai&quot;, &quot;stocks&quot;, &quot;investment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.</a></div>
+      <div class="item-title-zh">厌倦了AI热潮的波动？基金经理建议买入这4只“瓶颈”股票</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · stocks · investment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A fund manager suggests investing in &#x27;chokepoint&#x27; companies essential to the AI supply chain. These include TSMC and Japanese robotics firms that hold critical control over hardware production.</p>
+      <p class="summary-zh">基金经理建议投资者关注AI供应链中的“瓶颈”企业，如台积电及日本机器人公司。这些企业在硬件生产领域掌握着不可替代的关键地位。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;buffett&quot;, &quot;berkshire&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan</a></div>
+      <div class="item-title-zh">沃伦·巴菲特离世后，伯克希尔·哈撒韦的未来之路如何？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · buffett · berkshire</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Following the passing of Warren Buffett, market observers are analyzing the future stability and strategy of Berkshire Hathaway. The report highlights potential shifts in leadership and investment philosophy.</p>
+      <p class="summary-zh">沃伦·巴菲特离世后，市场持续关注伯克希尔·哈撒韦的未来走向。分析指出公司在领导层更替和投资策略上可能面临转型。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;socialsecurity&quot;, &quot;policy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Social Security’s full retirement age is now 67 for everyone — and it may need to change again</a></div>
+      <div class="item-title-zh">社会保障退休年龄已统一为67岁，未来或将进一步调整</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · socialsecurity · policy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The US Social Security full retirement age has reached 67. Experts warn that the trust funds are depleting rapidly, likely necessitating further adjustments to sustain the system.</p>
+      <p class="summary-zh">美国社会保障的全额退休年龄已固定在67岁。专家警告称社保基金正面临枯竭，未来可能需要进一步改革以维持系统运作。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;health&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.</a></div>
+      <div class="item-title-zh">新研究：适度饮酒者更长寿，但这可能与财富而非红酒有关</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · health · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A study suggests a link between moderate alcohol consumption and longer lifespans. However, researchers note that wealth, rather than the drink itself, is likely the primary contributing factor.</p>
+      <p class="summary-zh">一项新研究表明适度饮酒与长寿相关。然而，研究人员指出，财富水平可能才是影响寿命的核心变量，而非酒精本身。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;environment&quot;, &quot;biodiversity&quot;, &quot;urban&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nature recovery needs urban biodiversity management</a></div>
+      <div class="item-title-zh">自然恢复需要城市生物多样性管理</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 23h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">environment · biodiversity · urban</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article emphasizes the importance of managing urban biodiversity for global recovery. Local actions in places like London&#x27;s parks are crucial for climate resilience and environmental health.</p>
+      <p class="summary-zh">文章强调了城市生物多样性管理对于全球自然修复的关键意义。在公园等城市绿地采取保护行动，对提升气候韧性至关重要。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;biology&quot;, &quot;health&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Your gut microbiome may be unique enough to single you out in a crowd</a></div>
+      <div class="item-title-zh">你的肠道微生物组可能足够独特，足以在人群中识别出你</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · biology · health</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A study of nearly 500 people indicates that our gut microbiome signatures are highly distinct. Researchers found these signatures could act like a biological fingerprint to identify individuals.</p>
+      <p class="summary-zh">一项针对近500人的研究发现，个人的肠道微生物组具有高度的唯一性。研究人员认为，这可以作为识别个人的生物指纹。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;arts&quot;, &quot;theatre&quot;, &quot;music&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">New Scientist recommends a modern take on Hamlet, with added Radiohead</a></div>
+      <div class="item-title-zh">New Scientist 推荐现代版《哈姆雷特》，并加入 Radiohead 的元素</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">arts · theatre · music</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The theater production &#x27;Hamlet Hail to the Thief&#x27; blends Shakespearean classics with Radiohead’s music. It offers a unique scientific and psychological investigation into the human condition.</p>
+      <p class="summary-zh">《哈姆雷特：小偷万岁》舞台剧将莎士比亚经典与Radiohead音乐融合。该作通过独特的叙事方式，探讨了人类生存本质的科学与心理议题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;environment&quot;, &quot;conservation&quot;, &quot;nature&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602590-long-term-stewardship-the-overlooked-key-to-nature-recovery/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Long-term stewardship: the overlooked key to nature recovery</a></div>
+      <div class="item-title-zh">长期管理：自然恢复被忽视的关键</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">environment · conservation · nature</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article argues that nature conservation requires stewardship beyond short-term funding cycles. Restoring habitats is a multi-decade project that demands persistent commitment.</p>
+      <p class="summary-zh">文章指出，自然保护需要超越短期资金循环的长期管理。栖息地修复是一项需要数十年持续投入的长期工程。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;pakistan&quot;, &quot;attack&quot;, &quot;hostage&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Five killed and foreign hostages seized in militant attack on Pakistan mine</a></div>
+      <div class="item-title-zh">巴基斯坦矿场遭武装袭击，造成五人死亡及外国人质被绑架</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">pakistan · attack · hostage</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Militants launched an attack on the Reko Diq mining project in Balochistan, Pakistan. Reports indicate that foreign nationals, including Australians and South Africans, have been taken hostage.</p>
+      <p class="summary-zh">巴基斯坦俾路支省的Reko Diq矿业项目遭遇武装袭击，造成五人死亡。据报道，包括澳大利亚和南非公民在内的多名外籍人员遭到绑架。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;lifestyle&quot;, &quot;planning&quot;, &quot;leisure&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262458#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[生活] 观隔壁周末计划矛盾贴有感</a></div>
+      <div class="item-title-zh">生活：关于周末计划冲突的随笔</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">lifestyle · planning · leisure</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author discusses common tensions regarding weekend planning between couples. It suggests various urban and outdoor activities to balance different leisure preferences.</p>
+      <p class="summary-zh">文章探讨了伴侣间对周末计划的分歧，并建议通过寻找城市公园或户外徒步等平衡性活动来解决矛盾。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;military&quot;, &quot;usa&quot;, &quot;straitofhormuz&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pilot rescued after US fighter jet downed in Strait of Hormuz</a></div>
+      <div class="item-title-zh">在霍尔木兹海峡击落美军战斗机后，飞行员获救</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">military · usa · straitofhormuz</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A US fighter jet was downed in the Strait of Hormuz, with the pilot successfully rescued. Donald Trump stated that the pilot is in good condition despite the mystery surrounding the crash.</p>
+      <p class="summary-zh">一架美军战斗机在霍尔木兹海峡坠毁，飞行员已获救。特朗普表示飞行员状况良好，但事故的具体原因仍未查明。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;politics&quot;, &quot;trump&quot;, &quot;whitehouse&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">From &#x27;Signalgate&#x27; to White House press secretary: Who is Trump&#x27;s new spokesman Mike Waltz?</a></div>
+      <div class="item-title-zh">从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">politics · trump · whitehouse</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Mike Waltz has been appointed as Donald Trump’s new White House press secretary. He steps into the role following a period of vacancy and high-profile turnover within the administration.</p>
+      <p class="summary-zh">迈克·沃尔兹被任命为特朗普的新任白宫新闻秘书。在职位长期空缺及人员频繁变动后，他将承担起这一行政沟通的关键角色。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;california&quot;, &quot;law&quot;, &quot;customerservice&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://calmatters.digitaldemocracy.org/bills/b-29278" target="_blank" rel="noopener" onclick="event.stopPropagation()">California to require businesses to provide customers with human support</a></div>
+      <div class="item-title-zh">加利福尼亚州要求企业必须为客户提供人工支持服务</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">Hacker News &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">california · law · customerservice</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">California has passed legislation requiring businesses to offer human customer support options. This aims to ensure accessibility and better service for users who struggle with automated AI interfaces.</p>
+      <p class="summary-zh">加利福尼亚州通过立法，强制企业必须提供人工客服渠道。此举旨在改善用户体验，解决人们在面对自动化AI服务时的无助感。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;china&quot;, &quot;accident&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Highway tunnel fire in China kills 26, state media reports</a></div>
+      <div class="item-title-zh">中国高速公路隧道发生火灾，造成26人死亡</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">china · accident · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A fire broke out in a tunnel in southern China after a lorry caught fire, resulting in 26 fatalities. State media confirmed the tragedy occurred on a major highway.</p>
+      <p class="summary-zh">中国南方某省的一条高速公路隧道内，一辆货车发生火灾，导致26人丧生。官方媒体已证实了该起事故的消息。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;politics&quot;, &quot;law&quot;, &quot;trump&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ex-Trump adviser John Bolton jailed for mishandling classified material</a></div>
+      <div class="item-title-zh">特朗普前顾问约翰·博尔顿因不当处理机密材料被判刑</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 12h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">politics · law · trump</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">John Bolton, former national security adviser to Trump, has been sentenced to six months in prison. The charges relate to the unauthorized disclosure of classified diary entries.</p>
+      <p class="summary-zh">特朗普的前国家安全顾问约翰·博尔顿因非法泄露机密日记内容，被判处六个月监禁。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="34" data-cat="WORLD" data-tags="[&quot;movies&quot;, &quot;lifestyle&quot;, &quot;recommendation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">34</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/120038" target="_blank" rel="noopener" onclick="event.stopPropagation()">本周看什么 | 最近值得一看的 9 部作品</a></div>
+      <div class="item-title-zh">本周看什么：近期值得一看的9部作品</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="34" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="34" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">movies · lifestyle · recommendation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This curated list recommends nine notable works from the past week, including films, documentaries, and French drama. It serves as a guide for viewers seeking high-quality entertainment.</p>
+      <p class="summary-zh">本周推荐榜单精选了9部优质影视及纪录片作品。旨在为寻求高质量文娱内容的读者提供选片参考。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">34 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">16:01 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+<a class="archive-date" href="/archive/2026-11-19.html">2026-11-19</a>
+<a class="archive-date" href="/archive/2026-11-18.html">2026-11-18</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-05';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
