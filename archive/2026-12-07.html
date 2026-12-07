@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">34</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">7</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">6</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-07 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Mon Dec 07 2026 &middot; 34 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;cohere&quot;, &quot;ai&quot;, &quot;speech-recognition&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://cohere.com/blog/transcribe-2" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere</a></div>
+      <div class="item-title-zh">Cohere Transcribe 2：开源权重语音识别模型</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cohere · ai · speech-recognition</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Cohere has released Transcribe 2, an open-weight speech recognition model. This development aims to provide developers with accessible and high-performance voice-to-text capabilities.</p>
+      <p class="summary-zh">Cohere 发布了名为 Transcribe 2 的开源权重语音识别模型。此举旨在为开发者提供高性能且易用的语音转文字解决方案。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;cryptography&quot;, &quot;security&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI’s cryptography scare exposed a communication problem that isn’t going away</a></div>
+      <div class="item-title-zh">AI 密码学恐慌暴露了一个长期存在的沟通问题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · cryptography · security</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Recent AI-related concerns regarding cryptography highlight a communication gap between tech developers and the general public. This issue remains a persistent challenge as AI technology advances.</p>
+      <p class="summary-zh">近期 AI 引发的密码学担忧凸显了技术开发者与公众之间沟通的断层。随着 AI 技术的进步，这一挑战正变得愈发突出。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;nvidia&quot;, &quot;microsoft&quot;, &quot;ai-agents&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia, Microsoft, and OpenAI team up to connect AI agents</a></div>
+      <div class="item-title-zh">英伟达、微软和 OpenAI 联手连接 AI 代理</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · nvidia · microsoft · ai-agents</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI, Nvidia, and Microsoft are partnering to standardize the interoperability of AI agents. This initiative aims to allow agents to share context, plugins, and skills across different platforms.</p>
+      <p class="summary-zh">英伟达、微软与 OpenAI 达成合作，旨在推动 AI 代理的互操作性。该计划将允许不同平台的 AI 代理共享上下文、插件及技能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;alibaba&quot;, &quot;ai&quot;, &quot;video-generation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262913#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] 阿里的 HappyWan 上线了，做了个在线生成站，想听听大家对这个模型的想法</a></div>
+      <div class="item-title-zh">[分享创造] 阿里 HappyWan 在线生成站，听听大家对模型的看法</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">alibaba · ai · video-generation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An independent developer built a web tool to showcase Alibaba&#x27;s new &#x27;HappyWan&#x27; video model. The developer invites feedback on the model&#x27;s performance, such as its 45-second single-take capability.</p>
+      <p class="summary-zh">一名开发者创建了网页版工具以体验阿里的 HappyWan 视频生成模型。开发者希望能就该模型一次生成45秒视频等特性收集社区反馈。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;github&quot;, &quot;ai&quot;, &quot;copilot&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Copilot Fusion: #1 among coding agents, at one-third the cost</a></div>
+      <div class="item-title-zh">Copilot Fusion：编程代理领域的首选，成本仅为三分之一</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">GitHub Blog &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">github · ai · copilot</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">GitHub has introduced Copilot Fusion, which optimizes model and workflow selection for coding tasks. It currently leads the Artificial Analysis Coding Agent Index while offering significant cost savings.</p>
+      <p class="summary-zh">GitHub 推出的 Copilot Fusion 可针对编程任务优化模型与工作流选择。它在编程代理指数中名列第一，且大幅降低了运营成本。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;ai&quot;, &quot;safety&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Download: OpenAI’s chief scientist has an AI slowdown plan</a></div>
+      <div class="item-title-zh">下载：OpenAI 的首席科学家有 AI 减速计划</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · ai · safety</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI&#x27;s chief scientist, Jakub Pachocki, is advocating for a pause or &#x27;stopping point&#x27; in AI development. He is increasingly concerned about the potential risks of an AI arms race.</p>
+      <p class="summary-zh">OpenAI 首席科学家 Jakub Pachocki 呼吁在 AI 开发中设立“停止点”。他日益担忧 AI 军备竞赛可能带来的潜在不可控风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;ai&quot;, &quot;development&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenAI’s chief scientist: “We must establish a stopping point”</a></div>
+      <div class="item-title-zh">OpenAI 首席科学家：“我们必须设立一个停止点”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · ai · development</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">In a candid discussion, OpenAI&#x27;s Jakub Pachocki emphasizes the need to regulate AI development. He fears that unchecked growth could lead to systems that are difficult to manage or contain.</p>
+      <p class="summary-zh">OpenAI 的 Jakub Pachocki 在讨论中强调了监管 AI 开发的必要性。他担心无序发展会导致最终研发出难以控制的系统。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;cloudflare&quot;, &quot;ai&quot;, &quot;productivity&quot;, &quot;privacy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262917#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具</a></div>
+      <div class="item-title-zh">用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cloudflare · ai · productivity · privacy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer created a privacy-focused local email extraction tool using Antigravity and Cloudflare Workers. The tool processes text entirely in the browser to ensure no user data is sent to a backend server.</p>
+      <p class="summary-zh">开发者利用 Antigravity 和 Cloudflare Workers 开发了一款浏览器本地邮箱提取工具。该工具全程在本地处理数据，无需后端交互，有效保障了用户隐私。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;telegram&quot;, &quot;search&quot;, &quot;resources&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262916#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] [极搜] 已正式关停！ TG 找群、找频道、查资料平替入口合集 ，建议收藏这 4 个 !</a></div>
+      <div class="item-title-zh">[极搜] 已正式关停！Telegram 找群、找频道平替工具推荐</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">telegram · search · resources</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The popular Telegram search engine &#x27;Jisou&#x27; has shut down, leaving users in need of alternatives. The author recommends four reliable search bots to maintain access to Telegram groups and resources.</p>
+      <p class="summary-zh">电报热门搜索工具“极搜”已正式关停，作者整理并推荐了四款实用的替代搜索引擎。用户可通过这些工具继续查找群组与资源。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;claude&quot;, &quot;development&quot;, &quot;workflow&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262915#reply2" target="_blank" rel="noopener" onclick="event.stopPropagation()">[问与答] 开发瓶颈? 求 Claude 解决方案</a></div>
+      <div class="item-title-zh">[问与答] 开发瓶颈？求 Claude 解决方案</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">claude · development · workflow</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer is struggling with memory issues while using multiple Claude accounts simultaneously. They are seeking advice on managing context and workflows across different accounts efficiently.</p>
+      <p class="summary-zh">一位开发者在使用多个 Claude 账号进行开发时遇到了内存瓶颈和工作流管理问题。目前正在寻求跨账号高效切换与上下文管理的方法。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;github&quot;, &quot;cicd&quot;, &quot;automation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.githubstatus.com/incidents/53t083fsgv4t" target="_blank" rel="noopener" onclick="event.stopPropagation()">Disruption with GitHub Actions</a></div>
+      <div class="item-title-zh">GitHub Actions 带来的颠覆</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">github · cicd · automation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article discusses the transformative impact of GitHub Actions on CI/CD workflows. It explores how automation has reshaped software development processes for teams everywhere.</p>
+      <p class="summary-zh">本文讨论了 GitHub Actions 对持续集成与部署（CI/CD）工作流的颠覆性影响。探讨了自动化如何重塑全球开发团队的工作模式。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;sony&quot;, &quot;ps5&quot;, &quot;gaming&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy" target="_blank" rel="noopener" onclick="event.stopPropagation()">The PlayStation 5 is back in stock</a></div>
+      <div class="item-title-zh">PlayStation 5 恢复库存</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">sony · ps5 · gaming</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The PlayStation 5 is back in stock at various retailers after recent supply shortages driven by the release of GTA VI. Consumers are advised to purchase at MSRP to avoid marked-up pricing.</p>
+      <p class="summary-zh">受《GTA VI》发布带来的需求影响，PlayStation 5 此前一度短缺，现已恢复部分库存。消费者建议通过官方建议零售价购买，避免溢价。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;analogue&quot;, &quot;retro&quot;, &quot;gaming&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video" target="_blank" rel="noopener" onclick="event.stopPropagation()">Analogue’s gorgeous DAC finally puts Game Boy on your CRT</a></div>
+      <div class="item-title-zh">Analogue 推出的 DAC 将 Game Boy 带回 CRT 电视</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">analogue · retro · gaming</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Analogue is re-releasing its DAC, a device that allows users to play retro consoles on CRT monitors. The product provides a bridge between modern hardware and vintage gaming displays.</p>
+      <p class="summary-zh">Analogue 再次发布了其 DAC 设备，旨在让玩家能在 CRT 老电视上运行复古游戏。该产品成功连接了现代硬件与复古显示设备。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="TECH" data-tags="[&quot;xbox&quot;, &quot;microsoft&quot;, &quot;gaming&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in" target="_blank" rel="noopener" onclick="event.stopPropagation()">Xbox now lets you sign in with a Google or Apple account</a></div>
+      <div class="item-title-zh">Xbox 现在支持通过谷歌或苹果账号登录</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">xbox · microsoft · gaming</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Microsoft is simplifying the Xbox sign-in process by allowing users to link their Google or Apple accounts. This eliminates the requirement to create a standalone Microsoft account for new profiles.</p>
+      <p class="summary-zh">微软简化了 Xbox 登录流程，允许用户通过现有的谷歌或苹果账号注册登录。此举免去了创建专用微软账号的繁琐步骤。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="TECH" data-tags="[&quot;animation&quot;, &quot;opensource&quot;, &quot;web-tool&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1262912#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）</a></div>
+      <div class="item-title-zh">[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">animation · opensource · web-tool</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A new cloud-based 2D bone animation editor has been released as an open-source project. It allows users to create animations in the browser without installing complex software.</p>
+      <p class="summary-zh">一款全新的云端 2D 骨骼动画编辑器发布，并以 MIT 协议开源。用户无需安装插件，即可直接在浏览器中完成动画创作。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;investment&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975540-turning-point-brands-its-premature-to-upgrade-this-play?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Turning Point Brands: It&#x27;s Premature To Upgrade This Play</a></div>
+      <div class="item-title-zh">Turning Point Brands: 现在升级这只股票为时过早</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · investment · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Financial analysis suggests that upgrading the stock rating for Turning Point Brands is currently premature. Investors are advised to wait for further market indicators before changing their position.</p>
+      <p class="summary-zh">金融分析认为，目前对 Turning Point Brands 股票进行评级升级还为时过早。建议投资者等待更多市场信号后再做决定。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;sp500&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975539-my-sp500-outlook-2027-has-market-topping-9000?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">My S&amp;P 500 Outlook For 2027 Has The Market Topping 9,000</a></div>
+      <div class="item-title-zh">2027年标普500指数展望：市场有望突破9000点</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · sp500 · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The outlook for the S&amp;P 500 index by 2027 suggests significant growth potential, with projections reaching 9,000 points. This forecast highlights long-term optimism regarding market performance.</p>
+      <p class="summary-zh">标普500指数2027年的市场展望显示出强劲的增长潜力，预计将突破9000点大关。该预测体现了对未来长期市场的乐观情绪。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;bitcoin&quot;, &quot;etf&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975556-bitcoin-etf-trades-below-first-day-close?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Bitcoin ETF Trades Below First-Day Close</a></div>
+      <div class="item-title-zh">比特币ETF交易价格跌破首日收盘价</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bitcoin · etf · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Bitcoin ETF trading has experienced a downturn, with prices slipping below their initial closing levels on the first day. Market observers are monitoring this trend for potential volatility.</p>
+      <p class="summary-zh">比特币ETF的交易价格近期出现下跌，已跌破上市首日的收盘价。市场分析师正在密切关注此波动趋势。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;nvidia&quot;, &quot;stocks&quot;, &quot;earnings&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia’s stock drops as 10-Q delay raises fresh questions for investors</a></div>
+      <div class="item-title-zh">英伟达股价因10-Q备案延迟下跌，引发投资者担忧</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · stocks · earnings</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia&#x27;s stock dropped following a delay in filing its 10-Q quarterly report. Investors are now anxiously awaiting further financial disclosures and risk factor assessments.</p>
+      <p class="summary-zh">因季度财报10-Q推迟发布，英伟达股价出现下跌。投资者目前正焦急等待公司披露更多财务细节及风险评估。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;torm&quot;, &quot;dividend&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975538-torm-record-q4-dividend-doesnt-compensate-for-management-actions-downgrade?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">TORM: Record Q4 Dividend Doesn&#x27;t Compensate For Management Actions (Downgrade)</a></div>
+      <div class="item-title-zh">TORM：创纪录的第四季度股息无法弥补管理层行为（降级）</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">torm · dividend · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Despite a record-breaking dividend in Q4, TORM has received a stock downgrade. Analysts argue that the payout does not offset concerns regarding recent management decisions.</p>
+      <p class="summary-zh">尽管 TORM 发布了创纪录的第四季度股息，但其股票评级仍遭到下调。分析师指出，股息无法掩盖管理层近期行为带来的负面影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="FINA" data-tags="[&quot;tesla&quot;, &quot;spacex&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’</a></div>
+      <div class="item-title-zh">特斯拉股价因 SpaceX 合并谈判终止而下跌，但分析师看到“一线希望”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tesla · spacex · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Tesla&#x27;s shares slid after reports confirmed that potential merger talks with SpaceX were called off. However, some analysts view the refusal to accept undervalued terms as a positive sign for shareholders.</p>
+      <p class="summary-zh">因与 SpaceX 的合并谈判告吹，特斯拉股价应声下跌。但有分析师认为，拒绝低估公司价值的合并条件对股东而言实际上是利好信号。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="FINA" data-tags="[&quot;feam&quot;, &quot;transcript&quot;, &quot;business&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4975533-5e-advanced-materials-inc-feam-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">5E Advanced Materials, Inc. (FEAM) Shareholder/Analyst Call Prepared Remarks Transcript</a></div>
+      <div class="item-title-zh">5E Advanced Materials 股东/分析师电话会议记录</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">feam · transcript · business</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This transcript covers the recent conference call for 5E Advanced Materials (FEAM). It details the company&#x27;s operational updates and strategic outlook presented to stakeholders.</p>
+      <p class="summary-zh">本文为 5E Advanced Materials (FEAM) 的股东及分析师电话会议纪要。文中详细记录了公司业务现状及未来战略规划。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="FINA" data-tags="[&quot;meta&quot;, &quot;stocks&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why Meta’s stock is bucking the tech sector’s weakness and charming investors</a></div>
+      <div class="item-title-zh">为什么 Meta 股价能逆势走强并受到投资者青睐</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">meta · stocks · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Meta&#x27;s stock is performing well despite broader tech sector weakness, driven by positive market sentiment. Analysts point to early interest in Muse Charm, a $299 device designed to integrate AI into real-world applications.</p>
+      <p class="summary-zh">尽管科技板块整体疲软，Meta 股价却表现出强劲韧性。分析师认为，这可能与市场对新款 AI 硬件 Muse Charm 的初步看好有关。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;history&quot;, &quot;science&quot;, &quot;anthropology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">When did humans first start collecting souvenirs and mementoes?</a></div>
+      <div class="item-title-zh">人类何时开始收集纪念品？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">history · science · anthropology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New research suggests that humans may have been collecting mementos to aid memory for over 500,000 years. These keepsakes play a crucial role in forming autobiographical stories and human identity.</p>
+      <p class="summary-zh">最新研究显示，人类收集纪念品以辅助记忆的历史可能长达 50 万年。这些物品对构建个人回忆及身份认同起到了关键作用。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;health&quot;, &quot;epilepsy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome</a></div>
+      <div class="item-title-zh">迷走神经刺激可能通过肠道微生物群减轻癫痫发作</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · health · epilepsy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers have found a new potential link between vagus nerve stimulation and the gut microbiome in reducing epilepsy seizures. This discovery could pave the way for more effective non-invasive treatments.</p>
+      <p class="summary-zh">研究人员发现迷走神经刺激可能通过影响肠道微生物群来减轻癫痫发作。这一发现有望推动开发更有效的非侵入性治疗手段。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;venus&quot;, &quot;science&quot;, &quot;space&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Venus may have been habitable once, but not for long</a></div>
+      <div class="item-title-zh">金星曾经可能宜居，但时间并不长</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">venus · science · space</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New findings indicate that Venus may have had habitable conditions in its early history. However, these same conditions likely triggered rapid environmental changes that made the planet uninhabitable.</p>
+      <p class="summary-zh">最新研究显示，金星在早期可能曾拥有宜居环境。然而，正是这些条件触发了迅速的气候剧变，最终将其演变为地狱般的环境。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="SCI" data-tags="[&quot;health&quot;, &quot;sleep&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why the health benefits of ‘sleep divorce’ are not what they seem</a></div>
+      <div class="item-title-zh">为什么“睡眠离婚”的健康益处并不像看起来那样</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">health · sleep · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">While &#x27;sleep divorce&#x27;—sleeping in separate beds—is trending, researchers warn that the health benefits may be misunderstood. Social connection during sleep remains important for long-term health.</p>
+      <p class="summary-zh">尽管“睡眠离婚”（分房睡）成为潮流，但研究人员指出其健康益处可能被误解。睡眠时的社交联系对长期健康依然至关重要。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="SCI" data-tags="[&quot;physics&quot;, &quot;quantum&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Quantum and classical physics may not be that different, after all</a></div>
+      <div class="item-title-zh">量子物理与经典物理其实并没有那么不同</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">physics · quantum · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers suggest that quantum and classical physics might be more alike than previously thought. Using a unified mathematical language helps reveal deep similarities between these two domains.</p>
+      <p class="summary-zh">研究人员指出，量子物理与经典物理之间的差异可能并非此前认为的那么巨大。通过统一的数学语言，可以发现两者深层的相似性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;news&quot;, &quot;nyc&quot;, &quot;safety&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">What we know about New York subway killing of chef Liang Jie Cai</a></div>
+      <div class="item-title-zh">纽约地铁华裔厨师梁洁（音译）遇害案最新进展</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">news · nyc · safety</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Three teenagers have been charged in connection with the fatal beating of Chinese immigrant Liang Jie Cai in a New York subway station. The incident has drawn widespread attention to public safety issues.</p>
+      <p class="summary-zh">三名青少年因涉嫌在纽约地铁站殴打并导致华裔移民梁洁死亡而被起诉。此事件引发了对公共交通安全的广泛关注。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;nvidia&quot;, &quot;jensenhuang&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jensen Huang’s Senate performance was revealing — but not because of his answers</a></div>
+      <div class="item-title-zh">黄仁勋在参议院的低调表现：并非因回答内容，而是其状态</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · jensenhuang · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia CEO Jensen Huang&#x27;s appearance before the Senate was notable for his subdued and humbled demeanor. Observers commented that he appeared surprisingly ordinary, contrasting with his reputation as an AI kingpin.</p>
+      <p class="summary-zh">英伟达 CEO 黄仁勋在参议院的表现引人注目，与其一贯的AI领袖形象形成对比。观察人士认为，他展现出的低调和谦卑态度非常令人意外。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;crime&quot;, &quot;belgium&quot;, &quot;escape&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Belgian murderer swaps clothes with daughter to escape prison</a></div>
+      <div class="item-title-zh">比利时杀人犯与女儿互换衣服逃出监狱</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">crime · belgium · escape</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A prisoner in Belgium managed to escape by swapping clothes with her visiting daughter. The incident has raised serious questions about security procedures at the facility.</p>
+      <p class="summary-zh">一名在比利时服刑的杀人犯通过与探视的女儿互换衣物成功越狱。此事件引发了对该监狱安保流程的严重质疑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;psychology&quot;, &quot;society&quot;, &quot;kindness&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap" target="_blank" rel="noopener" onclick="event.stopPropagation()">Small acts of kindness matter more than you think (2023)</a></div>
+      <div class="item-title-zh">微小的善举比你想象的更重要 (2023)</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">psychology · society · kindness</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A reflective piece highlights how small acts of kindness have a profound impact on social well-being. It encourages individuals to practice generosity in their daily interactions.</p>
+      <p class="summary-zh">本文探讨了微小的善举如何对社会福祉产生深远影响。文章鼓励人们在日常生活中多施善意，积少成多。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;politics&quot;, &quot;netanyahu&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</a></div>
+      <div class="item-title-zh">艾森科特在议会投票前寻求扩大联盟，意图罢免内塔尼亚胡</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · politics · netanyahu</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Gadi Eisenkot is negotiating with former coalition partners to form a new government. This move aims to unseat Benjamin Netanyahu as Israel&#x27;s Prime Minister through an upcoming vote.</p>
+      <p class="summary-zh">加迪·艾森科特正与原执政联盟成员展开谈判，意图通过即将到来的议会投票罢免内塔尼亚胡的以色列总理职务。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="34" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;politics&quot;, &quot;eisenkot&quot;]">
+  <div class="item-row">
+    <span class="item-idx">34</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Eisenkot&#x27;s plan could make him Israel&#x27;s next PM - but it&#x27;s a gamble</a></div>
+      <div class="item-title-zh">艾森科特的计划可能使他成为下一任以色列总理，但这是一场赌博</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="34" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="34" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · politics · eisenkot</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Gadi Eisenkot&#x27;s plan to lead a new government is high-stakes and risky. The success of this move depends on a precarious confidence vote in the coming days.</p>
+      <p class="summary-zh">艾森科特的组阁计划充满风险。该策略能否成功，取决于未来几天内议会信任投票的结果，这是一场激烈的博弈。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">34 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">20:25 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+<a class="archive-date" href="/archive/2026-11-21.html">2026-11-21</a>
+<a class="archive-date" href="/archive/2026-11-20.html">2026-11-20</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-07';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

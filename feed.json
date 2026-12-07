@@ -6,6 +6,437 @@
   "language": "zh-cn",
   "items": [
     {
+      "id": "https://www.v2ex.com/t/1262917#reply0",
+      "url": "https://www.v2ex.com/t/1262917#reply0",
+      "title": "用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具",
+      "content_html": "<p><strong>[分享创造] 用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具</strong></p><p>A developer created a privacy-focused local email extraction tool using Antigravity and Cloudflare Workers. The tool processes text entirely in the browser to ensure no user data is sent to a backend server.</p><p>开发者利用 Antigravity 和 Cloudflare Workers 开发了一款浏览器本地邮箱提取工具。该工具全程在本地处理数据，无需后端交互，有效保障了用户隐私。</p><p>Tags: cloudflare · ai · productivity · privacy</p>",
+      "date_published": "2026-12-07T20:24:10+00:00",
+      "tags": [
+        "cloudflare",
+        "ai",
+        "productivity",
+        "privacy"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975540-turning-point-brands-its-premature-to-upgrade-this-play?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975540-turning-point-brands-its-premature-to-upgrade-this-play?source=feed_all_articles",
+      "title": "Turning Point Brands: 现在升级这只股票为时过早",
+      "content_html": "<p><strong>Turning Point Brands: It&#x27;s Premature To Upgrade This Play</strong></p><p>Financial analysis suggests that upgrading the stock rating for Turning Point Brands is currently premature. Investors are advised to wait for further market indicators before changing their position.</p><p>金融分析认为，目前对 Turning Point Brands 股票进行评级升级还为时过早。建议投资者等待更多市场信号后再做决定。</p><p>Tags: stocks · investment · finance</p>",
+      "date_published": "2026-12-07T20:21:01+00:00",
+      "tags": [
+        "stocks",
+        "investment",
+        "finance"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262916#reply0",
+      "url": "https://www.v2ex.com/t/1262916#reply0",
+      "title": "[极搜] 已正式关停！Telegram 找群、找频道平替工具推荐",
+      "content_html": "<p><strong>[推广] [极搜] 已正式关停！ TG 找群、找频道、查资料平替入口合集 ，建议收藏这 4 个 !</strong></p><p>The popular Telegram search engine &#x27;Jisou&#x27; has shut down, leaving users in need of alternatives. The author recommends four reliable search bots to maintain access to Telegram groups and resources.</p><p>电报热门搜索工具“极搜”已正式关停，作者整理并推荐了四款实用的替代搜索引擎。用户可通过这些工具继续查找群组与资源。</p><p>Tags: telegram · search · resources</p>",
+      "date_published": "2026-12-07T20:20:58+00:00",
+      "tags": [
+        "telegram",
+        "search",
+        "resources"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975539-my-sp500-outlook-2027-has-market-topping-9000?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975539-my-sp500-outlook-2027-has-market-topping-9000?source=feed_all_articles",
+      "title": "2027年标普500指数展望：市场有望突破9000点",
+      "content_html": "<p><strong>My S&amp;P 500 Outlook For 2027 Has The Market Topping 9,000</strong></p><p>The outlook for the S&amp;P 500 index by 2027 suggests significant growth potential, with projections reaching 9,000 points. This forecast highlights long-term optimism regarding market performance.</p><p>标普500指数2027年的市场展望显示出强劲的增长潜力，预计将突破9000点大关。该预测体现了对未来长期市场的乐观情绪。</p><p>Tags: stocks · sp500 · economy</p>",
+      "date_published": "2026-12-07T20:17:15+00:00",
+      "tags": [
+        "stocks",
+        "sp500",
+        "economy"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975556-bitcoin-etf-trades-below-first-day-close?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975556-bitcoin-etf-trades-below-first-day-close?source=feed_all_articles",
+      "title": "比特币ETF交易价格跌破首日收盘价",
+      "content_html": "<p><strong>Bitcoin ETF Trades Below First-Day Close</strong></p><p>Bitcoin ETF trading has experienced a downturn, with prices slipping below their initial closing levels on the first day. Market observers are monitoring this trend for potential volatility.</p><p>比特币ETF的交易价格近期出现下跌，已跌破上市首日的收盘价。市场分析师正在密切关注此波动趋势。</p><p>Tags: bitcoin · etf · finance</p>",
+      "date_published": "2026-12-07T20:16:00+00:00",
+      "tags": [
+        "bitcoin",
+        "etf",
+        "finance"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "title": "英伟达股价因10-Q备案延迟下跌，引发投资者担忧",
+      "content_html": "<p><strong>Nvidia’s stock drops as 10-Q delay raises fresh questions for investors</strong></p><p>Nvidia&#x27;s stock dropped following a delay in filing its 10-Q quarterly report. Investors are now anxiously awaiting further financial disclosures and risk factor assessments.</p><p>因季度财报10-Q推迟发布，英伟达股价出现下跌。投资者目前正焦急等待公司披露更多财务细节及风险评估。</p><p>Tags: nvidia · stocks · earnings</p>",
+      "date_published": "2026-12-07T20:08:00+00:00",
+      "tags": [
+        "nvidia",
+        "stocks",
+        "earnings"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975538-torm-record-q4-dividend-doesnt-compensate-for-management-actions-downgrade?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975538-torm-record-q4-dividend-doesnt-compensate-for-management-actions-downgrade?source=feed_all_articles",
+      "title": "TORM：创纪录的第四季度股息无法弥补管理层行为（降级）",
+      "content_html": "<p><strong>TORM: Record Q4 Dividend Doesn&#x27;t Compensate For Management Actions (Downgrade)</strong></p><p>Despite a record-breaking dividend in Q4, TORM has received a stock downgrade. Analysts argue that the payout does not offset concerns regarding recent management decisions.</p><p>尽管 TORM 发布了创纪录的第四季度股息，但其股票评级仍遭到下调。分析师指出，股息无法掩盖管理层近期行为带来的负面影响。</p><p>Tags: torm · dividend · stocks</p>",
+      "date_published": "2026-12-07T20:06:56+00:00",
+      "tags": [
+        "torm",
+        "dividend",
+        "stocks"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "title": "特斯拉股价因 SpaceX 合并谈判终止而下跌，但分析师看到“一线希望”",
+      "content_html": "<p><strong>Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’</strong></p><p>Tesla&#x27;s shares slid after reports confirmed that potential merger talks with SpaceX were called off. However, some analysts view the refusal to accept undervalued terms as a positive sign for shareholders.</p><p>因与 SpaceX 的合并谈判告吹，特斯拉股价应声下跌。但有分析师认为，拒绝低估公司价值的合并条件对股东而言实际上是利好信号。</p><p>Tags: tesla · spacex · stocks</p>",
+      "date_published": "2026-12-07T20:06:00+00:00",
+      "tags": [
+        "tesla",
+        "spacex",
+        "stocks"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4975533-5e-advanced-materials-inc-feam-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4975533-5e-advanced-materials-inc-feam-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles",
+      "title": "5E Advanced Materials 股东/分析师电话会议记录",
+      "content_html": "<p><strong>5E Advanced Materials, Inc. (FEAM) Shareholder/Analyst Call Prepared Remarks Transcript</strong></p><p>This transcript covers the recent conference call for 5E Advanced Materials (FEAM). It details the company&#x27;s operational updates and strategic outlook presented to stakeholders.</p><p>本文为 5E Advanced Materials (FEAM) 的股东及分析师电话会议纪要。文中详细记录了公司业务现状及未来战略规划。</p><p>Tags: feam · transcript · business</p>",
+      "date_published": "2026-12-07T20:05:15+00:00",
+      "tags": [
+        "feam",
+        "transcript",
+        "business"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "title": "纽约地铁华裔厨师梁洁（音译）遇害案最新进展",
+      "content_html": "<p><strong>What we know about New York subway killing of chef Liang Jie Cai</strong></p><p>Three teenagers have been charged in connection with the fatal beating of Chinese immigrant Liang Jie Cai in a New York subway station. The incident has drawn widespread attention to public safety issues.</p><p>三名青少年因涉嫌在纽约地铁站殴打并导致华裔移民梁洁死亡而被起诉。此事件引发了对公共交通安全的广泛关注。</p><p>Tags: news · nyc · safety</p>",
+      "date_published": "2026-12-07T20:04:54+00:00",
+      "tags": [
+        "news",
+        "nyc",
+        "safety"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262915#reply2",
+      "url": "https://www.v2ex.com/t/1262915#reply2",
+      "title": "[问与答] 开发瓶颈？求 Claude 解决方案",
+      "content_html": "<p><strong>[问与答] 开发瓶颈? 求 Claude 解决方案</strong></p><p>A developer is struggling with memory issues while using multiple Claude accounts simultaneously. They are seeking advice on managing context and workflows across different accounts efficiently.</p><p>一位开发者在使用多个 Claude 账号进行开发时遇到了内存瓶颈和工作流管理问题。目前正在寻求跨账号高效切换与上下文管理的方法。</p><p>Tags: claude · development · workflow</p>",
+      "date_published": "2026-12-07T19:59:28+00:00",
+      "tags": [
+        "claude",
+        "development",
+        "workflow"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "title": "为什么 Meta 股价能逆势走强并受到投资者青睐",
+      "content_html": "<p><strong>Why Meta’s stock is bucking the tech sector’s weakness and charming investors</strong></p><p>Meta&#x27;s stock is performing well despite broader tech sector weakness, driven by positive market sentiment. Analysts point to early interest in Muse Charm, a $299 device designed to integrate AI into real-world applications.</p><p>尽管科技板块整体疲软，Meta 股价却表现出强劲韧性。分析师认为，这可能与市场对新款 AI 硬件 Muse Charm 的初步看好有关。</p><p>Tags: meta · stocks · ai</p>",
+      "date_published": "2026-12-07T19:55:00+00:00",
+      "tags": [
+        "meta",
+        "stocks",
+        "ai"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://cohere.com/blog/transcribe-2",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Cohere Transcribe 2：开源权重语音识别模型",
+      "content_html": "<p><strong>Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere</strong></p><p>Cohere has released Transcribe 2, an open-weight speech recognition model. This development aims to provide developers with accessible and high-performance voice-to-text capabilities.</p><p>Cohere 发布了名为 Transcribe 2 的开源权重语音识别模型。此举旨在为开发者提供高性能且易用的语音转文字解决方案。</p><p>Tags: cohere · ai · speech-recognition</p>",
+      "date_published": "2026-12-07T19:49:54+00:00",
+      "tags": [
+        "cohere",
+        "ai",
+        "speech-recognition"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "title": "GitHub Actions 带来的颠覆",
+      "content_html": "<p><strong>Disruption with GitHub Actions</strong></p><p>This article discusses the transformative impact of GitHub Actions on CI/CD workflows. It explores how automation has reshaped software development processes for teams everywhere.</p><p>本文讨论了 GitHub Actions 对持续集成与部署（CI/CD）工作流的颠覆性影响。探讨了自动化如何重塑全球开发团队的工作模式。</p><p>Tags: github · cicd · automation</p>",
+      "date_published": "2026-12-07T19:30:37+00:00",
+      "tags": [
+        "github",
+        "cicd",
+        "automation"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "title": "PlayStation 5 恢复库存",
+      "content_html": "<p><strong>The PlayStation 5 is back in stock</strong></p><p>The PlayStation 5 is back in stock at various retailers after recent supply shortages driven by the release of GTA VI. Consumers are advised to purchase at MSRP to avoid marked-up pricing.</p><p>受《GTA VI》发布带来的需求影响，PlayStation 5 此前一度短缺，现已恢复部分库存。消费者建议通过官方建议零售价购买，避免溢价。</p><p>Tags: sony · ps5 · gaming</p>",
+      "date_published": "2026-12-07T19:04:46+00:00",
+      "tags": [
+        "sony",
+        "ps5",
+        "gaming"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "title": "AI 密码学恐慌暴露了一个长期存在的沟通问题",
+      "content_html": "<p><strong>AI’s cryptography scare exposed a communication problem that isn’t going away</strong></p><p>Recent AI-related concerns regarding cryptography highlight a communication gap between tech developers and the general public. This issue remains a persistent challenge as AI technology advances.</p><p>近期 AI 引发的密码学担忧凸显了技术开发者与公众之间沟通的断层。随着 AI 技术的进步，这一挑战正变得愈发突出。</p><p>Tags: ai · cryptography · security</p>",
+      "date_published": "2026-12-07T18:28:21+00:00",
+      "tags": [
+        "ai",
+        "cryptography",
+        "security"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "title": "Analogue 推出的 DAC 将 Game Boy 带回 CRT 电视",
+      "content_html": "<p><strong>Analogue’s gorgeous DAC finally puts Game Boy on your CRT</strong></p><p>Analogue is re-releasing its DAC, a device that allows users to play retro consoles on CRT monitors. The product provides a bridge between modern hardware and vintage gaming displays.</p><p>Analogue 再次发布了其 DAC 设备，旨在让玩家能在 CRT 老电视上运行复古游戏。该产品成功连接了现代硬件与复古显示设备。</p><p>Tags: analogue · retro · gaming</p>",
+      "date_published": "2026-12-07T18:27:31+00:00",
+      "tags": [
+        "analogue",
+        "retro",
+        "gaming"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "英伟达、微软和 OpenAI 联手连接 AI 代理",
+      "content_html": "<p><strong>Nvidia, Microsoft, and OpenAI team up to connect AI agents</strong></p><p>OpenAI, Nvidia, and Microsoft are partnering to standardize the interoperability of AI agents. This initiative aims to allow agents to share context, plugins, and skills across different platforms.</p><p>英伟达、微软与 OpenAI 达成合作，旨在推动 AI 代理的互操作性。该计划将允许不同平台的 AI 代理共享上下文、插件及技能。</p><p>Tags: openai · nvidia · microsoft · ai-agents</p>",
+      "date_published": "2026-12-07T18:26:12+00:00",
+      "tags": [
+        "openai",
+        "nvidia",
+        "microsoft",
+        "ai-agents"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262913#reply0",
+      "url": "https://www.v2ex.com/t/1262913#reply0",
+      "title": "[分享创造] 阿里 HappyWan 在线生成站，听听大家对模型的看法",
+      "content_html": "<p><strong>[推广] 阿里的 HappyWan 上线了，做了个在线生成站，想听听大家对这个模型的想法</strong></p><p>An independent developer built a web tool to showcase Alibaba&#x27;s new &#x27;HappyWan&#x27; video model. The developer invites feedback on the model&#x27;s performance, such as its 45-second single-take capability.</p><p>一名开发者创建了网页版工具以体验阿里的 HappyWan 视频生成模型。开发者希望能就该模型一次生成45秒视频等特性收集社区反馈。</p><p>Tags: alibaba · ai · video-generation</p>",
+      "date_published": "2026-12-07T18:11:31+00:00",
+      "tags": [
+        "alibaba",
+        "ai",
+        "video-generation"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "人类何时开始收集纪念品？",
+      "content_html": "<p><strong>When did humans first start collecting souvenirs and mementoes?</strong></p><p>New research suggests that humans may have been collecting mementos to aid memory for over 500,000 years. These keepsakes play a crucial role in forming autobiographical stories and human identity.</p><p>最新研究显示，人类收集纪念品以辅助记忆的历史可能长达 50 万年。这些物品对构建个人回忆及身份认同起到了关键作用。</p><p>Tags: history · science · anthropology</p>",
+      "date_published": "2026-12-07T18:00:00+00:00",
+      "tags": [
+        "history",
+        "science",
+        "anthropology"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+      "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+      "title": "Xbox 现在支持通过谷歌或苹果账号登录",
+      "content_html": "<p><strong>Xbox now lets you sign in with a Google or Apple account</strong></p><p>Microsoft is simplifying the Xbox sign-in process by allowing users to link their Google or Apple accounts. This eliminates the requirement to create a standalone Microsoft account for new profiles.</p><p>微软简化了 Xbox 登录流程，允许用户通过现有的谷歌或苹果账号注册登录。此举免去了创建专用微软账号的繁琐步骤。</p><p>Tags: xbox · microsoft · gaming</p>",
+      "date_published": "2026-12-07T17:57:56+00:00",
+      "tags": [
+        "xbox",
+        "microsoft",
+        "gaming"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1262912#reply1",
+      "url": "https://www.v2ex.com/t/1262912#reply1",
+      "title": "[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器",
+      "content_html": "<p><strong>[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）</strong></p><p>A new cloud-based 2D bone animation editor has been released as an open-source project. It allows users to create animations in the browser without installing complex software.</p><p>一款全新的云端 2D 骨骼动画编辑器发布，并以 MIT 协议开源。用户无需安装插件，即可直接在浏览器中完成动画创作。</p><p>Tags: animation · opensource · web-tool</p>",
+      "date_published": "2026-12-07T17:54:26+00:00",
+      "tags": [
+        "animation",
+        "opensource",
+        "web-tool"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "title": "比利时杀人犯与女儿互换衣服逃出监狱",
+      "content_html": "<p><strong>Belgian murderer swaps clothes with daughter to escape prison</strong></p><p>A prisoner in Belgium managed to escape by swapping clothes with her visiting daughter. The incident has raised serious questions about security procedures at the facility.</p><p>一名在比利时服刑的杀人犯通过与探视的女儿互换衣物成功越狱。此事件引发了对该监狱安保流程的严重质疑。</p><p>Tags: crime · belgium · escape</p>",
+      "date_published": "2026-12-07T17:08:23+00:00",
+      "tags": [
+        "crime",
+        "belgium",
+        "escape"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "迷走神经刺激可能通过肠道微生物群减轻癫痫发作",
+      "content_html": "<p><strong>Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome</strong></p><p>Researchers have found a new potential link between vagus nerve stimulation and the gut microbiome in reducing epilepsy seizures. This discovery could pave the way for more effective non-invasive treatments.</p><p>研究人员发现迷走神经刺激可能通过影响肠道微生物群来减轻癫痫发作。这一发现有望推动开发更有效的非侵入性治疗手段。</p><p>Tags: science · health · epilepsy</p>",
+      "date_published": "2026-12-07T17:00:00+00:00",
+      "tags": [
+        "science",
+        "health",
+        "epilepsy"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Copilot Fusion：编程代理领域的首选，成本仅为三分之一",
+      "content_html": "<p><strong>Copilot Fusion: #1 among coding agents, at one-third the cost</strong></p><p>GitHub has introduced Copilot Fusion, which optimizes model and workflow selection for coding tasks. It currently leads the Artificial Analysis Coding Agent Index while offering significant cost savings.</p><p>GitHub 推出的 Copilot Fusion 可针对编程任务优化模型与工作流选择。它在编程代理指数中名列第一，且大幅降低了运营成本。</p><p>Tags: github · ai · copilot</p>",
+      "date_published": "2026-12-07T16:54:29+00:00",
+      "tags": [
+        "github",
+        "ai",
+        "copilot"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "title": "微小的善举比你想象的更重要 (2023)",
+      "content_html": "<p><strong>Small acts of kindness matter more than you think (2023)</strong></p><p>A reflective piece highlights how small acts of kindness have a profound impact on social well-being. It encourages individuals to practice generosity in their daily interactions.</p><p>本文探讨了微小的善举如何对社会福祉产生深远影响。文章鼓励人们在日常生活中多施善意，积少成多。</p><p>Tags: psychology · society · kindness</p>",
+      "date_published": "2026-12-07T16:44:34+00:00",
+      "tags": [
+        "psychology",
+        "society",
+        "kindness"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "金星曾经可能宜居，但时间并不长",
+      "content_html": "<p><strong>Venus may have been habitable once, but not for long</strong></p><p>New findings indicate that Venus may have had habitable conditions in its early history. However, these same conditions likely triggered rapid environmental changes that made the planet uninhabitable.</p><p>最新研究显示，金星在早期可能曾拥有宜居环境。然而，正是这些条件触发了迅速的气候剧变，最终将其演变为地狱般的环境。</p><p>Tags: venus · science · space</p>",
+      "date_published": "2026-12-07T16:00:00+00:00",
+      "tags": [
+        "venus",
+        "science",
+        "space"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "为什么“睡眠离婚”的健康益处并不像看起来那样",
+      "content_html": "<p><strong>Why the health benefits of ‘sleep divorce’ are not what they seem</strong></p><p>While &#x27;sleep divorce&#x27;—sleeping in separate beds—is trending, researchers warn that the health benefits may be misunderstood. Social connection during sleep remains important for long-term health.</p><p>尽管“睡眠离婚”（分房睡）成为潮流，但研究人员指出其健康益处可能被误解。睡眠时的社交联系对长期健康依然至关重要。</p><p>Tags: health · sleep · science</p>",
+      "date_published": "2026-12-07T16:00:00+00:00",
+      "tags": [
+        "health",
+        "sleep",
+        "science"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "title": "艾森科特在议会投票前寻求扩大联盟，意图罢免内塔尼亚胡",
+      "content_html": "<p><strong>Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</strong></p><p>Gadi Eisenkot is negotiating with former coalition partners to form a new government. This move aims to unseat Benjamin Netanyahu as Israel&#x27;s Prime Minister through an upcoming vote.</p><p>加迪·艾森科特正与原执政联盟成员展开谈判，意图通过即将到来的议会投票罢免内塔尼亚胡的以色列总理职务。</p><p>Tags: israel · politics · netanyahu</p>",
+      "date_published": "2026-12-07T15:21:07+00:00",
+      "tags": [
+        "israel",
+        "politics",
+        "netanyahu"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "量子物理与经典物理其实并没有那么不同",
+      "content_html": "<p><strong>Quantum and classical physics may not be that different, after all</strong></p><p>Researchers suggest that quantum and classical physics might be more alike than previously thought. Using a unified mathematical language helps reveal deep similarities between these two domains.</p><p>研究人员指出，量子物理与经典物理之间的差异可能并非此前认为的那么巨大。通过统一的数学语言，可以发现两者深层的相似性。</p><p>Tags: physics · quantum · science</p>",
+      "date_published": "2026-12-07T15:00:00+00:00",
+      "tags": [
+        "physics",
+        "quantum",
+        "science"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "title": "艾森科特的计划可能使他成为下一任以色列总理，但这是一场赌博",
+      "content_html": "<p><strong>Eisenkot&#x27;s plan could make him Israel&#x27;s next PM - but it&#x27;s a gamble</strong></p><p>Gadi Eisenkot&#x27;s plan to lead a new government is high-stakes and risky. The success of this move depends on a precarious confidence vote in the coming days.</p><p>艾森科特的组阁计划充满风险。该策略能否成功，取决于未来几天内议会信任投票的结果，这是一场激烈的博弈。</p><p>Tags: israel · politics · eisenkot</p>",
+      "date_published": "2026-12-07T13:10:26+00:00",
+      "tags": [
+        "israel",
+        "politics",
+        "eisenkot"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "title": "下载：OpenAI 的首席科学家有 AI 减速计划",
+      "content_html": "<p><strong>The Download: OpenAI’s chief scientist has an AI slowdown plan</strong></p><p>OpenAI&#x27;s chief scientist, Jakub Pachocki, is advocating for a pause or &#x27;stopping point&#x27; in AI development. He is increasingly concerned about the potential risks of an AI arms race.</p><p>OpenAI 首席科学家 Jakub Pachocki 呼吁在 AI 开发中设立“停止点”。他日益担忧 AI 军备竞赛可能带来的潜在不可控风险。</p><p>Tags: openai · ai · safety</p>",
+      "date_published": "2026-12-07T13:10:00+00:00",
+      "tags": [
+        "openai",
+        "ai",
+        "safety"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "title": "OpenAI 首席科学家：“我们必须设立一个停止点”",
+      "content_html": "<p><strong>OpenAI’s chief scientist: “We must establish a stopping point”</strong></p><p>In a candid discussion, OpenAI&#x27;s Jakub Pachocki emphasizes the need to regulate AI development. He fears that unchecked growth could lead to systems that are difficult to manage or contain.</p><p>OpenAI 的 Jakub Pachocki 在讨论中强调了监管 AI 开发的必要性。他担心无序发展会导致最终研发出难以控制的系统。</p><p>Tags: openai · ai · development</p>",
+      "date_published": "2026-12-07T11:21:08+00:00",
+      "tags": [
+        "openai",
+        "ai",
+        "development"
+      ],
+      "_category": "AI"
+    },
+    {
       "id": "https://www.v2ex.com/t/1262585#reply0",
       "url": "https://www.v2ex.com/t/1262585#reply0",
       "title": "程序员：现在反而觉得 agy 的 TUI 挺好用的",
@@ -2014,448 +2445,6 @@
         "science"
       ],
       "_category": "SCI"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4973204-stealthgas-attractive-assets-uncertain-returns-and-reasons-to-wait?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4973204-stealthgas-attractive-assets-uncertain-returns-and-reasons-to-wait?source=feed_all_articles",
-      "title": "StealthGas：有吸引力的资产、不确定的回报以及等待的理由",
-      "content_html": "<p><strong>StealthGas: Attractive Assets, Uncertain Returns, And Reasons To Wait</strong></p><p>StealthGas presents a complex investment profile with valuable shipping assets but significant market uncertainties. Investors are advised to exercise caution and wait for clearer financial trends before committing.</p><p>StealthGas展现出复杂的投资概况，虽拥有有价值的航运资产，但市场不确定性依然显著。建议投资者保持谨慎，等待更明确的财务趋势后再做决定。</p><p>Tags: stealthgas · shipping · investing</p>",
-      "date_published": "2026-11-30T19:45:00+00:00",
-      "tags": [
-        "stealthgas",
-        "shipping",
-        "investing"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4973220-whales-insight-bitcoins-liquidity-problem-who-will-buy-the-dip?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4973220-whales-insight-bitcoins-liquidity-problem-who-will-buy-the-dip?source=feed_all_articles",
-      "title": "Whale's Insight：比特币的流动性难题：谁来接盘抄底？",
-      "content_html": "<p><strong>Whale&#x27;s Insight: Bitcoin&#x27;s Liquidity Problem: Who Will Buy The Dip?</strong></p><p>The market is facing a liquidity crisis with Bitcoin, raising questions about whether institutional or retail buyers will step in to purchase the dip. Analytical insights suggest that current market conditions may deter potential risk-takers.</p><p>比特币市场正面临流动性危机，引发了机构或个人投资者是否会介入抄底的质疑。分析指出，当前的市场环境可能会抑制潜在的风险偏好者。</p><p>Tags: bitcoin · liquidity · crypto</p>",
-      "date_published": "2026-11-30T19:45:00+00:00",
-      "tags": [
-        "bitcoin",
-        "liquidity",
-        "crypto"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4973205-can-ai-related-debt-ride-out-blue-tsunami?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4973205-can-ai-related-debt-ride-out-blue-tsunami?source=feed_all_articles",
-      "title": "AI相关债务能经受住“蓝色海啸”吗？",
-      "content_html": "<p><strong>Can AI-Related Debt Ride Out The Blue Tsunami?</strong></p><p>As political shifts potentially impact the economic landscape, questions arise regarding the sustainability of AI-related debt. Analysts are evaluating how tech-heavy debt structures will perform under new regulatory or fiscal pressures.</p><p>随着政治变动可能影响经济格局，关于AI相关债务可持续性的质疑随之而来。分析师正在评估科技密集型债务结构在新的监管或财政压力下的表现。</p><p>Tags: ai · debt · economy</p>",
-      "date_published": "2026-11-30T19:44:00+00:00",
-      "tags": [
-        "ai",
-        "debt",
-        "economy"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4973175-atlas-engineered-products-ltd-aep-ca-q3-2026-earnings-call-transcript?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4973175-atlas-engineered-products-ltd-aep-ca-q3-2026-earnings-call-transcript?source=feed_all_articles",
-      "title": "Atlas Engineered Products Ltd. (AEP:CA) 2026年第三季度财报电话会议实录",
-      "content_html": "<p><strong>Atlas Engineered Products Ltd. (AEP:CA) Q3 2026 Earnings Call Transcript</strong></p><p>Atlas Engineered Products disclosed its Q3 2026 earnings, highlighting operational performance and future strategic goals. The transcript details management&#x27;s outlook on market demand and efficiency improvements.</p><p>Atlas Engineered Products披露了2026年第三季度财报，重点介绍了经营业绩和未来战略目标。会议记录详述了管理层对市场需求和效率提升的展望。</p><p>Tags: aep · earnings · transcript</p>",
-      "date_published": "2026-11-30T19:41:30+00:00",
-      "tags": [
-        "aep",
-        "earnings",
-        "transcript"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4973201-stryker-too-much-uncertainty?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4973201-stryker-too-much-uncertainty?source=feed_all_articles",
-      "title": "Stryker：太多的不确定性",
-      "content_html": "<p><strong>Stryker: Too Much Uncertainty</strong></p><p>Stryker faces significant operational and market uncertainties that complicate its current valuation. Analysts suggest that the company&#x27;s outlook remains clouded, making it a challenging prospect for investors.</p><p>Stryker面临重大的运营和市场不确定性，使其当前估值变得复杂。分析师认为公司前景依然不明朗，这对投资者来说是一个棘手的挑战。</p><p>Tags: stryker · stocks · uncertainty</p>",
-      "date_published": "2026-11-30T19:39:04+00:00",
-      "tags": [
-        "stryker",
-        "stocks",
-        "uncertainty"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "title": "黎巴嫩逮捕与化学武器袭击有关的叙利亚前将军",
-      "content_html": "<p><strong>Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks</strong></p><p>Lebanese authorities have arrested Bassam al-Hassan, a former general previously responsible for Syria&#x27;s chemical weapons program. He served as a senior advisor to former President Bashar al-Assad.</p><p>黎巴嫩当局逮捕了曾负责叙利亚化学武器计划的前将军巴萨姆·哈桑。他曾是前总统巴沙尔·阿萨德的高级顾问。</p><p>Tags: lebanon · syria · arrest</p>",
-      "date_published": "2026-11-30T19:37:09+00:00",
-      "tags": [
-        "lebanon",
-        "syria",
-        "arrest"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
-      "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
-      "title": "我最喜欢的 Govee 灯具今天有超过 30% 的折扣",
-      "content_html": "<p><strong>My favorite Govee lamps are more than 30 percent off today</strong></p><p>The Govee Table Lamp 2 is currently discounted by over 30% for Cyber Monday across several major retailers. It is highly recommended as both a holiday gift and a smart home lighting upgrade.</p><p>Govee Table Lamp 2目前在多家大型零售商处有超过30%的“网络星期一”折扣。无论是作为节日礼物还是智能家居照明升级，它都是不错的选择。</p><p>Tags: govee · deals · smart-home</p>",
-      "date_published": "2026-11-30T19:30:00+00:00",
-      "tags": [
-        "govee",
-        "deals",
-        "smart-home"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "title": "西班牙大选对欧洲意味着什么",
-      "content_html": "<p><strong>What Spain&#x27;s election means for Europe</strong></p><p>Spain&#x27;s recent election results reflect a broader European trend toward right-wing political parties. This shift could lead to significant policy changes that might reshape the continent&#x27;s political landscape.</p><p>西班牙近期的选举结果反映了欧洲右翼政党崛起的趋势。这种转变可能导致重大的政策调整，从而重塑欧洲的政治版图。</p><p>Tags: spain · election · europe</p>",
-      "date_published": "2026-11-30T19:23:04+00:00",
-      "tags": [
-        "spain",
-        "election",
-        "europe"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "title": "OpenAI 反诉苹果窃取商业机密",
-      "content_html": "<p><strong>OpenAI countersues Apple for allegedly stealing trade secrets</strong></p><p>OpenAI has filed a countersuit against Apple, alleging the theft of trade secrets via a former employee and anti-competitive behavior. This legal battle intensifies the ongoing conflict between the two tech giants.</p><p>OpenAI对苹果提起反诉，指控后者通过前员工窃取商业机密并存在反竞争行为。这场法律战加剧了两大科技巨头之间持续的冲突。</p><p>Tags: openai · apple · lawsuit</p>",
-      "date_published": "2026-11-30T19:14:07+00:00",
-      "tags": [
-        "openai",
-        "apple",
-        "lawsuit"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-      "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-      "title": "任天堂 Switch 2 游戏机“网络星期一”降价 50 美元",
-      "content_html": "<p><strong>Nintendo’s Switch 2 console is $50 off for Cyber Monday</strong></p><p>Nintendo is offering a $50 discount on its current Switch 2 console bundles through December 5th. This holiday promotion provides a limited window for gamers to save on the latest hardware.</p><p>任天堂在12月5日前对目前的Switch 2游戏机套装提供50美元的折扣。这一节日促销活动为玩家购买最新硬件提供了限时优惠。</p><p>Tags: nintendo · switch · deals</p>",
-      "date_published": "2026-11-30T19:00:00+00:00",
-      "tags": [
-        "nintendo",
-        "switch",
-        "deals"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "title": "索尼、LG 和 TCL 的一些热门电视在“网络星期一”降价超过 50%",
-      "content_html": "<p><strong>Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday</strong></p><p>Major TV manufacturers including Sony, LG, and TCL are offering steep discounts of over 50% for Cyber Monday. These deals present an ideal opportunity for consumers looking to upgrade their home entertainment systems.</p><p>包括索尼、LG和TCL在内的电视大厂在“网络星期一”提供了超过50%的深度折扣。对于希望升级家庭娱乐系统的消费者来说，这是理想的时机。</p><p>Tags: tv · discounts · cyber-monday</p>",
-      "date_published": "2026-11-30T18:50:02+00:00",
-      "tags": [
-        "tv",
-        "discounts",
-        "cyber-monday"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "title": "近东救济工程处负责人告诉 BBC：以色列新政府是重启的机会",
-      "content_html": "<p><strong>New Israeli government is opportunity for reset, Unrwa chief tells BBC</strong></p><p>Christian Saunders stated that the new Israeli government could facilitate a reset for humanitarian efforts in Gaza. He proposed that a pilot project for an international stabilization force could be effective if implemented correctly.</p><p>克里斯蒂安·桑德斯表示，以色列新政府可能为加沙的人道主义工作提供重启的机会。他建议，如果实施得当，一项国际稳定部队的试点项目可能会奏效。</p><p>Tags: israel · gaza · unrwa</p>",
-      "date_published": "2026-11-30T18:41:40+00:00",
-      "tags": [
-        "israel",
-        "gaza",
-        "unrwa"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "title": "我们目前发现的最佳“网络星期一”优惠",
-      "content_html": "<p><strong>The best Cyber Monday deals we’ve found so far</strong></p><p>Cyber Monday concludes a weekend of heavy discounting, with many retailers continuing to offer competitive prices. This article curates the best remaining deals across various technology categories.</p><p>“网络星期一”为周末的深度折扣季画上了句号，许多零售商仍在提供极具竞争力的价格。本文汇总了各类科技产品中目前最值得入手的优惠。</p><p>Tags: shopping · deals · tech</p>",
-      "date_published": "2026-11-30T18:32:14+00:00",
-      "tags": [
-        "shopping",
-        "deals",
-        "tech"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-      "title": "5090 显卡的晶体管数量超过了 1968 年全球的总和",
-      "content_html": "<p><strong>A 5090 has more transistors than existed on the planet in 1968</strong></p><p>The upcoming 5090 graphics card boasts a transistor count exceeding the total number of transistors that existed worldwide in 1968. This milestone highlights the exponential growth of semiconductor manufacturing technology.</p><p>即将推出的5090显卡其晶体管数量超过了1968年全球现存晶体管的总和。这一里程碑凸显了半导体制造技术呈指数级的增长。</p><p>Tags: gpu · nvidia · hardware</p>",
-      "date_published": "2026-11-30T18:28:15+00:00",
-      "tags": [
-        "gpu",
-        "nvidia",
-        "hardware"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "title": "人工智能助力破解数学界头号难题，未来何去何从？",
-      "content_html": "<p><strong>AI has helped crack the No. 1 problem in math. What now?</strong></p><p>AI has successfully solved a major mathematical problem, marking a significant advancement in computational science. Mathematicians are now questioning the role of human intuition in future mathematical research.</p><p>人工智能成功破解了一项重大数学难题，标志着计算科学的重大进步。数学家们现在开始反思人类直觉在未来数学研究中的角色。</p><p>Tags: ai · math · research</p>",
-      "date_published": "2026-11-30T18:19:07+00:00",
-      "tags": [
-        "ai",
-        "math",
-        "research"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "title": "DoorDash 在不损失准确性的前提下将 LLM 搜索成本降低了 98%",
-      "content_html": "<p><strong>DoorDash reduced LLM search costs by 98% without losing accuracy</strong></p><p>DoorDash optimized its search infrastructure by leveraging LLMs while cutting costs by 98%. The engineering team achieved this without compromising the quality or accuracy of the search results.</p><p>DoorDash通过利用LLM优化了其搜索基础设施，同时降低了98%的成本。工程团队在实现这一点的同时，并未牺牲搜索结果的质量或准确性。</p><p>Tags: doordash · llm · optimization</p>",
-      "date_published": "2026-11-30T18:11:45+00:00",
-      "tags": [
-        "doordash",
-        "llm",
-        "optimization"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1261106#reply3",
-      "url": "https://www.v2ex.com/t/1261106#reply3",
-      "title": "阿里云 CLI 返回钓鱼提示语注入的离谱事件",
-      "content_html": "<p><strong>[程序员] 离谱的阿里云，官方 CLI 返回一段钓鱼提示语注入</strong></p><p>Users reported that the official Alibaba Cloud CLI unexpectedly returned fishing-related injection scripts instead of standard output. The company is currently investigating whether this is a security glitch or an unauthorized system event.</p><p>用户反映阿里云官方CLI异常返回了钓鱼脚本而非正常输出。官方目前正在调查这究竟是安全故障还是未经授权的系统事件。</p><p>Tags: aliyun · security · cli</p>",
-      "date_published": "2026-11-30T17:44:48+00:00",
-      "tags": [
-        "aliyun",
-        "security",
-        "cli"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "title": "更多智能体，更少盲点：深入探讨 GitHub Copilot 代码审查",
-      "content_html": "<p><strong>More agents, fewer blind spots: Inside GitHub Copilot code review</strong></p><p>GitHub Copilot&#x27;s code review system now utilizes multiple autonomous agents to improve bug detection. This collaborative approach significantly reduces false positives and provides more comprehensive analysis for developers.</p><p>GitHub Copilot的代码审查系统现在利用多个自主智能体来改进错误检测。这种协作方法显着减少了误报，并为开发者提供了更全面的分析。</p><p>Tags: github · copilot · coding</p>",
-      "date_published": "2026-11-30T17:30:00+00:00",
-      "tags": [
-        "github",
-        "copilot",
-        "coding"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "title": "你需要了解关于 AI 对加密技术潜在威胁的信息",
-      "content_html": "<p><strong>Here’s what you need to know about AI’s potential threat to encryption</strong></p><p>Reports suggest that AI might possess the capability to crack widely used encryption algorithms. Experts are examining the implications of this potential breakthrough on global cybersecurity standards.</p><p>有报道称，人工智能可能具备破解广泛使用的加密算法的能力。专家们正在研究这一潜在突破对全球网络安全标准的影响。</p><p>Tags: ai · encryption · cybersecurity</p>",
-      "date_published": "2026-11-30T16:40:30+00:00",
-      "tags": [
-        "ai",
-        "encryption",
-        "cybersecurity"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1261102#reply1",
-      "url": "https://www.v2ex.com/t/1261102#reply1",
-      "title": "Claude：使用政策回答了关于“是否会封号”的问题",
-      "content_html": "<p><strong>[Claude] 有人问 Claude 是否 会根据对话内容封号？ 他的使用政策其实已经回答了</strong></p><p>Anthropic has updated its usage policy to specifically address prohibited behaviors like persistent abuse of the AI model. Users are advised to review these terms to understand account safety regulations.</p><p>Anthropic更新了其使用政策，特别针对长期虐待AI模型等违规行为进行了说明。建议用户查阅这些条款，以了解账号安全规定。</p><p>Tags: claude · ai · policy</p>",
-      "date_published": "2026-11-30T16:37:57+00:00",
-      "tags": [
-        "claude",
-        "ai",
-        "policy"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "头部降温可能减少炎症并有助于治疗抑郁症",
-      "content_html": "<p><strong>Cooling the head may reduce inflammation and help treat depression</strong></p><p>Research indicates that cooling the head can reduce inflammation and improve mental health outcomes for those with moderate-to-severe depression. This cold-therapy approach offers a non-invasive potential treatment option.</p><p>研究表明，头部降温可以减轻炎症，并改善中度至重度抑郁症患者的心理健康。这种冷疗法提供了一种非侵入性的潜在治疗选择。</p><p>Tags: science · health · depression</p>",
-      "date_published": "2026-11-30T16:32:36+00:00",
-      "tags": [
-        "science",
-        "health",
-        "depression"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "人类进化的最持久谜团以及我们将如何破解它们",
-      "content_html": "<p><strong>The most enduring mysteries of human evolution and how we’ll crack them</strong></p><p>Despite major evolutionary discoveries, fundamental questions about human origins remain unanswered. Scientists are now using new genomic and AI-driven tools to investigate these ancient enigmas.</p><p>尽管在进化领域有了重大发现，但关于人类起源的基本问题仍未得到解答。科学家们现在正在利用新的基因组学和AI工具来调查这些古代谜团。</p><p>Tags: evolution · science · genetics</p>",
-      "date_published": "2026-11-30T16:00:00+00:00",
-      "tags": [
-        "evolution",
-        "science",
-        "genetics"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "title": "西班牙右翼寻求结盟，总理因选举失利辞去党魁职务",
-      "content_html": "<p><strong>Spain&#x27;s right wing seeks coalition as PM resigns as party leader over election loss</strong></p><p>Following a disappointing election outcome, the Spanish Prime Minister has resigned as party leader. The right-wing opposition is now attempting to form a coalition government with the Vox party.</p><p>在令人失望的选举结果后，西班牙总理辞去了党魁职务。右翼反对派目前正试图与Vox党组建联合政府。</p><p>Tags: spain · politics · election</p>",
-      "date_published": "2026-11-30T15:46:43+00:00",
-      "tags": [
-        "spain",
-        "politics",
-        "election"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "title": "Anthropic 的密码分析结果：论文标题泄露",
-      "content_html": "<p><strong>Cryptanalytic result from Anthropic: paper title leaked</strong></p><p>A leaked title of a forthcoming paper from Anthropic hints at significant findings in cryptanalysis. The tech community is eagerly awaiting the full report to understand its impact on current security protocols.</p><p>Anthropic即将发表的一篇论文标题遭到泄露，暗示了密码分析方面的重大发现。科技界正热切等待完整报告，以了解其对当前安全协议的影响。</p><p>Tags: anthropic · cryptography · ai</p>",
-      "date_published": "2026-11-30T15:41:36+00:00",
-      "tags": [
-        "anthropic",
-        "cryptography",
-        "ai"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "Hannah Fry：AI 解决了黎曼猜想，数学会消亡吗？",
-      "content_html": "<p><strong>Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?</strong></p><p>With AI solving the Riemann hypothesis, mathematicians are debating the future of their discipline. The advancement raises concerns about whether pure mathematical research can survive as a human-led endeavor.</p><p>随着人工智能解决了黎曼猜想，数学家们开始讨论该学科的未来。这一进步引发了人们对纯数学研究能否继续作为人类主导的事业的担忧。</p><p>Tags: math · ai · philosophy</p>",
-      "date_published": "2026-11-30T14:00:00+00:00",
-      "tags": [
-        "math",
-        "ai",
-        "philosophy"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "密码学家准备披露 AI 对安全构成的潜在威胁",
-      "content_html": "<p><strong>Cryptographers are preparing to reveal potential AI threat to security</strong></p><p>Cryptographers are set to release findings regarding AI-driven threats to current encryption algorithms. The disclosure aims to prepare the industry for necessary upgrades to digital security standards.</p><p>密码学家准备披露有关人工智能对当前加密算法构成的威胁的研究结果。此次披露旨在帮助行业为数字安全标准的必要升级做好准备。</p><p>Tags: ai · cryptography · security</p>",
-      "date_published": "2026-11-30T13:16:46+00:00",
-      "tags": [
-        "ai",
-        "cryptography",
-        "security"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "title": "下载：AI 的预测革命与星链的伊朗争议",
-      "content_html": "<p><strong>The Download: AI’s prediction revolution and Starlink’s Iran controversy</strong></p><p>This newsletter episode covers the transformational impact of AI on predictive science and the geopolitical controversies involving Starlink. It explores how technology is shaping both scientific research and international relations.</p><p>本期简报涵盖了AI对预测科学的变革性影响，以及涉及星链的地缘政治争议。探讨了科技如何重塑科学研究和国际关系。</p><p>Tags: ai · starlink · geopolitics</p>",
-      "date_published": "2026-11-30T13:10:00+00:00",
-      "tags": [
-        "ai",
-        "starlink",
-        "geopolitics"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://weights-as-code.pages.dev/",
-      "url": "https://weights-as-code.pages.dev/",
-      "title": "我构建了一个由 Gemini 4 编写初始权重的 LLM",
-      "content_html": "<p><strong>I built an LLM where Gemini 4 wrote the initial weights as code</strong></p><p>A developer successfully built a Large Language Model where the initial weights were entirely generated as code by Gemini 4. This experiment pushes the boundaries of AI-generated software architectures.</p><p>一名开发者成功构建了一个大语言模型，其初始权重完全由Gemini 4编写的代码生成。这一实验突破了AI生成软件架构的界限。</p><p>Tags: llm · gemini · programming</p>",
-      "date_published": "2026-11-30T13:00:19+00:00",
-      "tags": [
-        "llm",
-        "gemini",
-        "programming"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "title": "苏黎世：物理人工智能的前沿实验室",
-      "content_html": "<p><strong>Greater Zurich: A frontier lab for physical AI</strong></p><p>Enact Intelligence, a Zurich-based startup, is pioneering &#x27;physical AI&#x27; by giving robots a sense of touch. Backed by industry heavyweights, they aim to solve complex manipulation tasks in robotics.</p><p>苏黎世初创公司Enact Intelligence正通过赋予机器人触觉来开拓“物理AI”领域。在行业重量级人物的支持下，他们致力于解决机器人复杂的操纵任务。</p><p>Tags: robotics · ai · zurich</p>",
-      "date_published": "2026-11-30T13:00:00+00:00",
-      "tags": [
-        "robotics",
-        "ai",
-        "zurich"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "title": "新墨西哥州一名抢劫警车的怀孕囚犯被捕",
-      "content_html": "<p><strong>Pregnant inmate who took police vehicle recaptured in New Mexico</strong></p><p>Rebecca Taylor, who escaped while being transported from a prenatal appointment, has been recaptured in New Mexico. The incident has raised questions about prisoner transport security procedures.</p><p>在从产前检查返回途中逃跑的丽贝卡·泰勒已在新墨西哥州被捕。此事件引发了对囚犯运输安全程序的质疑。</p><p>Tags: crime · news · usa</p>",
-      "date_published": "2026-11-30T12:15:33+00:00",
-      "tags": [
-        "crime",
-        "news",
-        "usa"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "title": "AI 向我们学习，我们如何从 AI 中学习？",
-      "content_html": "<p><strong>AI learns from us. How can we learn from AI?</strong></p><p>The upcoming book &#x27;The Prediction Revolution&#x27; explores the symbiotic relationship between human inquiry and AI-driven scientific discovery. It argues that we must evolve our methods to leverage AI effectively.</p><p>即将出版的《预测革命》探讨了人类探索与AI驱动的科学发现之间的共生关系。书中认为，我们必须改变研究方法，以有效地利用人工智能。</p><p>Tags: ai · science · future</p>",
-      "date_published": "2026-11-30T10:00:00+00:00",
-      "tags": [
-        "ai",
-        "science",
-        "future"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.newscientist.com/article/2601325-the-best-new-science-fiction-novels-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "url": "https://www.newscientist.com/article/2601325-the-best-new-science-fiction-novels-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "title": "2026 年 12 月的最佳科幻小说推荐",
-      "content_html": "<p><strong>The best new science-fiction novels of December 2026</strong></p><p>December 2026 brings a fresh wave of science fiction literature, including new collections from renowned authors like Adrian Tchaikovsky. These works continue to push the boundaries of speculative storytelling.</p><p>2026年12月带来了新一波科幻文学作品，包括阿德里安·柴可夫斯基等著名作家的文集。这些作品持续推动着推理性叙事的边界。</p><p>Tags: scifi · books · reading</p>",
-      "date_published": "2026-11-30T10:00:00+00:00",
-      "tags": [
-        "scifi",
-        "books",
-        "reading"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-      "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-      "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
-      "content_html": "<p><strong>秋冬的甜与糯：南瓜和栗子的 13 道食谱</strong></p><p>This article features 13 seasonal recipes centered around pumpkin and chestnut, focusing on their nutritional benefits. It serves as a helpful guide for healthy and comforting home cooking during autumn.</p><p>本文精选了13道以南瓜和栗子为主角的季节性食谱，重点介绍了其营养价值。为秋冬季节的健康舒适居家烹饪提供了实用指南。</p><p>Tags: cooking · food · recipes</p>",
-      "date_published": "2026-11-30T09:30:26+00:00",
-      "tags": [
-        "cooking",
-        "food",
-        "recipes"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/netomi-2026",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi 为企业开启代理网络",
-      "content_html": "<p><strong>Netomi unlocks the agentic web for the enterprise</strong></p><p>Netomi&#x27;s new Agentic Digital Experience Studio integrates OpenAI’s advanced intelligence to create personalized customer journeys. This technology allows brands to deliver highly interactive, real-time digital experiences.</p><p>Netomi推出的全新代理数字体验工作室集成了OpenAI的高级智能，用以创造个性化的客户旅程。该技术使品牌能够提供高度互动且实时的数字体验。</p><p>Tags: netomi · openai · business</p>",
-      "date_published": "2026-11-30T08:00:00+00:00",
-      "tags": [
-        "netomi",
-        "openai",
-        "business"
-      ],
-      "_category": "AI"
     }
   ]
 }
