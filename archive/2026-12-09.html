@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">29</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">4</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">4</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">5</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-09 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Wed Dec 09 2026 &middot; 29 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;safety&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</a></div>
+      <div class="item-title-zh">OpenAI与Moonshot合作，引入早期干预以防止暴力伤害</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · safety · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI has partnered with Moonshot to implement new safety measures in ChatGPT. These include in-chat warnings and temporary account pauses designed to mitigate potential violence-related harm.</p>
+      <p class="summary-zh">OpenAI与Moonshot合作，在ChatGPT中实施新的安全措施。这些措施包括聊天内警告和临时账户暂停，旨在减轻潜在的暴力伤害。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;mazda&quot;, &quot;openai&quot;, &quot;automotive&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener" onclick="event.stopPropagation()">How Mazda and OpenAI are rethinking automotive design with Astra</a></div>
+      <div class="item-title-zh">马自达与OpenAI如何通过Astra重塑汽车设计</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mazda · openai · automotive</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Mazda and OpenAI are collaborating on AI agents for automotive design and simulation. This partnership focuses on optimizing crash components and aerodynamics to enhance vehicle performance.</p>
+      <p class="summary-zh">马自达和OpenAI正在合作开发用于汽车设计和模拟的AI代理。这一合作专注于优化碰撞组件和空气动力学，以提升车辆性能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;neuralnetworks&quot;, &quot;theta&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Theta – A foundation model trained on neural network weights directly</a></div>
+      <div class="item-title-zh">Theta – 一个直接通过神经网络权重训练的基础模型</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · neuralnetworks · theta</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers have introduced Theta, a new type of foundation model that learns directly from neural network weight data. This approach represents a novel shift in how models are trained and optimized.</p>
+      <p class="summary-zh">研究人员引入了Theta，这是一种直接从神经网络权重数据学习的新型基础模型。这种方法代表了模型训练和优化方式的一种新颖转变。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;report&quot;, &quot;mit&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/" target="_blank" rel="noopener" onclick="event.stopPropagation()">A landmark report forecast AI doom by 2030. We checked if it’s on track</a></div>
+      <div class="item-title-zh">一份预测AI在2030年前毁灭的里程碑报告：我们核查了其进展</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · report · mit</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MIT Tech Review examines a 2025 report that predicted AI development paths leading up to 2030. The analysis checks the accuracy of these long-term forecasts against current AI technological trajectories.</p>
+      <p class="summary-zh">麻省理工科技评论审视了一份预测2030年前AI发展路径的2025年报告。分析将这些长期预测的准确性与当前AI技术轨迹进行了比对。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;seagate&quot;, &quot;storage&quot;, &quot;conference&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4976451-seagate-technology-holdings-plc-stx-presents-at-barclays-24th-annual-global-technology?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Seagate Technology Holdings plc (STX) Presents at Barclays 24th Annual Global Technology Conference Transcript</a></div>
+      <div class="item-title-zh">希捷科技出席巴克莱第24届全球技术会议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">seagate · storage · conference</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Seagate Technology participated in the Barclays 24th Annual Global Technology Conference to discuss its market position. The session provided a transcript of insights regarding their future strategy.</p>
+      <p class="summary-zh">希捷科技参加了巴克莱第24届全球技术会议，并讨论了其市场地位。会议记录提供了关于其未来战略的见解。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;microsoft&quot;, &quot;ai&quot;, &quot;cybersecurity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Microsoft security chief says frontier AI labs won’t win the cybersecurity battle</a></div>
+      <div class="item-title-zh">微软安全主管：前沿AI实验室赢不了网络安全之战</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">microsoft · ai · cybersecurity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Microsoft&#x27;s top cybersecurity executive warns that frontier AI labs lack the necessary expertise to defend corporate networks. He argues that technical AI progress does not guarantee robust organizational security.</p>
+      <p class="summary-zh">微软网络安全高管警告称，前沿AI实验室缺乏保护企业网络所需的专业知识。他认为，AI技术进步并不等同于强大的组织安全性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;opensource&quot;, &quot;resume&quot;, &quot;productivity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1263474#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 上线了一个 100%开源的小项目 fastest.cv [最快简历]</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">opensource · resume · productivity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer has launched an open-source tool called &#x27;fastest.cv&#x27; to help professionals create resumes efficiently. The project is fully transparent with its source code available online.</p>
+      <p class="summary-zh">一位开发者推出了名为&#x27;fastest.cv&#x27;的开源工具，旨在帮助专业人士高效制作简历。该项目完全透明，且源代码已公开。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;environment&quot;, &quot;energy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener" onclick="event.stopPropagation()">How much water and electricity does AI use?</a></div>
+      <div class="item-title-zh">AI消耗多少水和电力？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · environment · energy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The significant energy and water consumption required to train and run AI models is sparking widespread debate. Industry observers are calling for more transparency regarding the environmental footprint of these systems.</p>
+      <p class="summary-zh">训练和运行AI模型所需的大量能源和水资源消耗正引发广泛争议。行业观察人士呼吁提高这些系统环境足迹的透明度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;shopping&quot;, &quot;giftguide&quot;, &quot;lifestyle&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Verge’s 2026 gift guide for dads</a></div>
+      <div class="item-title-zh">The Verge 2026年父亲节礼物指南</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">shopping · giftguide · lifestyle</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Verge has curated a list of memorable gift ideas for dads in 2026, moving away from traditional choices like ties. The guide focuses on unique items that offer genuine utility and appreciation.</p>
+      <p class="summary-zh">The Verge策划了一份2026年父亲节礼物指南，摒弃了领带等传统选择。指南重点关注那些既有实用价值又能体现心意的独特礼物。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;youtube&quot;, &quot;media&quot;, &quot;algorithms&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails" target="_blank" rel="noopener" onclick="event.stopPropagation()">YouTube now shows different thumbnails to different people</a></div>
+      <div class="item-title-zh">YouTube现在向不同用户展示不同的缩略图</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">youtube · media · algorithms</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">YouTube is rolling out a new feature allowing creators to upload multiple thumbnails for a single video. The platform will then dynamically show the version that resonates best with each specific viewer.</p>
+      <p class="summary-zh">YouTube正在推出一项新功能，允许创作者为单个视频上传多个缩略图。平台将动态展示最能引起特定观众共鸣的版本。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;anker&quot;, &quot;hardware&quot;, &quot;deals&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">Anker’s 140W charger can power four gadgets at once, and it’s down to $60</a></div>
+      <div class="item-title-zh">Anker 140W充电器可同时为四台设备供电，售价降至60美元</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">anker · hardware · deals</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Anker&#x27;s high-capacity 140W charger is now available at a significant discount for holiday travelers. This multi-port adapter helps users consolidate their charging equipment into one compact device.</p>
+      <p class="summary-zh">Anker的大功率140W充电器目前为节日旅行者提供了大幅折扣。这款多端口适配器可以帮助用户将充电设备简化为一个紧凑的装置。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;iptv&quot;, &quot;network&quot;, &quot;shanghai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1263473#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[宽带症候群] 上海 iptv 有无线的吗</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">iptv · network · shanghai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A user is inquiring about wireless options for IPTV services in Shanghai. They are currently struggling with limited wiring infrastructure in their home.</p>
+      <p class="summary-zh">一位用户正在咨询上海IPTV服务的无线选项。他们目前正面临家中布线基础设施有限的困扰。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;mbx&quot;, &quot;biotech&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4976461-mbx-biosciences-platform-interesting-but-benefits-remain-unproven?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">MBX Biosciences: Platform Is Interesting, But Its Benefits Remain Unproven</a></div>
+      <div class="item-title-zh">MBX Biosciences：平台很有趣，但其益处尚未得到证实</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mbx · biotech · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MBX Biosciences has developed a platform that shows potential in the biotech sector. However, clinical evidence remains insufficient to confirm its long-term benefits.</p>
+      <p class="summary-zh">MBX Biosciences 开发了一个在该领域具有潜力的生物技术平台。然而，目前的临床证据尚不足以证实其长期益处。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;broadcom&quot;, &quot;stocks&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Broadcom’s stock rises as the chip maker expects revenue to double</a></div>
+      <div class="item-title-zh">博通股价上涨，芯片制造商预计营收将翻倍</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">broadcom · stocks · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Broadcom shares surged following an upbeat revenue forecast for the coming period. This growth is heavily supported by a 245% increase in AI chip revenue.</p>
+      <p class="summary-zh">在发布了乐观的营收预期后，博通股价出现上涨。这一增长主要得益于其人工智能芯片收入激增245%。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;fomc&quot;, &quot;fed&quot;, &quot;markets&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4976466-december-fomc-the-fed-just-set-up-wall-streets-next-rally?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">December FOMC: The Fed Just Set Up Wall Street&#x27;s Next Rally</a></div>
+      <div class="item-title-zh">12月FOMC：美联储刚刚为华尔街的下一次反弹做好了准备</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fomc · fed · markets</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The December FOMC meeting has provided a clear signal that has bolstered investor confidence. Analysts believe this sets the stage for a potential market rally.</p>
+      <p class="summary-zh">12月的FOMC会议发出了明确信号，提振了投资者信心。分析师认为这为市场随后的反弹奠定了基础。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;nuskin&quot;, &quot;stocks&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4976458-nu-skin-sandlot-gets-the-bargain-new-buyers-get-the-risk?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nu Skin: Sandlot Gets The Bargain, New Buyers Get The Risk</a></div>
+      <div class="item-title-zh">Nu Skin：Sandlot捡到便宜，新买家面临风险</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nuskin · stocks · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nu Skin remains a controversial stock, with some analysts suggesting the current valuation presents risks for new retail investors. While insiders might find value, the overall outlook remains uncertain.</p>
+      <p class="summary-zh">Nu Skin的股票仍存争议，一些分析师认为当前估值对散户投资者存在风险。尽管内部人士可能认为有价值，但整体前景仍不明朗。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;banking&quot;, &quot;stocks&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4976457-first-financial-bankshares-cheap-by-historical-standards-but-thats-not-enough?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">First Financial Bankshares: Cheap By Historical Standards, But That&#x27;s Not Enough</a></div>
+      <div class="item-title-zh">First Financial Bankshares：按历史标准来看很便宜，但这还不够</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">banking · stocks · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">First Financial Bankshares is trading at attractive historical valuations according to financial metrics. However, analysts suggest that cheapness alone is insufficient to recommend the stock.</p>
+      <p class="summary-zh">根据财务指标，First Financial Bankshares目前的交易估值具有历史吸引力。但分析师建议，仅凭便宜不足以作为推荐买入的理由。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;micron&quot;, &quot;stocks&quot;, &quot;chips&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Micron’s stock leads S&amp;P 500 gainers as it rebounds from a bruising selloff</a></div>
+      <div class="item-title-zh">美光科技股价领跑标普500，从严重抛售中反弹</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">micron · stocks · chips</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Micron Technology&#x27;s stock staged a recovery after a recent period of significant market pressure. An analyst noted that the market is beginning to recognize the value of their long-term supply agreements.</p>
+      <p class="summary-zh">美光科技的股价在近期承受巨大市场压力后实现反弹。分析师指出，市场开始认识到其长期供应协议的价值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;fed&quot;, &quot;inflation&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year</a></div>
+      <div class="item-title-zh">美联储在抗击通胀中动用重拳：预计明年将加息三次</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fed · inflation · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Federal Reserve signaled a hawkish stance to combat stubborn inflation by forecasting multiple rate hikes. The move aims to bring price stability back to the U.S. economy.</p>
+      <p class="summary-zh">美联储通过预测多次加息，表明了抗击顽固通胀的强硬立场。此举旨在使美国经济恢复物价稳定。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;petco&quot;, &quot;inflation&quot;, &quot;retail&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says</a></div>
+      <div class="item-title-zh">Petco表示：由于通胀，宠物主人正在推迟兽医就诊并缩减处方药购买</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">petco · inflation · retail</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Petco shares dropped as the company reported that pet owners are cutting back on non-essential veterinary services. This behavior highlights the impact of inflation on consumer spending habits.</p>
+      <p class="summary-zh">由于报告显示宠物主人正在减少非必要的兽医服务，Petco股价下跌。这种消费行为凸显了通胀对消费者支出的影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;math&quot;, &quot;logic&quot;, &quot;computation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://elm-lang.org/news/proofs-for-free" target="_blank" rel="noopener" onclick="event.stopPropagation()">Proofs for Free</a></div>
+      <div class="item-title-zh">免费的证明</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">math · logic · computation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article delves into the mathematical and computational concepts of generating proofs without traditional overhead. It invites discussion on formal methods and optimization in software.</p>
+      <p class="summary-zh">本文深入探讨了在没有传统开销的情况下生成证明的数学和计算概念。文章邀请读者就软件中的形式化方法和优化进行讨论。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;biology&quot;, &quot;wine&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Fruit fly maggots may be a vital part of wine-making</a></div>
+      <div class="item-title-zh">果蝇幼虫可能是葡萄酒酿造的重要部分</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · biology · wine</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Research suggests that fruit fly maggots play a surprising role in the winemaking process. They appear to help improve yeast levels, which facilitates the alcohol fermentation process.</p>
+      <p class="summary-zh">研究表明，果蝇幼虫在酿酒过程中起到了令人惊讶的作用。它们似乎有助于提高酵母水平，从而促进酒精发酵过程。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;cartoon&quot;, &quot;science&quot;, &quot;humor&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Tom Gauld on a mysterious scientific gathering</a></div>
+      <div class="item-title-zh">Tom Gauld关于神秘科学聚会的漫画</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cartoon · science · humor</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Cartoonist Tom Gauld provides a witty look at a mysterious scientific gathering. The comic reflects on the peculiar culture and atmosphere of academic conferences.</p>
+      <p class="summary-zh">漫画家Tom Gauld幽默地描绘了一个神秘的科学聚会。漫画反映了学术会议独特的文化和氛围。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;earthquake&quot;, &quot;pets&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Is a cat-based warning system for earthquakes the future of seismology?</a></div>
+      <div class="item-title-zh">以猫为基础的地震预警系统是地震学的未来吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · earthquake · pets</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A viral video of a cat sensing an earthquake before human alerts has sparked curiosity. Scientists remain skeptical about the reliability of using pet behavior for seismic prediction.</p>
+      <p class="summary-zh">一段猫在人类预警前感知地震的病毒式视频引发了好奇心。科学家们对利用宠物行为进行地震预测的可靠性仍持怀疑态度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;politics&quot;, &quot;netanyahu&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party</a></div>
+      <div class="item-title-zh">以色列艾森科特在与极右翼政党达成协议后扩大联盟</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · politics · netanyahu</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Israeli politician Eisenkot is consolidating his coalition support ahead of a crucial confidence vote. This move is designed to challenge the current leadership of Prime Minister Netanyahu.</p>
+      <p class="summary-zh">以色列政客艾森科特正在巩固其联盟支持，以迎接关键的信任投票。此举旨在挑战现任总理内塔尼亚胡的领导地位。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;holiday&quot;, &quot;shipping&quot;, &quot;logistics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex" target="_blank" rel="noopener" onclick="event.stopPropagation()">Here are the shipping deadlines to send your holiday gifts on time</a></div>
+      <div class="item-title-zh">这是确保节日礼物准时送达的邮寄截止日期</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">holiday · shipping · logistics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Shipping carriers have released their holiday deadlines to ensure packages arrive on time. Consumers are advised to plan ahead to avoid last-minute rushes at post offices.</p>
+      <p class="summary-zh">快递公司已发布节日运输截止日期，以确保包裹准时送达。建议消费者提前规划，以避免在邮局出现最后一刻的拥堵。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;diana&quot;, &quot;auction&quot;, &quot;fashion&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $5.8m at New York auction</a></div>
+      <div class="item-title-zh">戴安娜王妃标志性的“复仇裙”以580万美元在纽约拍卖成交</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">diana · auction · fashion</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The famous &#x27;revenge dress&#x27; worn by Princess Diana has been auctioned for a record-breaking $5.8 million in New York. The garment became iconic following its appearance after the breakdown of her marriage.</p>
+      <p class="summary-zh">戴安娜王妃所穿的著名“复仇裙”在纽约以破纪录的580万美元拍卖成交。这件衣服在她的婚姻破裂后因其公开亮相而成为了标志性服饰。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;ukraine&quot;, &quot;trump&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rubio calls Ukraine&#x27;s Zelensky &#x27;ungrateful&#x27; for questioning Trump&#x27;s support</a></div>
+      <div class="item-title-zh">卢比奥称泽连斯基质疑特朗普的支持是“忘恩负义”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ukraine · trump · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Senator Rubio criticized Ukrainian President Zelensky for questioning the Trump administration&#x27;s commitment to the war effort. The comments highlight the growing friction between the two sides regarding foreign aid.</p>
+      <p class="summary-zh">卢比奥参议员批评乌克兰总统泽连斯基质疑特朗普政府对战争的支持。这些言论凸显了双方在对外援助问题上日益加剧的摩擦。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;cartoon&quot;, &quot;humor&quot;, &quot;lifestyle&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Twisteddoodles on safety labels for gifts</a></div>
+      <div class="item-title-zh">Twisteddoodles关于礼物安全标签的漫画</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">New Scientist &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cartoon · humor · lifestyle</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The latest comic strip from Twisteddoodles humorously examines the complexities and warnings found on modern gift packaging. It highlights the often confusing nature of consumer product labels.</p>
+      <p class="summary-zh">Twisteddoodles的最新连环漫画幽默地审视了现代礼品包装上复杂的警告标签。它突出了消费品标签经常让人困惑的本质。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">29 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">21:56 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+<a class="archive-date" href="/archive/2026-11-24.html">2026-11-24</a>
+<a class="archive-date" href="/archive/2026-11-22.html">2026-11-22</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-09';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
