@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">33</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">7</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">7</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">6</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-12 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Sat Dec 12 2026 &middot; 33 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;google&quot;, &quot;synthid&quot;, &quot;c2pa&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google’s SynthID Detector is checking for C2PA metadata now</a></div>
+      <div class="item-title-zh">Google 的 SynthID 检测器现支持 C2PA 元数据</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · synthid · c2pa</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Google&#x27;s SynthID Detector now checks for C2PA content credentials to better identify AI-generated or manipulated media. This update provides users with clearer context regarding the origin and editing history of digital content.</p>
+      <p class="summary-zh">Google 的 SynthID 检测器现可识别 C2PA 内容凭据，以更好地识别 AI 生成或篡改的媒体内容。此更新为用户提供了关于数字内容来源及编辑历史的更清晰信息。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;codex&quot;, &quot;gpt&quot;, &quot;api&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1264044#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] Codex 自建池｜6.3Astra 全线路启用，平价使用企业级线路</a></div>
+      <div class="item-title-zh">Codex 自建池｜6.3Astra 全线路启用，平价使用企业级线路</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">codex · gpt · api</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A new service provider offers cost-effective access to corporate-grade AI lines, including the latest GPT-6.3 Astra. The platform emphasizes high stability, concurrency, and competitive pricing models.</p>
+      <p class="summary-zh">一个新服务提供商提供经济实惠的企业级 AI 线路访问服务，包括最新的 GPT-6.3 Astra。该平台强调高稳定性、高并发以及具备竞争力的定价模式。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;gpt&quot;, &quot;llm&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1264041#reply8" target="_blank" rel="noopener" onclick="event.stopPropagation()">[OpenAI] GPT-6.3 Astra 发布，全面升级</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · gpt · llm</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI has launched GPT-6.3 Astra, featuring major performance upgrades and new multimodal capabilities. Early testers report significant improvements in collaborative tasks and speed.</p>
+      <p class="summary-zh">OpenAI 发布了 GPT-6.3 Astra，带来了重大的性能升级和新的多模态能力。早期测试人员报告称其在协作任务和速度方面有显著提升。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;gpt&quot;, &quot;model&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener" onclick="event.stopPropagation()">Introducing GPT‑6.3 Astra</a></div>
+      <div class="item-title-zh">GPT-6.3 Astra 简介</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · gpt · model</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI&#x27;s blog introduces GPT-6.3 Astra as its new flagship model designed for complex, high-demand work. The announcement highlights the model&#x27;s enhanced reasoning and utility for professional users.</p>
+      <p class="summary-zh">OpenAI 博客介绍了 GPT-6.3 Astra，这是其专为处理复杂、高需求任务而设计的新型旗舰模型。公告强调了该模型增强的推理能力及其对专业用户的实用性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;gpt&quot;, &quot;discuss&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener" onclick="event.stopPropagation()">GPT-6.3 Astra</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · gpt · discuss</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The release of GPT-6.3 Astra has sparked widespread community discussion regarding its capabilities and impact. Tech enthusiasts and developers are actively debating the model&#x27;s performance improvements.</p>
+      <p class="summary-zh">GPT-6.3 Astra 的发布引发了社区对其能力和影响的广泛讨论。科技爱好者和开发者正在积极讨论该模型的性能提升。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;koppers&quot;, &quot;ai&quot;, &quot;conference&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4977271-koppers-holdings-inc-kop-presents-at-singular-research-ai-and-technology-conference-slideshow?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Koppers Holdings Inc. (KOP) Presents at Singular Research AI and Technology Conference - Slideshow</a></div>
+      <div class="item-title-zh">Koppers Holdings 在 Singular Research AI 技术会议上的报告</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">koppers · ai · conference</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Koppers Holdings showcased its latest technological advancements at the Singular Research AI and Technology Conference. The presentation focuses on how AI integration is transforming their industrial processes.</p>
+      <p class="summary-zh">Koppers Holdings 在 Singular Research AI 与技术大会上展示了其最新技术进展。演示重点介绍了人工智能集成如何改变其工业流程。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;cosmopolitan&quot;, &quot;software&quot;, &quot;update&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cosmopolitan v5.0</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cosmopolitan · software · update</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The latest release of Cosmopolitan v5.0 brings new updates and refinements to the project. Users and contributors are discussing the improvements and technical implications of this version.</p>
+      <p class="summary-zh">Cosmopolitan v5.0 的最新发布带来了多项更新与改进。用户和贡献者正在讨论此版本的升级及其技术影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;nvidia&quot;, &quot;chips&quot;, &quot;revenue&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.</a></div>
+      <div class="item-title-zh">英伟达正改变芯片供应方式，可能影响未来营收</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · chips · revenue</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia is implementing stricter controls to prevent chip diversion, which analysts expect will cause a minor revenue impact by fiscal year 2028. This move highlights the company&#x27;s efforts to regulate its supply chain distribution.</p>
+      <p class="summary-zh">英伟达正在实施更严格的管控措施以防止芯片挪用，分析师预计这将对 2028 财年的营收产生微小影响。此举凸显了公司规范供应链分发的努力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;blog&quot;, &quot;rss&quot;, &quot;website&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1264043#reply2" target="_blank" rel="noopener" onclick="event.stopPropagation()">[VXNA] 申请收录个人博客 wwang.tech</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">blog · rss · website</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author of the personal blog wwang.tech is requesting to have their site indexed. The submission includes the primary URL and RSS feed for public inclusion.</p>
+      <p class="summary-zh">个人博客 wwang.tech 的站长申请将其网站收录。申请中提供了用于公共索引的主网址和 RSS 订阅源。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;markdown&quot;, &quot;pdf&quot;, &quot;documentation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://portablemarkdown.com" target="_blank" rel="noopener" onclick="event.stopPropagation()">Portable Markdown – A PDF Alternative</a></div>
+      <div class="item-title-zh">便携式 Markdown – PDF 的替代方案</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">markdown · pdf · documentation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Discussions are ongoing regarding the use of Portable Markdown as a viable alternative to traditional PDF formats. Proponents argue it offers better flexibility and ease of editing for digital documentation.</p>
+      <p class="summary-zh">关于使用便携式 Markdown 作为传统 PDF 格式可行替代方案的讨论正在进行。支持者认为它在数字文档方面提供了更好的灵活性和编辑便利性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;nintendo&quot;, &quot;switch&quot;, &quot;hardware&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best microSD Express card for the Switch 2 is the cheapest one you can find</a></div>
+      <div class="item-title-zh">Switch 2 最佳 microSD Express 卡是你能找到的最便宜的</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nintendo · switch · hardware</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Nintendo Switch 2 utilizes microSD Express cards, which offer significantly faster speeds than standard microSD cards. Consumers are advised that budget options provide sufficient performance improvements for gaming.</p>
+      <p class="summary-zh">任天堂 Switch 2 使用 microSD Express 卡，其速度显著快于普通 microSD 卡。建议消费者选购实惠的卡片即可获得充足的性能提升。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;robotics&quot;, &quot;matic&quot;, &quot;smart-home&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser" target="_blank" rel="noopener" onclick="event.stopPropagation()">Matic is making a robot with arms</a></div>
+      <div class="item-title-zh">Matic 正在制造一款带手臂的机器人</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">robotics · matic · smart-home</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Matic, known for its robot vacuums, is developing a domestic robotic housekeeper. The device features a compact design, a camera, and robotic arms to provide hands-on assistance in the home.</p>
+      <p class="summary-zh">以扫地机器人闻名的 Matic 公司正在研发一款家用机器人管家。该设备采用紧凑设计，配备摄像头和机械臂，旨在提供居家服务辅助。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;fiber&quot;, &quot;network&quot;, &quot;broadband&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1264042#reply4" target="_blank" rel="noopener" onclick="event.stopPropagation()">[宽带症候群] 各种光网络(FTTR PON SFP 光电转换器)</a></div>
+      <div class="item-title-zh">[宽带症候群] 各种光网络 (FTTR PON SFP 光电转换器)</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fiber · network · broadband</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Technical discussions are emerging regarding the differences between various fiber-optic network technologies like FTTR and SFP modules. Users are seeking clarity on interoperability and performance standards for home setups.</p>
+      <p class="summary-zh">关于 FTTR 和 SFP 模块等各种光纤网络技术之间差异的技术讨论正在展开。用户寻求了解家庭设置中的互操作性和性能标准。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;bassett&quot;, &quot;stocks&quot;, &quot;valuation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4977252-bassett-furniture-take-out-the-refund-and-its-fully-priced?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Bassett Furniture: Take Out The Refund And It&#x27;s Fully Priced</a></div>
+      <div class="item-title-zh">Bassett Furniture：剔除退款后估值已达上限</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bassett · stocks · valuation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Bassett Furniture&#x27;s financial evaluation suggests the company is fully priced when excluding one-time refunds. Investors are urged to consider the long-term growth potential against current market valuation.</p>
+      <p class="summary-zh">除去退款影响后，Bassett Furniture 的财务估值已处于高位。建议投资者在评估当前股价时权衡未来的增长空间。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;ma&quot;, &quot;rumo&quot;, &quot;cosan&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4977272-rumo-s-a-rumof-cosan-s-a-m-and-a-call-slideshow?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rumo S.A. (RUMOF) Cosan S.A., - M&amp;A Call - Slideshow</a></div>
+      <div class="item-title-zh">Rumo S.A. 与 Cosan S.A. 并购电话会议幻灯片</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ma · rumo · cosan</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This presentation outlines the strategic merger and acquisition details between Rumo S.A. and Cosan S.A. It provides shareholders with key insights into the operational synergy expected from the deal.</p>
+      <p class="summary-zh">该演示文稿概述了 Rumo S.A. 和 Cosan S.A. 之间的并购细节。它为股东提供了关于交易预期运营协同效应的关键见解。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;strix&quot;, &quot;earnings&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4977270-strix-group-plc-2027-q2-results-earnings-call-presentation?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Strix Group Plc 2027 Q2 - Results - Earnings Call Presentation</a></div>
+      <div class="item-title-zh">Strix Group Plc 2027年第二季度财报电话会议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">strix · earnings · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Strix Group presented its 2027 second-quarter results, highlighting financial performance and future guidance. The discussion emphasizes market challenges and growth strategy in the current fiscal year.</p>
+      <p class="summary-zh">Strix Group 发布了 2027 年第二季度财报，强调了财务表现及未来预期。会议重点讨论了当前财年的市场挑战和增长策略。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;netflix&quot;, &quot;sports&quot;, &quot;worldcup&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff</a></div>
+      <div class="item-title-zh">Netflix 的世界杯协议显示其对体育领域的雄心，但分析师质疑回报</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">netflix · sports · worldcup</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Netflix is investing $3.5 billion in U.S. broadcast rights for upcoming men’s World Cup tournaments to expand its sports footprint. However, some industry analysts remain skeptical about whether this massive expenditure will yield profitable returns.</p>
+      <p class="summary-zh">Netflix 正投入 35 亿美元获取即将到来的男足世界杯美国转播权，旨在扩大体育版图。但部分行业分析师对其能否实现盈利持怀疑态度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;sp500&quot;, &quot;market&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">19 stocks that were up at least 5% as the S&amp;P 500 sank this week</a></div>
+      <div class="item-title-zh">标普 500 指数本周下跌时逆势上涨的 19 只股票</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · sp500 · market</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Despite the broader market decline, several stocks including Meta Platforms, Broadcom, and Coinbase achieved gains of at least 5%. These companies demonstrated relative strength during a volatile trading week.</p>
+      <p class="summary-zh">尽管大盘走弱，Meta Platforms、Broadcom 和 Coinbase 等多只股票仍实现至少 5% 的涨幅。这些公司在震荡的交易周中表现出相对韧性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;cybersecurity&quot;, &quot;principal&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans</a></div>
+      <div class="item-title-zh">Principal Financial 股价下跌，因网络攻击导致客户无法访问 401(k) 账户</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · cybersecurity · principal</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Principal Financial&#x27;s stock price tumbled following a major cybersecurity incident that locked thousands of employees out of their 401(k) accounts. Access issues have persisted for over a week, causing widespread frustration among retirement plan holders.</p>
+      <p class="summary-zh">Principal Financial 股价在发生重大网络安全事件后下跌，该事件导致数千名员工无法访问其 401(k) 账户。访问问题已持续超过一周，引发了退休计划持有者的广泛不满。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;sp500&quot;, &quot;trading&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The 5 most-traded S&amp;P 500 stocks during overnight hours since 23/5 trading began</a></div>
+      <div class="item-title-zh">自 23/5 交易开始以来，标普 500 指数隔夜时段交易量最大的 5 只股票</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">sp500 · trading · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The newly introduced &#x27;overnight&#x27; trading session for S&amp;P 500 stocks has seen significant activity, primarily driven by Asian-based investors. This shift reflects growing demand for global market participation outside standard hours.</p>
+      <p class="summary-zh">标普 500 指数新推出的“隔夜”交易时段活跃度显著，主要由亚洲投资者推动。这一变化反映了全球市场对非标准交易时段参与的需求日益增长。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;arcutis&quot;, &quot;vitiligo&quot;, &quot;medical&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4977269-arcutis-biotherapeutics-inc-arqt-discusses-phase-ii-zoryve-foam-results-in-pediatric-vitiligo?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Arcutis Biotherapeutics, Inc. (ARQT) Discusses Phase II ZORYVE Foam Results in Pediatric Vitiligo - Slideshow</a></div>
+      <div class="item-title-zh">Arcutis Biotherapeutics 讨论 ZORYVE 泡沫治疗儿童白癜风的二期结果</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">arcutis · vitiligo · medical</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Arcutis Biotherapeutics shared promising Phase II trial data for its ZORYVE foam treatment in pediatric vitiligo. The results suggest significant efficacy in skin repigmentation for younger patients.</p>
+      <p class="summary-zh">Arcutis Biotherapeutics 分享了其 ZORYVE 泡沫药物治疗儿童白癜风的二期试验数据。结果显示该药物在促进年轻患者皮肤复色方面具有显著疗效。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;health&quot;, &quot;science&quot;, &quot;exercise&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Over-exercising may accelerate ageing across multiple organs</a></div>
+      <div class="item-title-zh">过度运动可能加速多个器官的老化</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">health · science · exercise</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Research on mice suggests that excessively vigorous exercise may lead to accelerated aging across multiple organs. Scientists are still investigating whether these findings apply similarly to human biology.</p>
+      <p class="summary-zh">对小鼠的研究表明，过度的剧烈运动可能会导致多个器官加速衰老。科学家们仍在调查这些发现是否同样适用于人类生物学。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;genetics&quot;, &quot;memory&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rare mutation in man with exceptional memory boosts recall when engineered into mice</a></div>
+      <div class="item-title-zh">患有超强记忆力的男性体内的罕见突变被引入小鼠后增强了记忆力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">genetics · memory · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A rare genetic mutation identified in a man with exceptional memory has been successfully replicated in mice. The modification significantly improved the recall capabilities of the engineered subjects.</p>
+      <p class="summary-zh">一名拥有超强记忆力的男性体内的罕见基因突变已在小鼠中成功复制。这一改良显著提高了实验小鼠的记忆回溯能力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;fusion&quot;, &quot;energy&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Fusion reactor in China smashes duration power record</a></div>
+      <div class="item-title-zh">中国的聚变反应堆打破了持续电力输出记录</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fusion · energy · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Energy Singularity has announced that its fusion reactor achieved a record-breaking plasma reaction lasting over three hours. This represents a significant milestone in the pursuit of sustainable fusion energy.</p>
+      <p class="summary-zh">Energy Singularity 宣布其聚变反应堆实现了持续超过三小时的破纪录等离子体反应。这是在追求可持续聚变能源方面的重大里程碑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;dune&quot;, &quot;culture&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Could Dune’s thousand-year religious propaganda programme ever really work?</a></div>
+      <div class="item-title-zh">《沙丘》中长达千年的宗教宣传计划真的可行吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">dune · culture · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Columnists are analyzing the plausibility of the Bene Gesserit&#x27;s multi-generational propaganda project from the Dune series. The discussion explores whether such long-term social manipulation is possible in reality.</p>
+      <p class="summary-zh">专栏作者正在分析《沙丘》系列中贝尼·杰瑟里特跨世代宣传计划的可行性。探讨了在现实中实现这种长期社会操纵的可能性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;astronomy&quot;, &quot;history&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Negligence or cover-up? Solving the mystery of Europe’s missing supernova</a></div>
+      <div class="item-title-zh">失职还是掩盖？破解欧洲“失踪”超新星之谜</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">astronomy · history · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers are investigating why many European astronomers failed to document the 1054 supernova that was clearly observed elsewhere. New theories explore potential historical and cultural reasons for the silence.</p>
+      <p class="summary-zh">研究人员正在调查为什么许多欧洲天文学家未记录 1054 年的超新星爆发，而该事件在其他地区有明显观测记录。新的理论探讨了导致沉默的潜在历史和文化原因。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="SCI" data-tags="[&quot;ai&quot;, &quot;ivf&quot;, &quot;medicine&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI is infiltrating IVF. We don’t know if it’s actually helping.</a></div>
+      <div class="item-title-zh">AI 正在渗透进 IVF，但我们尚不确定它是否有帮助</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 14h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · ivf · medicine</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The use of AI in IVF treatments is increasing rapidly, but clinical evidence confirming its efficacy remains limited. Experts call for more rigorous testing to ensure these tools genuinely improve fertility outcomes.</p>
+      <p class="summary-zh">AI 在 IVF 治疗中的使用正迅速增加，但确认其疗效的临床证据仍然有限。专家呼吁进行更严格的测试，以确保这些工具能切实改善生育结果。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;ukraine&quot;, &quot;russia&quot;, &quot;conflict&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</a></div>
+      <div class="item-title-zh">泽连斯基谴责俄罗斯对巴士的“疯狂”袭击，乌克兰袭击造成 29 人死亡</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ukraine · russia · conflict</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">President Zelensky condemned Russian strikes on buses that killed at least 25 people in one city. This follows the death of three senior Ukrainian military officials in a car explosion in Kyiv.</p>
+      <p class="summary-zh">泽连斯基总统谴责了俄罗斯对巴士的袭击，造成至少 25 人死亡。此前，三名乌克兰高级军事官员在基辅的汽车爆炸中丧生。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;trump&quot;, &quot;ukraine&quot;, &quot;russia&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</a></div>
+      <div class="item-title-zh">乌克兰和俄罗斯示意支持特朗普提议的圣诞节及新年停火</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">trump · ukraine · russia</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Putin and Zelensky held separate discussions with Donald Trump regarding potential ceasefires and prisoner swaps during the upcoming holidays. Both sides have signaled support for the proposed diplomatic efforts.</p>
+      <p class="summary-zh">普京和泽连斯基分别与唐纳德·特朗普讨论了在即将到来的假期期间实现停火和交换俘虏的可能性。双方均已对这一外交努力表示支持。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;security&quot;, &quot;breach&quot;, &quot;privacy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Harry, Meghan and ex-PMs&#x27; passports appear to have been exposed in breach</a></div>
+      <div class="item-title-zh">哈里、梅根及多位前首相的护照疑似在数据泄露中被曝光</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">security · breach · privacy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A security researcher claims to have discovered vulnerabilities in six countries&#x27; immigration systems, exposing millions of passports. The breach reportedly includes sensitive documents belonging to high-profile figures.</p>
+      <p class="summary-zh">一名安全研究人员声称发现了六个国家移民系统的漏洞，导致数百万份护照数据泄露。据悉，此次泄露事件涉及多位知名人士的敏感证件。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;eritrea&quot;, &quot;military&quot;, &quot;crisis&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Eritreans flee to the mountains as military call-up intensifies</a></div>
+      <div class="item-title-zh">厄立特里亚军事征召加剧，民众逃往山区</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">eritrea · military · crisis</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Eritrean authorities are intensifying military conscription efforts, targeting school dropouts and older citizens. Reports indicate that many residents are fleeing to mountainous regions to evade the draft.</p>
+      <p class="summary-zh">厄立特里亚当局正在加强军事征召，目标针对辍学生和高龄公民。据报道，许多居民正逃往山区以躲避征兵。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;politics&quot;, &quot;trump&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on</a></div>
+      <div class="item-title-zh">特朗普祝贺以色列新任总理埃森科特，内塔尼亚胡誓言继续抗争</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 12h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · politics · trump</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">President Trump has congratulated Gadi Eisenkot on becoming the new Prime Minister of Israel. Meanwhile, ousted leader Benjamin Netanyahu has vowed to challenge the new administration.</p>
+      <p class="summary-zh">特朗普总统祝贺加迪·埃森科特就任以色列新任总理。与此同时，下台的领导人本雅明·内塔尼亚胡誓言要挑战本届政府。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;media&quot;, &quot;reviews&quot;, &quot;entertainment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/120420" target="_blank" rel="noopener" onclick="event.stopPropagation()">本周看什么 | 最近值得一看的 11 部作品</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">media · reviews · entertainment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A curated list of 11 recent movies, dramas, and TV shows is recommended for entertainment. The selection covers a variety of genres across global production studios.</p>
+      <p class="summary-zh">推荐了 11 部近期值得一看的电影、电视剧和剧集，涵盖了全球各制片厂的多种类型作品。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">33 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">00:04 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+<a class="archive-date" href="/archive/2026-11-28.html">2026-11-28</a>
+<a class="archive-date" href="/archive/2026-11-27.html">2026-11-27</a>
+<a class="archive-date" href="/archive/2026-11-26.html">2026-11-26</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-12';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
