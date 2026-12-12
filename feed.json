@@ -6,6 +6,396 @@
   "language": "zh-cn",
   "items": [
     {
+      "id": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "title": "我55岁，继承了85万美元IRA退休金，但房贷还有30万美元，年利率5.5%，我该提前还贷吗？",
+      "content_html": "<p><strong>I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?</strong></p><p>A 55-year-old individual is seeking financial advice on whether to pay off a mortgage using a significant inheritance. They want to ensure they handle this windfall responsibly without missing out on long-term gains.</p><p>一名55岁人士询问是否应利用继承的遗产提前偿还房贷。他们希望在不浪费机会的前提下做出明智的财务规划。</p><p>Tags: mortgage · retirement · finance</p>",
+      "date_published": "2026-12-12T22:45:00+00:00",
+      "tags": [
+        "mortgage",
+        "retirement",
+        "finance"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "title": "我打算等孙辈满25岁时给他们钱，其余的等我去世后再给，这个计划合理吗？",
+      "content_html": "<p><strong>I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?</strong></p><p>A grandparent is exploring a strategy to distribute wealth to their grandchildren through brokerage accounts. They are seeking validation for a two-tier disbursement plan starting at age 25.</p><p>一位祖父母正在探索通过经纪账户向孙辈分配财富的策略。他们寻求对这一从25岁开始的阶梯式分发计划进行评估。</p><p>Tags: estate planning · finance · investment</p>",
+      "date_published": "2026-12-12T22:30:00+00:00",
+      "tags": [
+        "estate planning",
+        "finance",
+        "investment"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://science.caseyhandmer.com/alzheimers/",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "我发现了阿尔茨海默病研究论文中存在重复使用的图像",
+      "content_html": "<p><strong>I found re-used images in Alzheimer&#x27;s papers</strong></p><p>A researcher has identified instances of image reuse in studies related to Alzheimer&#x27;s disease. This finding raises concerns about the integrity and accuracy of the published scientific data.</p><p>一名研究人员指出阿尔茨海默病相关研究中存在图像重复使用的问题。这一发现引发了对已发表科学数据真实性和准确性的质疑。</p><p>Tags: science · ethics · alzheimers</p>",
+      "date_published": "2026-12-12T21:44:48+00:00",
+      "tags": [
+        "science",
+        "ethics",
+        "alzheimers"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "title": "OpenAI声称证明了香农猜想",
+      "content_html": "<p><strong>OpenAI claims a proof of Schanuel&#x27;s conjecture [pdf]</strong></p><p>OpenAI has reportedly announced a proof for Schanuel&#x27;s conjecture, a major problem in transcendental number theory. This development highlights the growing role of AI in solving complex mathematical puzzles.</p><p>据报道，OpenAI宣布证明了数学领域的重要难题——香农猜想。这一进展凸显了人工智能在解决复杂数学难题中的作用。</p><p>Tags: openai · math · ai</p>",
+      "date_published": "2026-12-12T21:35:37+00:00",
+      "tags": [
+        "openai",
+        "math",
+        "ai"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "title": "Zinc：在FPGA上实现的OCaml字节码CPU",
+      "content_html": "<p><strong>Zinc: An OCaml Bytecode CPU on FPGA</strong></p><p>The Zinc project explores the implementation of an OCaml bytecode CPU running on FPGA hardware. This technical endeavor bridges the gap between high-level programming languages and low-level hardware design.</p><p>Zinc项目探讨了在FPGA硬件上实现OCaml字节码CPU的技术。这项工程弥合了高级编程语言与底层硬件设计之间的鸿沟。</p><p>Tags: fpga · ocaml · hardware</p>",
+      "date_published": "2026-12-12T21:13:04+00:00",
+      "tags": [
+        "fpga",
+        "ocaml",
+        "hardware"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "title": "塞尔维亚炸药厂爆炸造成11人死亡，超过1700人受伤",
+      "content_html": "<p><strong>Blast at Serbia explosives factory kills 11 and injures more than 1,700</strong></p><p>A massive explosion at an explosives factory in Serbia resulted in multiple casualties and significant injuries. Seismological data indicated a series of over ten detonations occurred within a short timeframe.</p><p>塞尔维亚一家炸药厂发生剧烈爆炸，导致多人伤亡。地震监测数据显示，该地区在短时间内发生了十余次爆炸。</p><p>Tags: serbia · explosion · tragedy</p>",
+      "date_published": "2026-12-12T21:08:28+00:00",
+      "tags": [
+        "serbia",
+        "explosion",
+        "tragedy"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1264217#reply0",
+      "url": "https://www.v2ex.com/t/1264217#reply0",
+      "title": "[分享创造] 用 Astra 6.3 给 BiglyBT 移植了 qBittorrent 的 WebUI，以及 SWT 的混合嵌入",
+      "content_html": "<p><strong>[分享创造] 用 Astra 6.3 给 BiglyBT 蹬了个 qBittorrent 的 WebUI，以及 SWT 的混合嵌入</strong></p><p>A developer used Astra 6.3 to integrate a qBittorrent-style WebUI into the legacy client BiglyBT. The project also enables advanced streaming features directly through the web interface.</p><p>开发者利用Astra 6.3将qBittorrent的WebUI移植到了BiglyBT客户端中。该项目还实现了通过Web界面直接进行流媒体播放的功能。</p><p>Tags: biglybt · webui · programming</p>",
+      "date_published": "2026-12-12T20:30:39+00:00",
+      "tags": [
+        "biglybt",
+        "webui",
+        "programming"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4977401-alaska-air-falling-oil-prices-trigger-risky-buy-upgrade?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4977401-alaska-air-falling-oil-prices-trigger-risky-buy-upgrade?source=feed_all_articles",
+      "title": "阿拉斯加航空：油价下跌引发高风险买入升级",
+      "content_html": "<p><strong>Alaska Air: Falling Oil Prices Trigger A Risky Buy Upgrade</strong></p><p>Analysts have upgraded Alaska Air, citing falling oil prices as a catalyst for potential growth despite underlying market risks. Investors are watching to see if this shift in fuel costs will improve the airline&#x27;s margins.</p><p>分析师上调了阿拉斯加航空的评级，称油价下跌是其增长的催化剂。投资者正密切关注燃料成本的变化是否能改善该公司的利润率。</p><p>Tags: stocks · airline · investment</p>",
+      "date_published": "2026-12-12T20:01:22+00:00",
+      "tags": [
+        "stocks",
+        "airline",
+        "investment"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "title": "伊朗战争给每个美国家庭造成2340美元的损失，美联储加息可能雪上加霜",
+      "content_html": "<p><strong>The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.</strong></p><p>The economic impact of the conflict in Iran is burdening American households through inflation and rising costs. Economists warn that further interest rate hikes by the Fed could worsen the financial strain on families.</p><p>伊朗冲突引发的经济影响正通过通胀加剧美国家庭的负担。经济学家警告称，美联储进一步加息可能加重民众的财务压力。</p><p>Tags: economy · inflation · fed</p>",
+      "date_published": "2026-12-12T19:50:00+00:00",
+      "tags": [
+        "economy",
+        "inflation",
+        "fed"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "title": "塞尔维亚爆炸幸存者描述从尖叫声和房屋震动中惊醒的瞬间",
+      "content_html": "<p><strong>Serbia explosion survivors describe waking to screams and blasts rocking homes</strong></p><p>Survivors of the Serbian factory explosion recount the horrific moments following the blast. Three days of national mourning have been established as the community recovers from the disaster.</p><p>塞尔维亚爆炸案的幸存者讲述了灾难发生时的惊恐瞬间。政府已宣布全国哀悼三天。</p><p>Tags: serbia · crisis · news</p>",
+      "date_published": "2026-12-12T19:36:43+00:00",
+      "tags": [
+        "serbia",
+        "crisis",
+        "news"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "title": "65岁以上？利用这项税收优惠，你还有2年时间转换为Roth账户",
+      "content_html": "<p><strong>Over 65? You have 2 years left to convert to a Roth with this tax break.</strong></p><p>Seniors have a limited window to take advantage of an expiring tax break for Roth IRA conversions. Financial experts suggest evaluating future tax rates before deciding whether to proceed with the conversion.</p><p>老年人利用Roth IRA转换税收优惠的窗口期即将关闭。理财专家建议在决策前评估未来的税率变化。</p><p>Tags: tax · retirement · roth</p>",
+      "date_published": "2026-12-12T19:16:00+00:00",
+      "tags": [
+        "tax",
+        "retirement",
+        "roth"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "研究人员利用电子游戏干扰AI网络攻击",
+      "content_html": "<p><strong>Researchers derailed AI cyberattacks with video games</strong></p><p>Security researchers have successfully used distractions, specifically video games like Tetris, to derail AI-driven cyberattacks. This clever technique shows promise in protecting cloud environments from automated threats.</p><p>安全研究人员成功利用俄罗斯方块等电子游戏干扰了人工智能发起的网络攻击。这种巧妙的技术为保护云环境免受自动化威胁提供了新思路。</p><p>Tags: ai · security · cybersecurity</p>",
+      "date_published": "2026-12-12T19:13:02+00:00",
+      "tags": [
+        "ai",
+        "security",
+        "cybersecurity"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4977394-nxg-the-market-sees-16-percent-i-see-trouble-ahead?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4977394-nxg-the-market-sees-16-percent-i-see-trouble-ahead?source=feed_all_articles",
+      "title": "NXG：市场看到16%的增长，我却看到了潜在的麻烦",
+      "content_html": "<p><strong>NXG: The Market Sees 16%, I See Trouble Ahead</strong></p><p>An investor offers a contrarian view on NXG, warning that current market optimism ignores underlying red flags. They suggest that the long-term risks may outweigh the short-term performance gains.</p><p>一位投资者对NXG持有不同观点，警告当前市场过于乐观，忽视了潜在风险。他们认为长期风险可能超过短期收益。</p><p>Tags: stocks · investing · analysis</p>",
+      "date_published": "2026-12-12T19:04:47+00:00",
+      "tags": [
+        "stocks",
+        "investing",
+        "analysis"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "title": "比利时首相因预算谈判失败而辞职",
+      "content_html": "<p><strong>Belgium&#x27;s prime minister resigns after failed budget negotiations</strong></p><p>The Belgian Prime Minister has resigned following months of unsuccessful negotiations regarding the national budget. This political instability highlights deep divisions within the country&#x27;s governing coalition.</p><p>由于数月来的国家预算谈判未果，比利时首相宣布辞职。此举凸显了该国执政联盟内部的严重分歧。</p><p>Tags: belgium · politics · government</p>",
+      "date_published": "2026-12-12T19:03:04+00:00",
+      "tags": [
+        "belgium",
+        "politics",
+        "government"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1264216#reply1",
+      "url": "https://www.v2ex.com/t/1264216#reply1",
+      "title": "[程序员] YouTube升级风控后，yt-dlp该怎么用？",
+      "content_html": "<p><strong>[程序员] youtube 升级风控后，yt-dlp 该怎么用？无论用不用 cookie，都下载失败。 但在家用 ip 上不用 cookie 就能成功。</strong></p><p>A user is struggling with YouTube&#x27;s updated security controls affecting video downloading via yt-dlp. They are seeking community advice on how to bypass restrictions that seemingly depend on network IP reputation.</p><p>用户反映YouTube更新风控后导致yt-dlp下载失败。他们正在寻求绕过这些限制的有效方法。</p><p>Tags: youtube · ytdlp · networking</p>",
+      "date_published": "2026-12-12T19:02:35+00:00",
+      "tags": [
+        "youtube",
+        "ytdlp",
+        "networking"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "title": "这些投资者在退休账户缩水30%时依然保持冷静",
+      "content_html": "<p><strong>These investors didn’t blink when their retirement accounts fell 30%</strong></p><p>The article discusses investor behavior during significant market downturns. It provides lessons on the psychological resilience needed to stay the course rather than panic-selling.</p><p>文章讨论了投资者在市场大幅回调时的心理韧性。它提供了在波动中保持冷静、避免恐慌性抛售的建议。</p><p>Tags: investing · retirement · psychology</p>",
+      "date_published": "2026-12-12T18:41:00+00:00",
+      "tags": [
+        "investing",
+        "retirement",
+        "psychology"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://seekingalpha.com/article/4977377-sofi-indiscriminate-selling-vs-fintech-growth-flywheel-strong-buy-reiterated?source=feed_all_articles",
+      "url": "https://seekingalpha.com/article/4977377-sofi-indiscriminate-selling-vs-fintech-growth-flywheel-strong-buy-reiterated?source=feed_all_articles",
+      "title": "SoFi：无差别抛售与金融科技成长飞轮，重申强力买入",
+      "content_html": "<p><strong>SoFi: Indiscriminate Selling VS Fintech Growth Flywheel - Strong Buy Reiterated</strong></p><p>Analysts remain bullish on SoFi, arguing that recent market selling ignores the company&#x27;s strong growth potential. The fintech firm&#x27;s flywheel model is seen as a key driver for future success.</p><p>分析师维持对SoFi的强力买入评级，认为近期市场抛售忽视了其成长潜力。该金融科技公司的业务模式被视为未来成功的关键。</p><p>Tags: sofi · fintech · stocks</p>",
+      "date_published": "2026-12-12T18:26:23+00:00",
+      "tags": [
+        "sofi",
+        "fintech",
+        "stocks"
+      ],
+      "_category": "FINA"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1264214#reply3",
+      "url": "https://www.v2ex.com/t/1264214#reply3",
+      "title": "[宽带症候群] AI时代获取路由器root权限的方式",
+      "content_html": "<p><strong>[宽带症候群] AI 时代获取路由器 root 的方式</strong></p><p>A user shares their experience using an AI assistant to analyze firmware and gain root access to their home router. This process highlights how AI can automate complex debugging tasks for advanced users.</p><p>用户分享了利用AI助手分析固件并获取路由器root权限的经验。这展示了AI在自动化复杂调试任务方面的潜力。</p><p>Tags: router · root · ai</p>",
+      "date_published": "2026-12-12T18:24:22+00:00",
+      "tags": [
+        "router",
+        "root",
+        "ai"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1264213#reply0",
+      "url": "https://www.v2ex.com/t/1264213#reply0",
+      "title": "[分享创造] GPT 6.3 Astra生成《三体》水滴和地球舰队大战",
+      "content_html": "<p><strong>[分享创造] GPT 6.3 Astra 生成《三体》水滴和地球舰队大战</strong></p><p>A creator leveraged GPT-6.3 Astra to generate a complex visual sequence of the battle from &#x27;The Three-Body Problem&#x27;. The project involved extensive Blender rendering and showcases the power of AI in creative storytelling.</p><p>创作者使用GPT-6.3 Astra制作了《三体》中水滴大战地球舰队的视觉片段。该项目展现了AI在复杂渲染和叙事方面的强大能力。</p><p>Tags: ai · 3bodyproblem · blender</p>",
+      "date_published": "2026-12-12T18:16:05+00:00",
+      "tags": [
+        "ai",
+        "3bodyproblem",
+        "blender"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "ABC猜想 [pdf]",
+      "content_html": "<p><strong>The abc conjecture [pdf]</strong></p><p>The ABC conjecture is a profound statement in number theory involving the relationships between addition and multiplication. Researchers continue to examine its complex proofs and implications for mathematics.</p><p>ABC猜想是数论中关于加法与乘法关系的深刻命题。研究人员一直在探索其复杂的证明及其对数学的深远影响。</p><p>Tags: math · science · research</p>",
+      "date_published": "2026-12-12T18:11:14+00:00",
+      "tags": [
+        "math",
+        "science",
+        "research"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "title": "我测试了一堆Switch 2屏幕保护膜，这些是最好的",
+      "content_html": "<p><strong>I tested a bunch of Switch 2 screen protectors, and these are the best</strong></p><p>A hardware reviewer evaluates various screen protectors for the Nintendo Switch 2. Their recommendations focus on durability and ease of installation to protect the device&#x27;s display.</p><p>评测者对任天堂Switch 2的多款钢化膜进行了测试。他们提供了关于耐用性和安装便捷性的选购建议。</p><p>Tags: switch2 · nintendo · hardware</p>",
+      "date_published": "2026-12-12T18:00:00+00:00",
+      "tags": [
+        "switch2",
+        "nintendo",
+        "hardware"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.v2ex.com/t/1264212#reply0",
+      "url": "https://www.v2ex.com/t/1264212#reply0",
+      "title": "[问与答] 旧Kindle别吃灰，我把它改成了家庭电子纸看板",
+      "content_html": "<p><strong>[问与答] 旧 Kindle 别吃灰，我把它改成了家庭电子纸看板</strong></p><p>A developer built a tool to repurpose old Kindle devices as smart home dashboards. This eco-friendly project allows users to display calendars, weather, and photos on e-ink screens.</p><p>开发者创建了一个项目，将旧Kindle改造为智能家居电子纸看板。这可以让用户在墨水屏上查看日历、天气和照片。</p><p>Tags: kindle · diy · smart-home</p>",
+      "date_published": "2026-12-12T17:58:48+00:00",
+      "tags": [
+        "kindle",
+        "diy",
+        "smart-home"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI关于水和电的使用数据忽视了大局",
+      "content_html": "<p><strong>OpenAI’s new water and power numbers are missing the big picture</strong></p><p>Critics argue that OpenAI&#x27;s report on the environmental footprint of ChatGPT is misleading and incomplete. The discussion highlights the need for more transparent data regarding data center resource consumption.</p><p>评论人士指出OpenAI关于ChatGPT环境足迹的报告具有误导性。业界呼吁提高数据中心资源消耗的透明度。</p><p>Tags: ai · environment · openai</p>",
+      "date_published": "2026-12-12T17:24:57+00:00",
+      "tags": [
+        "ai",
+        "environment",
+        "openai"
+      ],
+      "_category": "AI"
+    },
+    {
+      "id": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "title": "Ledger告诉Taproot用户转移资金",
+      "content_html": "<p><strong>Ledger tells Taproot users to move funds</strong></p><p>Ledger has identified a vulnerability in older Bitcoin app versions affecting Taproot addresses. Users are urged to update their software and move funds to secure their assets.</p><p>Ledger确认其旧版比特币应用存在漏洞，影响Taproot地址用户。官方建议用户更新软件并转移资金以保障资产安全。</p><p>Tags: ledger · bitcoin · security</p>",
+      "date_published": "2026-12-12T17:20:14+00:00",
+      "tags": [
+        "ledger",
+        "bitcoin",
+        "security"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://github.com/McFredward/TableTop-Beamer",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "title": "TableTop-Beamer：桌面棋盘游戏的沉浸式投影映射",
+      "content_html": "<p><strong>TableTop-Beamer: Atmospheric projection mapping for tabletop board games</strong></p><p>A new project uses projection mapping to bring digital enhancements to physical board games. This tech improves the atmosphere and interactivity of tabletop gaming experiences.</p><p>该项目利用投影映射技术为实体棋盘游戏提供数字化增强。这显著提升了桌面游戏的氛围和互动性。</p><p>Tags: gaming · projection · tech</p>",
+      "date_published": "2026-12-12T17:02:50+00:00",
+      "tags": [
+        "gaming",
+        "projection",
+        "tech"
+      ],
+      "_category": "TECH"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "title": "加沙医生救助从以色列空袭中遇难母亲体内剖腹产出的婴儿",
+      "content_html": "<p><strong>Gaza doctors save baby delivered from mother killed in Israeli air strike</strong></p><p>Medical workers in Gaza successfully delivered a baby from a mother killed in an airstrike. This heartbreaking event underscores the human toll of the ongoing regional conflict.</p><p>加沙医务人员成功从在空袭中遇难的孕妇体内接生了一名婴儿。这一悲剧事件凸显了地区冲突带来的惨重人道主义代价。</p><p>Tags: gaza · war · humanitarian</p>",
+      "date_published": "2026-12-12T12:44:39+00:00",
+      "tags": [
+        "gaza",
+        "war",
+        "humanitarian"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "title": "“这是一场灾难”：炸药厂发生爆炸瞬间",
+      "content_html": "<p><strong>&#x27;It&#x27;s a catastrophe&#x27;: Moment blast rips through Serbia explosives factory</strong></p><p>Eyewitnesses describe the catastrophic moment an explosives factory in Serbia detonated. Local authorities are managing the aftermath as families search for survivors.</p><p>目击者描述了塞尔维亚炸药厂爆炸的灾难性瞬间。地方当局正在处理善后事宜，同时搜寻幸存者。</p><p>Tags: serbia · crisis · explosion</p>",
+      "date_published": "2026-12-12T11:33:13+00:00",
+      "tags": [
+        "serbia",
+        "crisis",
+        "explosion"
+      ],
+      "_category": "WORLD"
+    },
+    {
+      "id": "https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "url": "https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "多囊卵巢综合征（PCOS）在2026年更名为PMOS，20亿人受到影响",
+      "content_html": "<p><strong>PCOS was renamed PMOS in 2026 – and 2 billion people took note</strong></p><p>The renaming of PCOS to PMOS marks a shift in how a common health condition is understood and classified. Public health experts see this as a significant step forward for women&#x27;s healthcare awareness.</p><p>多囊卵巢综合征（PCOS）更名为PMOS，标志着对该常见健康状况的理解与分类发生了转变。这被视为女性健康意识的重要进步。</p><p>Tags: health · medicine · women</p>",
+      "date_published": "2026-12-12T10:00:00+00:00",
+      "tags": [
+        "health",
+        "medicine",
+        "women"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "title": "如何看待可穿戴设备给出的健康建议？",
+      "content_html": "<p><strong>如何看待可穿戴设备给出的健康建议？</strong></p><p>The article explores the reliance on wearable fitness trackers for daily health monitoring. It examines whether users should blindly trust these algorithmic suggestions or seek professional medical advice.</p><p>文章探讨了人们对可穿戴设备健康监测建议的依赖性。它建议用户应理性对待设备建议，而非盲目信任。</p><p>Tags: wearable · health · fitbit</p>",
+      "date_published": "2026-12-12T07:53:54+00:00",
+      "tags": [
+        "wearable",
+        "health",
+        "fitbit"
+      ],
+      "_category": "SCI"
+    },
+    {
+      "id": "https://sspai.com/post/120297",
+      "url": "https://sspai.com/post/120297",
+      "title": "2026全球主流AI大模型实测盘点",
+      "content_html": "<p><strong>2026 全球主流 AI 大模型实测盘点</strong></p><p>This summary evaluates the leading AI models of 2026, comparing their capabilities, pricing, and subscription value. It provides insights into the competitive landscape of the AI industry.</p><p>本文盘点了2026年全球主流AI大模型，对比了性能、价格及订阅价值。报告揭示了AI行业的竞争格局。</p><p>Tags: ai · llm · benchmark</p>",
+      "date_published": "2026-12-12T06:40:34+00:00",
+      "tags": [
+        "ai",
+        "llm",
+        "benchmark"
+      ],
+      "_category": "AI"
+    },
+    {
       "id": "https://seekingalpha.com/article/4977252-bassett-furniture-take-out-the-refund-and-its-fully-priced?source=feed_all_articles",
       "url": "https://seekingalpha.com/article/4977252-bassett-furniture-take-out-the-refund-and-its-fully-priced?source=feed_all_articles",
       "title": "Bassett Furniture：剔除退款后估值已达上限",
@@ -2258,410 +2648,6 @@
         "hardware"
       ],
       "_category": "TECH"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "title": "股市面临两大难题：AI 疑虑与美联储利率决策",
-      "content_html": "<p><strong>Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates</strong></p><p>Stock markets are currently grappling with cooling enthusiasm for AI and the anticipation of the Federal Reserve’s upcoming interest rate decisions. These factors significantly impact job market projections and overall inflation trends.</p><p>股市目前正应对 AI 热度降温及美联储利率政策预期的双重压力。这些因素对就业市场预测及通胀趋势具有重要影响。</p><p>Tags: stock · ai · fed · economy</p>",
-      "date_published": "2026-12-06T14:00:00+00:00",
-      "tags": [
-        "stock",
-        "ai",
-        "fed",
-        "economy"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "title": "LLM 用户界面的设计缺陷及规避方法",
-      "content_html": "<p><strong>LLM UI Smells and How to Avoid Them</strong></p><p>The article analyzes common user interface &#x27;smells&#x27; in Large Language Model applications that degrade user experience. It provides actionable advice on how developers can build more intuitive and effective AI chat interfaces.</p><p>文章分析了 LLM 应用中常见的设计“异味”，这些问题降低了用户体验。作者为开发者提供了如何构建更直观、有效的 AI 对话界面的切实建议。</p><p>Tags: llm · ui · ux · design</p>",
-      "date_published": "2026-12-06T13:36:11+00:00",
-      "tags": [
-        "llm",
-        "ui",
-        "ux",
-        "design"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "title": "澳大利亚东部发生鲨鱼袭击事件，一名冲浪者死亡",
-      "content_html": "<p><strong>Surfer dies in shark attack in eastern Australia</strong></p><p>A 22-year-old surfer named Phillip Davies has died following a shark attack in eastern Australia. Local authorities have confirmed his identity and are investigating the incident.</p><p>一名 22 岁的冲浪者菲利普·戴维斯在澳大利亚东部遭鲨鱼袭击后身亡。当地警方已确认其身份并正在调查此事件。</p><p>Tags: australia · shark · news · accident</p>",
-      "date_published": "2026-12-06T13:24:41+00:00",
-      "tags": [
-        "australia",
-        "shark",
-        "news",
-        "accident"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "title": "年度 App 回顾太泛滥了",
-      "content_html": "<p><strong>There are too many yearly app recaps</strong></p><p>The trend of annual app recaps, popularized by Spotify, has become oversaturated in the tech industry. The author argues that these automated summaries often lack genuine meaning for the average user.</p><p>由 Spotify 带火的年度 App 回顾趋势在科技界已过于泛滥。作者认为，这些自动化生成的总结对普通用户而言往往缺乏实际意义。</p><p>Tags: apps · trends · spotify · tech</p>",
-      "date_published": "2026-12-06T13:00:00+00:00",
-      "tags": [
-        "apps",
-        "trends",
-        "spotify",
-        "tech"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "title": "美元汇率反弹面临严峻考验：美联储决策与通胀数据即将出炉",
-      "content_html": "<p><strong>U.S. dollar rally faces a major test as the Fed and a key inflation report loom</strong></p><p>The US dollar has reached its highest level since March 2025, but its momentum faces a critical test. Upcoming inflation reports and Federal Reserve policy meetings will determine if this rally is sustainable.</p><p>美元汇率达到 2025 年 3 月以来的最高点，但其势头正面临关键考验。即将公布的通胀报告和美联储政策会议将决定此轮反弹能否持续。</p><p>Tags: usd · finance · fed · inflation</p>",
-      "date_published": "2026-12-06T13:00:00+00:00",
-      "tags": [
-        "usd",
-        "finance",
-        "fed",
-        "inflation"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "title": "本地大模型现在已经足够好用了",
-      "content_html": "<p><strong>Local models are good enough now</strong></p><p>Developers and users are increasingly finding that locally hosted Large Language Models meet their performance requirements. The barrier to entry for running sophisticated AI on personal hardware has significantly decreased.</p><p>开发者和用户逐渐发现，本地部署的大模型已能满足其性能需求。在个人硬件上运行复杂 AI 的准入门槛已显著降低。</p><p>Tags: local · ai · llm · opensource</p>",
-      "date_published": "2026-12-06T12:32:50+00:00",
-      "tags": [
-        "local",
-        "ai",
-        "llm",
-        "opensource"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "title": "哈马斯军事首领在加沙夜间空袭中丧生",
-      "content_html": "<p><strong>Hamas military chief killed in overnight Gaza strike</strong></p><p>The Israel Defense Forces confirmed that Nafez Sabih, the leader of Hamas&#x27;s military wing, was killed in a recent strike. The operation was intended to eliminate the security threat he represented.</p><p>以色列国防军证实，哈马斯军事派别领导人纳菲兹·萨比赫在最近的空袭中身亡。此次行动旨在消除其构成的安全威胁。</p><p>Tags: gaza · hamas · conflict · israel</p>",
-      "date_published": "2026-12-06T12:17:02+00:00",
-      "tags": [
-        "gaza",
-        "hamas",
-        "conflict",
-        "israel"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-      "title": "分析师预测标普 500 明年创纪录盈利，但历史表明他们倾向于高估",
-      "content_html": "<p><strong>Analysts see record S&amp;P 500 earnings next year. But history shows they tend to overestimate growth.</strong></p><p>While analysts are projecting record earnings for the S&amp;P 500 next year, historical data warns of consistent over-optimism. Investors are watching closely as Adobe and Broadcom prepare to release their reports.</p><p>尽管分析师预测标普 500 明年盈利将创新高，但历史数据警示其存在持续的高估倾向。随着 Adobe 和博通即将发布报告，投资者正在密切关注。</p><p>Tags: sp500 · earnings · stocks · analysis</p>",
-      "date_published": "2026-12-06T12:00:00+00:00",
-      "tags": [
-        "sp500",
-        "earnings",
-        "stocks",
-        "analysis"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "title": "民众聚集在邦迪海滩纪念枪击事件周年",
-      "content_html": "<p><strong>Crowds gather on Bondi Beach to mark anniversary of mass shooting</strong></p><p>Thousands of people gathered at Sydney&#x27;s Bondi Beach to commemorate the anniversary of a deadly mass shooting. The event marked a year since the tragedy occurred during a Hanukkah celebration.</p><p>数千人聚集在悉尼邦迪海滩，纪念一年前发生的重大枪击事件周年。该悲剧发生在去年的一场光明节庆祝活动期间。</p><p>Tags: sydney · anniversary · memorial · news</p>",
-      "date_published": "2026-12-06T10:51:18+00:00",
-      "tags": [
-        "sydney",
-        "anniversary",
-        "memorial",
-        "news"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://sspai.com/post/119330",
-      "url": "https://sspai.com/post/119330",
-      "title": "OhMyShot：开源 CleanShot X 替代方案，一站式满足常见需求",
-      "content_html": "<p><strong>OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求</strong></p><p>OhMyShot offers a robust, open-source alternative to the popular CleanShot X utility. It provides a comprehensive set of features for screen capture and annotation in a single, user-friendly package.</p><p>OhMyShot 为流行的 CleanShot X 工具提供了一个强大的开源替代方案。它在一个易用的软件包中集成了全面的屏幕截图与标注功能。</p><p>Tags: opensource · screenshot · productivity · software</p>",
-      "date_published": "2026-12-06T07:16:26+00:00",
-      "tags": [
-        "opensource",
-        "screenshot",
-        "productivity",
-        "software"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "title": "布鲁克林艺术空间因举办 Palantir 节日派对引发强烈反对",
-      "content_html": "<p><strong>Brooklyn art space faces backlash after hosting Palantir holiday party</strong></p><p>Pioneer Works, a non-profit art venue in Brooklyn, is facing backlash for hosting a holiday party for Palantir. The controversy has led to cancelled events and widespread criticism from the local artist community.</p><p>布鲁克林的非营利艺术场地 Pioneer Works 因举办 Palantir 的节日派对而面临抵制。争议已导致活动被取消，并引发了当地艺术家群体的广泛批评。</p><p>Tags: brooklyn · palantir · protest · arts</p>",
-      "date_published": "2026-12-05T22:46:47+00:00",
-      "tags": [
-        "brooklyn",
-        "palantir",
-        "protest",
-        "arts"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "title": "美国军方执行胡德堡枪手死刑",
-      "content_html": "<p><strong>US military executes Fort Hood attacker by firing squad</strong></p><p>The US military carried out the execution of the Fort Hood attacker via firing squad. This event marks the first military execution in the United States since 1961, following years of legal proceedings.</p><p>美国军方执行了胡德堡枪手的枪决。这是自 1961 年以来美国军方的首次处决，此前该案经历了数年的司法诉讼。</p><p>Tags: usa · military · justice · execution</p>",
-      "date_published": "2026-12-05T21:48:29+00:00",
-      "tags": [
-        "usa",
-        "military",
-        "justice",
-        "execution"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "title": "路易吉·曼吉奥内的律师请求判处 25 年最高刑期",
-      "content_html": "<p><strong>Luigi Mangione&#x27;s lawyers ask for 25-year maximum prison sentence</strong></p><p>Lawyers for 28-year-old Luigi Mangione have requested a 25-year maximum prison sentence for the 2024 murder of UnitedHealthcare CEO Brian Thompson. He had previously pleaded guilty to federal charges in August.</p><p>28 岁路易吉·曼吉奥内的律师已请求对其 2024 年谋杀联合健康集团首席执行官布莱恩·汤普森案判处 25 年最高刑期。他曾在八月对联邦指控表示认罪。</p><p>Tags: crime · legal · usa · ceo</p>",
-      "date_published": "2026-12-05T20:46:13+00:00",
-      "tags": [
-        "crime",
-        "legal",
-        "usa",
-        "ceo"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Anthropic 与 OpenAI 关于密码学进展的联合声明",
-      "content_html": "<p><strong>Joint statement from Anthropic and OpenAI on recent advances in cryptography</strong></p><p>OpenAI and Anthropic have issued a joint statement highlighting vulnerabilities in certain online cryptographic methods. They are collectively advocating for an accelerated transition to NIST-approved post-quantum standards.</p><p>OpenAI 和 Anthropic 发布联合声明，指出了某些在线密码学方法中的漏洞。他们共同倡导加速向 NIST 认可的抗量子标准迁移。</p><p>Tags: openai · anthropic · cryptography · security</p>",
-      "date_published": "2026-12-05T17:22:31+00:00",
-      "tags": [
-        "openai",
-        "anthropic",
-        "cryptography",
-        "security"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "title": "Hallmark推出的PlayStation手柄挂饰是一款仅售20美元的精美游戏机复刻品",
-      "content_html": "<p><strong>Hallmark’s PlayStation ornament is a great console replica for just $20</strong></p><p>Hallmark has released a miniature PlayStation console ornament that appeals to 90s nostalgia. Despite its original $29 price tag, it remains a charming collectible for gaming fans.</p><p>Hallmark推出了一款PlayStation微缩挂饰，精准触动了90后玩家的怀旧情结。尽管定价稍高，但其精细的复刻表现仍使其成为游戏粉丝的理想收藏品。</p><p>Tags: sony · playstation · collectible</p>",
-      "date_published": "2026-12-05T15:58:00+00:00",
-      "tags": [
-        "sony",
-        "playstation",
-        "collectible"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1262463#reply0",
-      "url": "https://www.v2ex.com/t/1262463#reply0",
-      "title": "终于在新手机上成功登录了 Talkatone",
-      "content_html": "<p><strong>[分享发现] 我靠，终于在新手机上登录上 talkatone 了</strong></p><p>The user struggled to log into Talkatone on a new iPhone due to IP restrictions. By using a residential IP proxy and global routing, they successfully bypassed the registration errors.</p><p>用户在更换新手机后遇到Talkatone登录失败问题，反复尝试无果。最终通过动态住宅代理节点配合全局代理设置，成功通过验证码登录。</p><p>Tags: talkatone · iphone · proxy</p>",
-      "date_published": "2026-12-05T15:42:26+00:00",
-      "tags": [
-        "talkatone",
-        "iphone",
-        "proxy"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "title": "巴基斯坦矿场遭武装袭击，造成五人死亡及外国人质被绑架",
-      "content_html": "<p><strong>Five killed and foreign hostages seized in militant attack on Pakistan mine</strong></p><p>Militants launched an attack on the Reko Diq mining project in Balochistan, Pakistan. Reports indicate that foreign nationals, including Australians and South Africans, have been taken hostage.</p><p>巴基斯坦俾路支省的Reko Diq矿业项目遭遇武装袭击，造成五人死亡。据报道，包括澳大利亚和南非公民在内的多名外籍人员遭到绑架。</p><p>Tags: pakistan · attack · hostage</p>",
-      "date_published": "2026-12-05T15:39:33+00:00",
-      "tags": [
-        "pakistan",
-        "attack",
-        "hostage"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1262462#reply1",
-      "url": "https://www.v2ex.com/t/1262462#reply1",
-      "title": "微内核.NET框架 XiHan.Framework v5.0.0 正式发布",
-      "content_html": "<p><strong>[.NET] 微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布</strong></p><p>The .NET micro-kernel framework XiHan.Framework has reached version 5.0.0, codenamed &#x27;Bath of Fire&#x27;. The developer rebuilt the system from the ground up to improve architectural integrity.</p><p>微内核.NET框架XiHan.Framework v5.0.0正式发布，代号“浴火”。开发者此次选择推倒重来，从底层重新设计以优化框架架构。</p><p>Tags: .net · framework · coding</p>",
-      "date_published": "2026-12-05T15:38:02+00:00",
-      "tags": [
-        ".net",
-        "framework",
-        "coding"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4975141-natural-grocers-by-vitamin-cottage-worth-premium?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4975141-natural-grocers-by-vitamin-cottage-worth-premium?source=feed_all_articles",
-      "title": "Natural Grocers by Vitamin Cottage 具备溢价潜力",
-      "content_html": "<p><strong>Natural Grocers by Vitamin Cottage Is Worth A Premium</strong></p><p>Natural Grocers is viewed as an investment with premium potential in the retail sector. The analysis suggests the company&#x27;s business model justifies its current market valuation.</p><p>Natural Grocers被视为零售领域具有溢价潜力的投资标的。分析认为其商业模式的稳定性支撑了目前的市场估值。</p><p>Tags: finance · retail · investment</p>",
-      "date_published": "2026-12-05T15:35:37+00:00",
-      "tags": [
-        "finance",
-        "retail",
-        "investment"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1262461#reply1",
-      "url": "https://www.v2ex.com/t/1262461#reply1",
-      "title": "求助：北京联通宽带有便宜的套餐推荐吗？",
-      "content_html": "<p><strong>[宽带症候群] 请问有大佬知道北京联通宽带有什么便宜的套餐吗？</strong></p><p>The user is looking for affordable China Unicom broadband plans in Beijing due to poor performance from their current provider. They are considering enterprise plans or alternative regional options.</p><p>用户因现有移动网络体验不佳，正寻求北京联通的低价宽带套餐。讨论内容涵盖了政企套餐及异地宽带等潜在解决方案。</p><p>Tags: broadband · beijing · network</p>",
-      "date_published": "2026-12-05T15:33:09+00:00",
-      "tags": [
-        "broadband",
-        "beijing",
-        "network"
-      ],
-      "_category": "TECH"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1262460#reply0",
-      "url": "https://www.v2ex.com/t/1262460#reply0",
-      "title": "分享：现在80%的重装软件工作都已交给AI",
-      "content_html": "<p><strong>[分享发现] 现在 80%的重装软件工作都丢给 ai 了</strong></p><p>Users are increasingly leveraging AI to automate the process of reinstalling software on new machines. By creating custom scripts or &#x27;skills&#x27; saved on Git, users can restore most of their environment quickly.</p><p>用户开始利用AI实现电脑软件重装的自动化，通过将配置提炼为Git脚本，大部分安装任务可自动完成。这种方法极大地简化了设备迁移后的环境恢复过程。</p><p>Tags: ai · automation · productivity</p>",
-      "date_published": "2026-12-05T15:32:34+00:00",
-      "tags": [
-        "ai",
-        "automation",
-        "productivity"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4975140-patterson-uti-better-equipment-still-has-to-earn-its-replacement-cost?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4975140-patterson-uti-better-equipment-still-has-to-earn-its-replacement-cost?source=feed_all_articles",
-      "title": "Patterson-UTI：优质设备仍需证明其置换成本的合理性",
-      "content_html": "<p><strong>Patterson-UTI: Better Equipment Still Has To Earn Its Replacement Cost</strong></p><p>This financial analysis examines whether the operational gains of Patterson-UTI&#x27;s equipment justify their replacement costs. It explores the long-term capital expenditure strategy for the company.</p><p>该财务分析探讨了Patterson-UTI的设备运营收益是否足以抵消其重置成本。文章深入剖析了该公司的长期资本支出策略。</p><p>Tags: finance · stocks · patterson-uti</p>",
-      "date_published": "2026-12-05T15:31:11+00:00",
-      "tags": [
-        "finance",
-        "stocks",
-        "patterson-uti"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4974709-a-ceo-a-day-keeps-the-bear-away?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4974709-a-ceo-a-day-keeps-the-bear-away?source=feed_all_articles",
-      "title": "一位CEO抵挡一只熊市",
-      "content_html": "<p><strong>A CEO A Day Keeps The Bear Away</strong></p><p>The article discusses the impact of strong corporate leadership on navigating market volatility. It argues that the right CEO can protect shareholder value even during bearish conditions.</p><p>文章探讨了卓越的企业领导力如何帮助公司抵御市场波动。观点认为，一位优秀的CEO即便在熊市中也能有效维护股东利益。</p><p>Tags: finance · ceo · market</p>",
-      "date_published": "2026-12-05T15:30:00+00:00",
-      "tags": [
-        "finance",
-        "ceo",
-        "market"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles",
-      "title": "Ionis Pharmaceuticals：股价已反映出 Tryngolza 的重建预期",
-      "content_html": "<p><strong>Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza&#x27;s Rebuild</strong></p><p>Investors have already priced in the potential recovery and restructuring of Ionis Pharmaceuticals&#x27; drug, Tryngolza. Further growth may depend on actual clinical milestones rather than market speculation.</p><p>分析指出，Ionis Pharmaceuticals药物Tryngolza的重建预期已被市场完全消化。未来的增长动力可能更多取决于实际的临床试验进展。</p><p>Tags: finance · biotech · ionis</p>",
-      "date_published": "2026-12-05T15:22:06+00:00",
-      "tags": [
-        "finance",
-        "biotech",
-        "ionis"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4975122-credo-why-im-buying-the-crash?source=feed_all_articles",
-      "url": "https://seekingalpha.com/article/4975122-credo-why-im-buying-the-crash?source=feed_all_articles",
-      "title": "Credo：为什么我选择在崩盘时买入",
-      "content_html": "<p><strong>Credo: Why I&#x27;m Buying The Crash</strong></p><p>A market commentator explains their rationale for buying Credo stock during a recent downturn. They believe the market overreacted, creating a favorable entry point for long-term investors.</p><p>评论员阐述了在Credo股价崩盘时买入的投资逻辑。作者认为市场过度反应，目前是一个适合长期投资者进场的窗口期。</p><p>Tags: finance · stocks · investing</p>",
-      "date_published": "2026-12-05T15:19:33+00:00",
-      "tags": [
-        "finance",
-        "stocks",
-        "investing"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.v2ex.com/t/1262458#reply0",
-      "url": "https://www.v2ex.com/t/1262458#reply0",
-      "title": "生活：关于周末计划冲突的随笔",
-      "content_html": "<p><strong>[生活] 观隔壁周末计划矛盾贴有感</strong></p><p>The author discusses common tensions regarding weekend planning between couples. It suggests various urban and outdoor activities to balance different leisure preferences.</p><p>文章探讨了伴侣间对周末计划的分歧，并建议通过寻找城市公园或户外徒步等平衡性活动来解决矛盾。</p><p>Tags: lifestyle · planning · leisure</p>",
-      "date_published": "2026-12-05T15:13:26+00:00",
-      "tags": [
-        "lifestyle",
-        "planning",
-        "leisure"
-      ],
-      "_category": "WORLD"
-    },
-    {
-      "id": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "title": "如何训练你的机器人：对话 Odyssey CEO Oliver Cameron",
-      "content_html": "<p><strong>How to train your robot, with Odyssey CEO Oliver Cameron</strong></p><p>Odyssey CEO Oliver Cameron discusses the development of &#x27;world models&#x27; for controlling robots at AWS re:Invent. The conversation covers the challenges and future of AI in physical mechanical systems.</p><p>在AWS re:Invent大会上，Odyssey CEO Oliver Cameron介绍了如何构建用于控制机器人的“世界模型”。讨论重点涉及AI在物理机械系统中的应用挑战与未来方向。</p><p>Tags: ai · robotics · odyssey</p>",
-      "date_published": "2026-12-05T15:00:00+00:00",
-      "tags": [
-        "ai",
-        "robotics",
-        "odyssey"
-      ],
-      "_category": "AI"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "title": "厌倦了AI热潮的波动？基金经理建议买入这4只“瓶颈”股票",
-      "content_html": "<p><strong>Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.</strong></p><p>A fund manager suggests investing in &#x27;chokepoint&#x27; companies essential to the AI supply chain. These include TSMC and Japanese robotics firms that hold critical control over hardware production.</p><p>基金经理建议投资者关注AI供应链中的“瓶颈”企业，如台积电及日本机器人公司。这些企业在硬件生产领域掌握着不可替代的关键地位。</p><p>Tags: ai · stocks · investment</p>",
-      "date_published": "2026-12-05T13:31:00+00:00",
-      "tags": [
-        "ai",
-        "stocks",
-        "investment"
-      ],
-      "_category": "FINA"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "title": "新研究：适度饮酒者更长寿，但这可能与财富而非红酒有关",
-      "content_html": "<p><strong>Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.</strong></p><p>A study suggests a link between moderate alcohol consumption and longer lifespans. However, researchers note that wealth, rather than the drink itself, is likely the primary contributing factor.</p><p>一项新研究表明适度饮酒与长寿相关。然而，研究人员指出，财富水平可能才是影响寿命的核心变量，而非酒精本身。</p><p>Tags: science · health · research</p>",
-      "date_published": "2026-12-05T13:30:00+00:00",
-      "tags": [
-        "science",
-        "health",
-        "research"
-      ],
-      "_category": "SCI"
-    },
-    {
-      "id": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "title": "沃伦·巴菲特离世后，伯克希尔·哈撒韦的未来之路如何？",
-      "content_html": "<p><strong>Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan</strong></p><p>Following the passing of Warren Buffett, market observers are analyzing the future stability and strategy of Berkshire Hathaway. The report highlights potential shifts in leadership and investment philosophy.</p><p>沃伦·巴菲特离世后，市场持续关注伯克希尔·哈撒韦的未来走向。分析指出公司在领导层更替和投资策略上可能面临转型。</p><p>Tags: finance · buffett · berkshire</p>",
-      "date_published": "2026-12-05T13:24:00+00:00",
-      "tags": [
-        "finance",
-        "buffett",
-        "berkshire"
-      ],
-      "_category": "FINA"
     }
   ]
 }
