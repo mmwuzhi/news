@@ -6,7 +6,271 @@
 <atom:link href="https://news.wuwuwu.cc/feed.xml" rel="self" type="application/rss+xml"/>
 <description>每日中英双语科技与世界新闻摘要 · summarized by Gemini</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 15 Dec 2026 03:03:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 02:44:47 +0000</lastBuildDate>
+<item>
+<title>程序员：面对AI提效后的测试瓶颈，大家有什么好的解决建议？</title>
+<link>https://www.v2ex.com/t/1265085#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1265085#reply0</guid>
+<pubDate>Wed, 16 Dec 2026 02:43:55 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[程序员] 有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。</strong></p><p>A developer is struggling with testing bottlenecks in complex, branch-heavy business logic. They are seeking advice on transitioning from traditional manual testing to effective automated integration and UI testing.</p><p>程序员面对业务逻辑复杂导致的测试效率低下问题，正在寻求从传统测试向自动化测试转型的经验与建议。</p><p>Tags: testing · automation · programming</p>]]></description>
+</item>
+<item>
+<title>健身：久未锻炼后切忌盲目上强度，髋关节内收肌劳损经历分享</title>
+<link>https://www.v2ex.com/t/1265084#reply1</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1265084#reply1</guid>
+<pubDate>Wed, 16 Dec 2026 02:39:35 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>[健身] 太久没练某个部位的话，再练的时候还是不要一下子上太大强度。上周日练了下髋关节内收，今天凌晨三点多直接给我疼醒了。下半夜反复疼醒。。平躺、侧卧、趴着都不行，大腿内侧根部疼。现在坐在工位上还在疼。</strong></p><p>The user shares a painful experience of returning to exercise after a long break, which led to severe hip adductor muscle strain. They warn against jumping back into high-intensity training too quickly.</p><p>用户分享了因长期不运动后突然进行大强度训练导致髋关节受伤的经历，提醒大家运动需循序渐进。</p><p>Tags: fitness · health · exercise</p>]]></description>
+</item>
+<item>
+<title>问与答：有没有适合做游戏背景音频制作的大模型？</title>
+<link>https://www.v2ex.com/t/1265083#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1265083#reply0</guid>
+<pubDate>Wed, 16 Dec 2026 02:36:01 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>[问与答] 有没有适合做游戏背景音频制作的大模型</strong></p><p>The user is looking for a large AI model capable of generating game background audio. They prefer a model that supports API integration for skill-based applications.</p><p>用户寻求能够通过API调用并生成游戏背景音乐的大模型，以集成到现有应用中。</p><p>Tags: ai · gamedev · audio</p>]]></description>
+</item>
+<item>
+<title>特朗普在G20峰会闭幕时为与普京的关系辩护</title>
+<link>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Wed, 16 Dec 2026 02:34:59 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Trump closes G20 summit by defending relationship with Putin</strong></p><p>The two-day G20 summit highlighted significant disagreements between the US and its allies on several key issues. The gathering will move to the UK for next year&#x27;s session.</p><p>G20峰会闭幕，期间暴露了美国与其盟友在多个议题上的严重分歧。下一届峰会将在英国举行。</p><p>Tags: g20 · trump · politics</p>]]></description>
+</item>
+<item>
+<title>分享创造：我开发了一个名为EnvMaster的macOS环境变量管理小工具</title>
+<link>https://www.v2ex.com/t/1265082#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1265082#reply0</guid>
+<pubDate>Wed, 16 Dec 2026 02:34:48 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 我做了一个用来管理环境变量的客户端小工具：EnvMaster，想分享给大家</strong></p><p>EnvMaster is a new macOS tool designed to manage environment variables without manually editing config files. It features grouping, secure local input, and AI-assisted configuration.</p><p>开发者推出EnvMaster，这是一款旨在通过图形界面简化macOS环境变量管理的工具，支持多环境分组与安全录入。</p><p>Tags: macos · rust · tools</p>]]></description>
+</item>
+<item>
+<title>程序员：大家能推荐一些目前好用且省心的编程模型吗？</title>
+<link>https://www.v2ex.com/t/1265079#reply1</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1265079#reply1</guid>
+<pubDate>Wed, 16 Dec 2026 02:30:35 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>[程序员] 各位巨佬，可以推荐一下目前比较好用的编程模型嘛？</strong></p><p>A developer reports frustration with DeepSeek V4.1-flash&#x27;s performance regarding code vulnerabilities and logical gaps. They are seeking a more reliable and intelligent programming model for their tasks.</p><p>开发者抱怨DeepSeek模型代码漏洞多且理解力不足，希望寻求更智能、更稳定的编程助手模型。</p><p>Tags: llm · coding · deepseek</p>]]></description>
+</item>
+<item>
+<title>PayPal赢得竞标，Fiserv获得折扣：现在是转向Fiserv的时候了</title>
+<link>https://seekingalpha.com/article/4978128-paypal-got-the-bid-fiserv-got-the-discount-time-to-switch-to-fiserv?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4978128-paypal-got-the-bid-fiserv-got-the-discount-time-to-switch-to-fiserv?source=feed_all_articles</guid>
+<pubDate>Wed, 16 Dec 2026 02:30:30 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>PayPal Got The Bid, Fiserv Got The Discount - Time To Switch To Fiserv</strong></p><p>The article discusses the financial implications of PayPal&#x27;s successful bid and the subsequent discount provided to Fiserv. It suggests that investors should consider switching their focus to Fiserv.</p><p>文章分析了PayPal竞标成功及Fiserv获得折扣后的财务影响，建议投资者关注Fiserv的投资价值。</p><p>Tags: paypal · fiserv · investing</p>]]></description>
+</item>
+<item>
+<title>Fulton Financial的近期回调很大程度上是市场驱动的</title>
+<link>https://seekingalpha.com/article/4978127-fulton-financial-recent-correction-is-largely-market-driven?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4978127-fulton-financial-recent-correction-is-largely-market-driven?source=feed_all_articles</guid>
+<pubDate>Wed, 16 Dec 2026 02:16:04 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Fulton Financial&#x27;s Recent Correction Is Largely Market-Driven</strong></p><p>The recent stock price correction for Fulton Financial is attributed primarily to broader market trends rather than internal performance issues. Analysts remain focused on external market variables affecting the company.</p><p>分析认为Fulton Financial的股价回调主要由市场整体波动引起，而非公司内部问题。</p><p>Tags: finance · stocks · fulton</p>]]></description>
+</item>
+<item>
+<title>退休后拥有300万美元却感到内疚？理财专家的自我剖析</title>
+<link>https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories</guid>
+<pubDate>Wed, 16 Dec 2026 02:15:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?</strong></p><p>A retired couple with $3 million in assets struggles with feelings of guilt despite their financial success. The wife, a former finance professional, reflects on why their secure retirement feels unsettling.</p><p>一对拥有300万美元储蓄的退休夫妇表达了对财务成功后的负罪感，文章探讨了这种心理压力背后的原因。</p><p>Tags: finance · retirement · psychology</p>]]></description>
+</item>
+<item>
+<title>Assembly Biosciences在HDV结果公布前股价被低估</title>
+<link>https://seekingalpha.com/article/4978126-assembly-biosciences-looks-cheap-ahead-of-its-hdv-results?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4978126-assembly-biosciences-looks-cheap-ahead-of-its-hdv-results?source=feed_all_articles</guid>
+<pubDate>Wed, 16 Dec 2026 02:04:53 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Assembly Biosciences Looks Cheap Ahead Of Its HDV Results</strong></p><p>Assembly Biosciences is seen as an undervalued investment opportunity ahead of its upcoming HDV trial data release. Market sentiment remains cautious but optimistic about potential clinical breakthroughs.</p><p>市场分析指出，在HDV临床试验结果发布前，Assembly Biosciences的股票表现出被低估的迹象。</p><p>Tags: biotech · stocks · finance</p>]]></description>
+</item>
+<item>
+<title>Absci Corporation探讨ABS-201治疗斑秃的初期试验数据</title>
+<link>https://seekingalpha.com/article/4978131-absci-corporation-absi-discusses-interim-headline-trial-data-for-absminus-201-in-pattern-hair?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4978131-absci-corporation-absi-discusses-interim-headline-trial-data-for-absminus-201-in-pattern-hair?source=feed_all_articles</guid>
+<pubDate>Wed, 16 Dec 2026 02:03:22 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss - Slideshow</strong></p><p>Absci Corporation has presented interim data from its HEADLINE trial for the drug ABS-201. The focus is on the efficacy of this new treatment for pattern hair loss.</p><p>Absci公司披露了ABS-201药物在治疗斑秃方面的中期临床试验数据，引发市场关注。</p><p>Tags: biotech · science · medicine</p>]]></description>
+</item>
+<item>
+<title>Albany International分析师及投资者日活动摘要</title>
+<link>https://seekingalpha.com/article/4978130-albany-innovative-materials-inc-ain-albany-international-corp-analyst-investor-day-slideshow?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4978130-albany-innovative-materials-inc-ain-albany-international-corp-analyst-investor-day-slideshow?source=feed_all_articles</guid>
+<pubDate>Wed, 16 Dec 2026 02:02:49 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Albany Innovative Materials, Inc. (AIN) Albany International Corp. - Analyst/Investor Day - Slideshow</strong></p><p>Albany International held its annual analyst and investor day, presenting new insights into its innovative materials business. The session focused on long-term strategy and growth prospects.</p><p>Albany International举办了分析师与投资者日活动，重点介绍了公司在新材料领域的创新战略与增长前景。</p><p>Tags: finance · investor · industry</p>]]></description>
+</item>
+<item>
+<title>G20峰会揭示特朗普与盟友在俄罗斯问题上的分歧</title>
+<link>https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Wed, 16 Dec 2026 01:44:27 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>G20 exposes rifts between Trump and allies on Russia</strong></p><p>The BBC reports on significant tensions emerging between the US and its allies during the G20 summit. The disagreements center primarily on foreign policy approaches toward Russia.</p><p>报道指出G20峰会期间，美国与其盟友在对待俄罗斯的外交政策上出现了明显的立场冲突。</p><p>Tags: g20 · trump · russia</p>]]></description>
+</item>
+<item>
+<title>英伟达股价在不到50个交易日内下跌50%</title>
+<link>https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories</guid>
+<pubDate>Wed, 16 Dec 2026 01:35:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’</strong></p><p>Nvidia&#x27;s stock has faced a steep decline, losing half its value in less than 50 trading days. Analysts suggest investors remain patient as the company navigates a volatile market.</p><p>英伟达股价在短时间内遭遇腰斩，分析师建议投资者在市场剧烈波动下保持耐心。</p><p>Tags: nvidia · stocks · finance</p>]]></description>
+</item>
+<item>
+<title>派早报：问界新M7上市、DeepSeek V4.1 Flash-1214发布</title>
+<link>https://sspai.com/post/120800</link>
+<guid isPermaLink="true">https://sspai.com/post/120800</guid>
+<pubDate>Wed, 16 Dec 2026 01:30:35 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等</strong></p><p>This daily brief covers major tech news including the launch of the AITO M7 and the release of DeepSeek V4.1 Flash. Other items include new music models from Google and emergency alert features.</p><p>今日早报汇总了问界新M7发布、DeepSeek新模型上线以及Google音乐模型等科技要闻。</p><p>Tags: tech · news · summaries</p>]]></description>
+</item>
+<item>
+<title>LG展示下一代RGB LED电视，天蓝色成为核心竞争力</title>
+<link>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</link>
+<guid isPermaLink="true">https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</guid>
+<pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Sky blue is the future of LG’s RGB LED TVs</strong></p><p>LG is set to debut its new 116-inch Quad Color Micro LED TV at CES 2027. The display introduces a cyan light source to enhance color accuracy and depth.</p><p>LG将在CES 2027展示其新型四色Micro LED电视，通过增加青色光源提升显示效果。</p><p>Tags: lg · led · display</p>]]></description>
+</item>
+<item>
+<title>Rtings发现电视固件包含其公司名称，疑似存在针对测试的作弊行为</title>
+<link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
+<pubDate>Wed, 16 Dec 2026 00:26:59 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</strong></p><p>Testing site Rtings has uncovered evidence of TV firmware tailored to recognize their testing procedures. This suggests manufacturers may be optimizing performance specifically to skew test results.</p><p>测评机构Rtings发现电视固件中存在针对其测试流程的特殊优化，怀疑厂商存在测试作弊行为。</p><p>Tags: tech · testing · fraud</p>]]></description>
+</item>
+<item>
+<title>在台湾发现世界最古老的咸水鳄鱼化石</title>
+<link>https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Wed, 16 Dec 2026 00:01:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>World’s oldest saltwater crocodile fossil found in Taiwan</strong></p><p>The discovery of a saltwater crocodile jawbone fragment in Taiwan dates the species back over 400,000 years. This finding significantly expands the known geographical range and history of these predators.</p><p>台湾发现的一块鳄鱼化石证明咸水鳄的历史可追溯至40万年前，并拓宽了对其栖息范围的认知。</p><p>Tags: paleontology · science · taiwan</p>]]></description>
+</item>
+<item>
+<title>裸鼹鼠可以通过皮肤呼吸</title>
+<link>https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Wed, 16 Dec 2026 00:01:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>Naked mole rats can breathe through their skin</strong></p><p>Scientists have discovered that naked mole rats obtain a significant portion of their oxygen through their skin. This unique adaptation distinguishes them from most other mammals.</p><p>研究发现裸鼹鼠具备通过皮肤吸收氧气的独特生理机制，这在哺乳动物中十分罕见。</p><p>Tags: biology · science · animals</p>]]></description>
+</item>
+<item>
+<title>Gemini决策2：Hacker News讨论摘要</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
+<pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>Gemini Decision 2</strong></p><p>This discussion thread explores the second phase of Google Gemini&#x27;s decision-making capabilities. Users share technical insights and feedback on recent updates to the model.</p><p>Hacker News讨论了关于Google Gemini决策能力的最新进展及相关技术反馈。</p><p>Tags: gemini · google · ai</p>]]></description>
+</item>
+<item>
+<title>Gemini的计算机操作功能现已在Mac上免费提供</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</guid>
+<pubDate>Tue, 15 Dec 2026 21:45:14 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>Gemini’s computer use is now free on Mac</strong></p><p>Google has expanded its Gemini macOS app to include free computer use capabilities. Users can now automate desktop tasks like extracting data from PDFs directly from their chat window.</p><p>Google在macOS版Gemini中免费推出了计算机自动操作功能，可协助用户处理文档处理等桌面任务。</p><p>Tags: ai · macos · automation</p>]]></description>
+</item>
+<item>
+<title>俄乌两国开始进行战争中最大规模的战俘交换</title>
+<link>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Tue, 15 Dec 2026 21:32:38 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Russia and Ukraine begin largest prisoner exchange of the war</strong></p><p>Russia and Ukraine have commenced a major prisoner exchange, the largest since the start of the conflict. The first phase of the swap took place in Belarus following recent talks.</p><p>俄乌双方在白俄罗斯进行了战争爆发以来最大规模的战俘交换，此前双方达成了相关协议。</p><p>Tags: ukraine · russia · war</p>]]></description>
+</item>
+<item>
+<title>《纽约时报》与Google达成AI内容许可协议</title>
+<link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
+<guid isPermaLink="true">https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</guid>
+<pubDate>Tue, 15 Dec 2026 21:09:49 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>The New York Times reaches AI licensing deal with Google</strong></p><p>The New York Times has signed a multi-year deal allowing Google to train its AI models on the publication&#x27;s content. This partnership includes the use of summaries and excerpts in AI products.</p><p>《纽约时报》与Google签署多年期协议，允许后者利用其内容训练AI模型并在产品中进行摘录与总结。</p><p>Tags: nyt · google · licensing</p>]]></description>
+</item>
+<item>
+<title>隐私与安全公告：Health100个人健康记录隐私政策</title>
+<link>https://www.health100.com/phr_privacy_policy</link>
+<guid isPermaLink="true">https://www.health100.com/phr_privacy_policy</guid>
+<pubDate>Tue, 15 Dec 2026 20:48:44 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</strong></p><p>This notice outlines the privacy protections and data handling policies for Health100&#x27;s personal health records. Users are encouraged to review how their sensitive medical information is managed.</p><p>Health100发布个人健康记录隐私政策说明，旨在告知用户其敏感医疗数据的存储与处理方式。</p><p>Tags: privacy · health · security</p>]]></description>
+</item>
+<item>
+<title>Skylight智能日历回归年度最低价</title>
+<link>https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal</link>
+<guid isPermaLink="true">https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal</guid>
+<pubDate>Tue, 15 Dec 2026 20:30:00 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Skylight’s latest smart calendars have returned to their best price of the year</strong></p><p>The 15-inch Skylight Calendar 2 is currently on sale at its lowest price ever. This smart home device is being promoted as a practical tool for organizing family schedules in 2027.</p><p>Skylight智能日历现已降至年度最低价，作为家庭日程管理设备，此促销备受关注。</p><p>Tags: smartdevice · deals · calendar</p>]]></description>
+</item>
+<item>
+<title>PS5版《侠盗猎车手6》首次开启折扣优惠</title>
+<link>https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale</link>
+<guid isPermaLink="true">https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale</guid>
+<pubDate>Tue, 15 Dec 2026 19:33:05 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Grand Theft Auto VI on PS5 is discounted for the first time</strong></p><p>For the first time since its launch, Grand Theft Auto VI is available at a discounted price for PS5. The deal is currently being offered via retailer Woot for digital codes.</p><p>PS5版《侠盗猎车手6》首次推出折扣活动，目前通过零售商Woot提供数字代码购买优惠。</p><p>Tags: gaming · gta6 · ps5</p>]]></description>
+</item>
+<item>
+<title>Anthropic：人类已无法跟上AI的发展速度</title>
+<link>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Tue, 15 Dec 2026 18:02:43 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>Point at which humans can no longer keep pace with AI has begun, Anthropic says</strong></p><p>Anthropic co-founder Jack Clark states that the &#x27;singularity&#x27; phase in AI development has begun. He argues that AI&#x27;s evolution is now surpassing the pace at which humans can adapt.</p><p>Anthropic联合创始人表示，AI已进入“奇点”阶段，其发展速度已超越人类的跟进能力。</p><p>Tags: ai · anthropic · singularity</p>]]></description>
+</item>
+<item>
+<title>判断力泡沫：为什么超级AI时代人类的判断依然重要</title>
+<link>https://openai.com/index/the-judgement-bubble</link>
+<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>The judgement bubble</strong></p><p>This blog post examines the value of human judgment in an era dominated by advanced AI. It argues that while AI provides advice, the ultimate decision-making remains a uniquely human capability.</p><p>OpenAI博客探讨了在超级AI时代人类判断力的重要性，强调决策最终仍取决于人类经验。</p><p>Tags: openai · ai · judgment</p>]]></description>
+</item>
+<item>
+<title>动态怪异机器编程：利用GPT-6分析NGINX漏洞</title>
+<link>https://openai.com/index/dynamic-weird-machine-programming</link>
+<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>Dynamic Weird Machine Programming</strong></p><p>OpenAI details how they used GPT-6 Cyber to uncover vulnerabilities in NGINX. The study shows that certain system flaws are more exploitable than previously assumed through dynamic analysis.</p><p>OpenAI利用GPT-6对NGINX漏洞进行深度分析，发现系统漏洞往往比预想中更容易被利用。</p><p>Tags: ai · cybersecurity · nginx</p>]]></description>
+</item>
+<item>
+<title>气候研究：船舶污染减排产生的“副作用”加剧了变暖</title>
+<link>https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>Cleaning up ships’ pollution caused even more warming than we thought</strong></p><p>New research suggests that climate models underestimated the warming impact of reducing sulphur emissions from ships. The cleanup of shipping fuel inadvertently unmasked significant greenhouse effects.</p><p>研究发现船舶硫排放减少带来的气候效应被严重低估，这种减排反而意外加剧了全球变暖。</p><p>Tags: climate · environment · science</p>]]></description>
+</item>
+<item>
+<title>德国AfD党官员计划设立办公室组织“再移民”计划</title>
+<link>https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Tue, 15 Dec 2026 17:02:38 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>AfD premier plans office to organise &#x27;remigration&#x27; from eastern German state</strong></p><p>A local AfD leader in Saxony-Anhalt has announced controversial plans to create an office dedicated to &#x27;remigration&#x27;. This move has sparked significant political debate regarding migration policy.</p><p>德国AfD党官员在萨克森-安哈尔特州提出设立“再移民”办公室的计划，引发了激烈的政治争议。</p><p>Tags: germany · politics · migration</p>]]></description>
+</item>
+<item>
+<title>隐身场技术：无需遮盖即可实现物体隐形</title>
+<link>https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>Invisibility fields could make objects disappear without a cloak</strong></p><p>Scientists have developed electromagnetic fields capable of manipulating light to make objects disappear. This breakthrough moves beyond traditional cloaking materials toward field-based invisibility.</p><p>科学家开发出利用电磁场操控光线的技术，使物体无需遮盖即可实现隐形，技术取得重大突破。</p><p>Tags: physics · science · tech</p>]]></description>
+</item>
+<item>
+<title>人类祖先的冬日盛宴：重现古人类觅食技巧</title>
+<link>https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>How I created a winter feast using the foraging techniques of ancient humans</strong></p><p>Writer Benjamin Taub explores ancient foraging techniques to create a winter feast. The experiment sheds light on the sophisticated knowledge early humans possessed about edible plants.</p><p>作者通过重现古人类的觅食技巧制作冬日盛宴，展示了人类祖先在自然生存方面的精湛智慧。</p><p>Tags: history · science · anthropology</p>]]></description>
+</item>
 <item>
 <title>AI 时代已经没有人关注软件质量了吗？</title>
 <link>https://www.v2ex.com/t/1264768#reply2</link>
@@ -1342,270 +1606,6 @@
 <pubDate>Wed, 09 Dec 2026 20:30:00 +0000</pubDate>
 <category>TECH</category>
 <description><![CDATA[<p><strong>The Verge’s 2026 gift guide for dads</strong></p><p>The Verge has curated a list of memorable gift ideas for dads in 2026, moving away from traditional choices like ties. The guide focuses on unique items that offer genuine utility and appreciation.</p><p>The Verge策划了一份2026年父亲节礼物指南，摒弃了领带等传统选择。指南重点关注那些既有实用价值又能体现心意的独特礼物。</p><p>Tags: shopping · giftguide · lifestyle</p>]]></description>
-</item>
-<item>
-<title>这是确保节日礼物准时送达的邮寄截止日期</title>
-<link>https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex</link>
-<guid isPermaLink="true">https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex</guid>
-<pubDate>Wed, 09 Dec 2026 20:00:00 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Here are the shipping deadlines to send your holiday gifts on time</strong></p><p>Shipping carriers have released their holiday deadlines to ensure packages arrive on time. Consumers are advised to plan ahead to avoid last-minute rushes at post offices.</p><p>快递公司已发布节日运输截止日期，以确保包裹准时送达。建议消费者提前规划，以避免在邮局出现最后一刻的拥堵。</p><p>Tags: holiday · shipping · logistics</p>]]></description>
-</item>
-<item>
-<title>YouTube现在向不同用户展示不同的缩略图</title>
-<link>https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails</link>
-<guid isPermaLink="true">https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails</guid>
-<pubDate>Wed, 09 Dec 2026 19:47:51 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>YouTube now shows different thumbnails to different people</strong></p><p>YouTube is rolling out a new feature allowing creators to upload multiple thumbnails for a single video. The platform will then dynamically show the version that resonates best with each specific viewer.</p><p>YouTube正在推出一项新功能，允许创作者为单个视频上传多个缩略图。平台将动态展示最能引起特定观众共鸣的版本。</p><p>Tags: youtube · media · algorithms</p>]]></description>
-</item>
-<item>
-<title>Anker 140W充电器可同时为四台设备供电，售价降至60美元</title>
-<link>https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale</link>
-<guid isPermaLink="true">https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale</guid>
-<pubDate>Wed, 09 Dec 2026 19:30:00 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Anker’s 140W charger can power four gadgets at once, and it’s down to $60</strong></p><p>Anker&#x27;s high-capacity 140W charger is now available at a significant discount for holiday travelers. This multi-port adapter helps users consolidate their charging equipment into one compact device.</p><p>Anker的大功率140W充电器目前为节日旅行者提供了大幅折扣。这款多端口适配器可以帮助用户将充电设备简化为一个紧凑的装置。</p><p>Tags: anker · hardware · deals</p>]]></description>
-</item>
-<item>
-<title>戴安娜王妃标志性的“复仇裙”以580万美元在纽约拍卖成交</title>
-<link>https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Wed, 09 Dec 2026 19:29:10 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $5.8m at New York auction</strong></p><p>The famous &#x27;revenge dress&#x27; worn by Princess Diana has been auctioned for a record-breaking $5.8 million in New York. The garment became iconic following its appearance after the breakdown of her marriage.</p><p>戴安娜王妃所穿的著名“复仇裙”在纽约以破纪录的580万美元拍卖成交。这件衣服在她的婚姻破裂后因其公开亮相而成为了标志性服饰。</p><p>Tags: diana · auction · fashion</p>]]></description>
-</item>
-<item>
-<title>卢比奥称泽连斯基质疑特朗普的支持是“忘恩负义”</title>
-<link>https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Wed, 09 Dec 2026 19:25:51 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Rubio calls Ukraine&#x27;s Zelensky &#x27;ungrateful&#x27; for questioning Trump&#x27;s support</strong></p><p>Senator Rubio criticized Ukrainian President Zelensky for questioning the Trump administration&#x27;s commitment to the war effort. The comments highlight the growing friction between the two sides regarding foreign aid.</p><p>卢比奥参议员批评乌克兰总统泽连斯基质疑特朗普政府对战争的支持。这些言论凸显了双方在对外援助问题上日益加剧的摩擦。</p><p>Tags: ukraine · trump · politics</p>]]></description>
-</item>
-<item>
-<title>[宽带症候群] 上海 iptv 有无线的吗</title>
-<link>https://www.v2ex.com/t/1263473#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1263473#reply0</guid>
-<pubDate>Wed, 09 Dec 2026 19:21:00 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[宽带症候群] 上海 iptv 有无线的吗</strong></p><p>A user is inquiring about wireless options for IPTV services in Shanghai. They are currently struggling with limited wiring infrastructure in their home.</p><p>一位用户正在咨询上海IPTV服务的无线选项。他们目前正面临家中布线基础设施有限的困扰。</p><p>Tags: iptv · network · shanghai</p>]]></description>
-</item>
-<item>
-<title>免费的证明</title>
-<link>https://elm-lang.org/news/proofs-for-free</link>
-<guid isPermaLink="true">https://elm-lang.org/news/proofs-for-free</guid>
-<pubDate>Wed, 09 Dec 2026 18:22:51 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Proofs for Free</strong></p><p>This article delves into the mathematical and computational concepts of generating proofs without traditional overhead. It invites discussion on formal methods and optimization in software.</p><p>本文深入探讨了在没有传统开销的情况下生成证明的数学和计算概念。文章邀请读者就软件中的形式化方法和优化进行讨论。</p><p>Tags: math · logic · computation</p>]]></description>
-</item>
-<item>
-<title>OpenAI与Moonshot合作，引入早期干预以防止暴力伤害</title>
-<link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-<guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
-<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</strong></p><p>OpenAI has partnered with Moonshot to implement new safety measures in ChatGPT. These include in-chat warnings and temporary account pauses designed to mitigate potential violence-related harm.</p><p>OpenAI与Moonshot合作，在ChatGPT中实施新的安全措施。这些措施包括聊天内警告和临时账户暂停，旨在减轻潜在的暴力伤害。</p><p>Tags: openai · safety · ai</p>]]></description>
-</item>
-<item>
-<title>果蝇幼虫可能是葡萄酒酿造的重要部分</title>
-<link>https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Fruit fly maggots may be a vital part of wine-making</strong></p><p>Research suggests that fruit fly maggots play a surprising role in the winemaking process. They appear to help improve yeast levels, which facilitates the alcohol fermentation process.</p><p>研究表明，果蝇幼虫在酿酒过程中起到了令人惊讶的作用。它们似乎有助于提高酵母水平，从而促进酒精发酵过程。</p><p>Tags: science · biology · wine</p>]]></description>
-</item>
-<item>
-<title>Tom Gauld关于神秘科学聚会的漫画</title>
-<link>https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Tom Gauld on a mysterious scientific gathering</strong></p><p>Cartoonist Tom Gauld provides a witty look at a mysterious scientific gathering. The comic reflects on the peculiar culture and atmosphere of academic conferences.</p><p>漫画家Tom Gauld幽默地描绘了一个神秘的科学聚会。漫画反映了学术会议独特的文化和氛围。</p><p>Tags: cartoon · science · humor</p>]]></description>
-</item>
-<item>
-<title>以猫为基础的地震预警系统是地震学的未来吗？</title>
-<link>https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Is a cat-based warning system for earthquakes the future of seismology?</strong></p><p>A viral video of a cat sensing an earthquake before human alerts has sparked curiosity. Scientists remain skeptical about the reliability of using pet behavior for seismic prediction.</p><p>一段猫在人类预警前感知地震的病毒式视频引发了好奇心。科学家们对利用宠物行为进行地震预测的可靠性仍持怀疑态度。</p><p>Tags: science · earthquake · pets</p>]]></description>
-</item>
-<item>
-<title>Twisteddoodles关于礼物安全标签的漫画</title>
-<link>https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Twisteddoodles on safety labels for gifts</strong></p><p>The latest comic strip from Twisteddoodles humorously examines the complexities and warnings found on modern gift packaging. It highlights the often confusing nature of consumer product labels.</p><p>Twisteddoodles的最新连环漫画幽默地审视了现代礼品包装上复杂的警告标签。它突出了消费品标签经常让人困惑的本质。</p><p>Tags: cartoon · humor · lifestyle</p>]]></description>
-</item>
-<item>
-<title>马自达与OpenAI如何通过Astra重塑汽车设计</title>
-<link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-<guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>How Mazda and OpenAI are rethinking automotive design with Astra</strong></p><p>Mazda and OpenAI are collaborating on AI agents for automotive design and simulation. This partnership focuses on optimizing crash components and aerodynamics to enhance vehicle performance.</p><p>马自达和OpenAI正在合作开发用于汽车设计和模拟的AI代理。这一合作专注于优化碰撞组件和空气动力学，以提升车辆性能。</p><p>Tags: mazda · openai · automotive</p>]]></description>
-</item>
-<item>
-<title>Theta – 一个直接通过神经网络权重训练的基础模型</title>
-<link>https://weightspacelabs.ai/theta/</link>
-<guid isPermaLink="true">https://weightspacelabs.ai/theta/</guid>
-<pubDate>Wed, 09 Dec 2026 14:59:58 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Theta – A foundation model trained on neural network weights directly</strong></p><p>Researchers have introduced Theta, a new type of foundation model that learns directly from neural network weight data. This approach represents a novel shift in how models are trained and optimized.</p><p>研究人员引入了Theta，这是一种直接从神经网络权重数据学习的新型基础模型。这种方法代表了模型训练和优化方式的一种新颖转变。</p><p>Tags: ai · neuralnetworks · theta</p>]]></description>
-</item>
-<item>
-<title>一份预测AI在2030年前毁灭的里程碑报告：我们核查了其进展</title>
-<link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</guid>
-<pubDate>Wed, 09 Dec 2026 14:54:05 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>A landmark report forecast AI doom by 2030. We checked if it’s on track</strong></p><p>MIT Tech Review examines a 2025 report that predicted AI development paths leading up to 2030. The analysis checks the accuracy of these long-term forecasts against current AI technological trajectories.</p><p>麻省理工科技评论审视了一份预测2030年前AI发展路径的2025年报告。分析将这些长期预测的准确性与当前AI技术轨迹进行了比对。</p><p>Tags: ai · report · mit</p>]]></description>
-</item>
-<item>
-<title>美元通用：随着消费者压力增大，仍在取得进展</title>
-<link>https://seekingalpha.com/article/4975949-dollar-general-still-gaining-ground-as-consumer-pressure-builds?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4975949-dollar-general-still-gaining-ground-as-consumer-pressure-builds?source=feed_all_articles</guid>
-<pubDate>Tue, 08 Dec 2026 19:10:25 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Dollar General: Still Gaining Ground As Consumer Pressure Builds</strong></p><p>Dollar General shows resilience despite rising economic pressure on its consumer base. Analysts observe the company continues to capture market share effectively.</p><p>尽管消费者面临日益增长的经济压力，美元通用仍表现出韧性。分析师指出该公司持续有效地扩大了市场份额。</p><p>Tags: dollar-general · retail · market</p>]]></description>
-</item>
-<item>
-<title>通胀可能已经见顶的四个原因</title>
-<link>https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories</guid>
-<pubDate>Tue, 08 Dec 2026 19:05:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>4 reasons why inflation may have peaked</strong></p><p>Bond giant Pimco suggests that inflation may have reached its peak. Investors are advised to evaluate the potential shifts in economic indicators.</p><p>债券巨头品浩认为通胀可能已经见顶。建议投资者重新评估经济指标的潜在变化。</p><p>Tags: inflation · pimco · economy</p>]]></description>
-</item>
-<item>
-<title>Broadridge金融解决方案公司分析师/投资者日幻灯片</title>
-<link>https://seekingalpha.com/article/4975970-broadridge-financial-solutions-inc-br-analyst-investor-day-slideshow?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4975970-broadridge-financial-solutions-inc-br-analyst-investor-day-slideshow?source=feed_all_articles</guid>
-<pubDate>Tue, 08 Dec 2026 19:03:43 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Broadridge Financial Solutions, Inc. (BR) Analyst/Investor Day - Slideshow</strong></p><p>Broadridge Financial Solutions shared strategic insights during their investor day presentation. The slides outline the company&#x27;s long-term growth and operational focus.</p><p>Broadridge金融解决方案公司在投资者日展示了战略洞察。幻灯片概述了公司的长期增长和运营重点。</p><p>Tags: broadridge · finance · investor</p>]]></description>
-</item>
-<item>
-<title>类似perijove的Covid变异株在持续感染者中出现</title>
-<link>https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Covid variants like perijove emerge in people with persistent infections</strong></p><p>New Covid-19 variants like perijove are emerging within immunocompromised individuals known as super-evolvers. These persistent infections provide a unique environment for viral mutation.</p><p>像perijove这样的新冠新变异株正在免疫受损的“超级进化者”中出现。这些持续性感染为病毒突变提供了独特环境。</p><p>Tags: covid · virus · health</p>]]></description>
-</item>
-<item>
-<title>与Megaspeed相关的高管因向中国转移价值数十亿的英伟达芯片被起诉</title>
-<link>https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Tue, 08 Dec 2026 18:58:15 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China</strong></p><p>A Singaporean firm executive faces charges for allegedly smuggling high-end Nvidia chips to China. The case highlights ongoing tensions regarding international chip export controls.</p><p>一家新加坡公司的高管因涉嫌将高端英伟达芯片走私到中国而面临指控。此案凸显了有关国际芯片出口管制的持续紧张局势。</p><p>Tags: nvidia · china · export</p>]]></description>
-</item>
-<item>
-<title>美国司法部起诉3人走私英伟达芯片至中国，均非该公司员工</title>
-<link>https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories</guid>
-<pubDate>Tue, 08 Dec 2026 18:58:00 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.</strong></p><p>U.S. officials have charged three individuals with bypassing export rules to supply restricted Nvidia chips to China. The suspects are independent of the chip manufacturer.</p><p>美国官员指控三人绕过出口规定，向中国供应受限的英伟达芯片。嫌疑人与该芯片制造商无隶属关系。</p><p>Tags: nvidia · legal · export</p>]]></description>
-</item>
-<item>
-<title>高盛集团在高盛2026美国金融服务大会上的演讲记录</title>
-<link>https://seekingalpha.com/article/4975903-the-goldman-sachs-group-inc-gs-presents-at-goldman-sachs-2026-u-s-financial-services?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4975903-the-goldman-sachs-group-inc-gs-presents-at-goldman-sachs-2026-u-s-financial-services?source=feed_all_articles</guid>
-<pubDate>Tue, 08 Dec 2026 18:55:12 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>The Goldman Sachs Group, Inc. (GS) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript</strong></p><p>Goldman Sachs executives discussed future outlooks at the 2026 financial services conference. The transcript provides key details on the firm&#x27;s strategic positioning.</p><p>高盛高管在2026年金融服务大会上探讨了未来展望。演讲实录提供了公司战略定位的关键细节。</p><p>Tags: goldman-sachs · finance · transcript</p>]]></description>
-</item>
-<item>
-<title>道富银行在高盛2026美国金融服务大会上的演讲记录</title>
-<link>https://seekingalpha.com/article/4975964-state-street-corporation-stt-presents-at-goldman-sachs-2026-u-s-financial-services-conference?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4975964-state-street-corporation-stt-presents-at-goldman-sachs-2026-u-s-financial-services-conference?source=feed_all_articles</guid>
-<pubDate>Tue, 08 Dec 2026 18:55:10 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>State Street Corporation (STT) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript</strong></p><p>State Street Corporation presented its latest financial strategies at the recent Goldman Sachs conference. The discussion focused on market trends and operational efficiency.</p><p>道富银行在最近的高盛会议上介绍了其最新的财务战略。讨论重点在于市场趋势和运营效率。</p><p>Tags: state-street · finance · transcript</p>]]></description>
-</item>
-<item>
-<title>Aura Biosciences公司股东/分析师电话会议记录</title>
-<link>https://seekingalpha.com/article/4975827-aura-biosciences-inc-aura-shareholder-analyst-call-transcript?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4975827-aura-biosciences-inc-aura-shareholder-analyst-call-transcript?source=feed_all_articles</guid>
-<pubDate>Tue, 08 Dec 2026 18:55:07 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Aura Biosciences, Inc. (AURA) Shareholder/Analyst Call Transcript</strong></p><p>Aura Biosciences held a call to discuss recent developments and shareholder updates. The company provided insights into their ongoing research and fiscal status.</p><p>Aura Biosciences召开了电话会议，讨论最新进展和股东更新。公司就其当前研究和财务状况提供了见解。</p><p>Tags: aura · biotech · earnings</p>]]></description>
-</item>
-<item>
-<title>数据中心贸易组织为企业设立新标准</title>
-<link>https://www.theverge.com/news/1052007/data-center-coalition-standards</link>
-<guid isPermaLink="true">https://www.theverge.com/news/1052007/data-center-coalition-standards</guid>
-<pubDate>Tue, 08 Dec 2026 18:46:52 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>A data center trade group set new standards for companies</strong></p><p>The Data Center Coalition has introduced six new standards in response to community and regulatory pressure. Major tech companies including Microsoft and Google are among the signatories.</p><p>数据中心联盟为应对社区和监管压力，发布了六项新标准。包括微软和谷歌在内的主要科技公司均已签署。</p><p>Tags: data-center · sustainability · tech</p>]]></description>
-</item>
-<item>
-<title>尽管华尔街发出警告，美联储仍可能继续加息</title>
-<link>https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories</guid>
-<pubDate>Tue, 08 Dec 2026 18:44:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Fed likely to forge ahead with rate hikes despite warnings from Wall Street</strong></p><p>The Federal Reserve is expected to proceed with rate hikes to hit its inflation target despite market pushback. Analysts remain cautious about the economic impact of these persistent policies.</p><p>尽管市场反对，美联储仍有望继续加息以达到通胀目标。分析师对这些持续政策的经济影响持审慎态度。</p><p>Tags: fed · interest-rate · inflation</p>]]></description>
-</item>
-<item>
-<title>2027年购买价值股的正确与错误理由</title>
-<link>https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories</guid>
-<pubDate>Tue, 08 Dec 2026 18:30:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>The right — and wrong — reasons to buy value stocks in 2027</strong></p><p>Value stocks have outperformed growth stocks recently, but investors should be wary of future trends. Experts suggest analyzing fundamental drivers rather than recent momentum.</p><p>价值股近来表现优于成长股，但投资者应警惕未来趋势。专家建议分析基本面驱动因素，而非短期动能。</p><p>Tags: stocks · investing · finance</p>]]></description>
-</item>
-<item>
-<title>《蝙蝠侠》和《夜魔侠》漫画作者弗兰克·米勒去世，享年69岁</title>
-<link>https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Tue, 08 Dec 2026 18:23:44 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Batman and Daredevil comic book author Frank Miller dies at 69</strong></p><p>Renowned comic book author Frank Miller has passed away at 69 due to cardiovascular complications. He is celebrated for his iconic contributions to graphic novels like Sin City.</p><p>知名漫画作家弗兰克·米勒因心血管疾病去世，享年69岁。他以对《罪恶之城》等图形小说的标志性贡献而闻名。</p><p>Tags: obituary · comics · culture</p>]]></description>
-</item>
-<item>
-<title>分享创造：用TanStack Start + Cloudflare Workers做了个HappyWan在线视频生成站</title>
-<link>https://www.v2ex.com/t/1263209#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1263209#reply0</guid>
-<pubDate>Tue, 08 Dec 2026 18:23:26 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 用 TanStack Start + Cloudflare Workers 做了个 HappyWan 在线视频生成站，欢迎 V 友体验提意见</strong></p><p>A developer has launched a new online platform to integrate various video generation models. The site utilizes modern tech like TanStack Start and Cloudflare Workers for seamless interaction.</p><p>一名开发者推出了一个新的在线平台，整合了多种视频生成模型。该网站利用TanStack Start和Cloudflare Workers等现代技术实现无缝交互。</p><p>Tags: webdev · video-ai · cloudflare</p>]]></description>
-</item>
-<item>
-<title>微软称“人类已失去对AI的控制”，是时候采取行动了</title>
-<link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
-<guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
-<pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</strong></p><p>Microsoft President Brad Smith issued a stark warning about the risks posed by rapidly advancing AI. He advocates for urgent legislative action to manage the power shift.</p><p>微软总裁布拉德·史密斯对快速发展的AI带来的风险发出了严厉警告。他主张采取紧急立法行动来管理权力转变。</p><p>Tags: microsoft · ai-safety · regulation</p>]]></description>
-</item>
-<item>
-<title>Claude：帮代过cvp，有人需要咩</title>
-<link>https://www.v2ex.com/t/1263208#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1263208#reply0</guid>
-<pubDate>Tue, 08 Dec 2026 18:16:27 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>[Claude] 帮代过 cvp 有人需要咩</strong></p><p>A user on V2EX is offering assistance for CVP verification services related to AI tools. This highlights the ongoing demand for navigating access to advanced generative models.</p><p>一名V2EX用户提供与AI工具相关的CVP验证服务帮助。这突显了市场对获取高级生成式模型访问权限的持续需求。</p><p>Tags: claude · cvp · assistance</p>]]></description>
-</item>
-<item>
-<title>Xbox将GTA VI带入三星智能电视，无需主机</title>
-<link>https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs</link>
-<guid isPermaLink="true">https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs</guid>
-<pubDate>Tue, 08 Dec 2026 18:14:38 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Xbox brings GTA VI to Samsung’s smart TVs, no console required</strong></p><p>Xbox Cloud Gaming is expanding to Samsung smart TVs, allowing users to play GTA VI without a console. This move significantly increases access to high-end gaming content.</p><p>Xbox云游戏扩展至三星智能电视，用户无需主机即可游玩《GTA VI》。此举大幅提升了对高端游戏内容的访问。</p><p>Tags: xbox · gaming · samsung</p>]]></description>
-</item>
-<item>
-<title>参议员在Jensen Huang的听证会上获得了120万美元的Anthropic相关捐款</title>
-<link>https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</link>
-<guid isPermaLink="true">https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</guid>
-<pubDate>Tue, 08 Dec 2026 18:09:27 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Senators at Jensen Huang&#x27;s Hearing Got $1.2M in Anthropic-Related Donations</strong></p><p>Recent reports suggest a significant link between political donations and AI company interests. Critics are questioning the influence of Anthropic-related funds on legislative proceedings.</p><p>最新报道显示政治捐款与AI公司利益之间存在显著联系。批评人士质疑Anthropic相关资金对立法程序的影响。</p><p>Tags: anthropic · politics · lobbying</p>]]></description>
 </item>
 </channel>
 </rss>

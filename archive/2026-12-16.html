@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">36</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">6</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">6</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-16 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Wed Dec 16 2026 &middot; 36 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;gamedev&quot;, &quot;audio&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265083#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[问与答] 有没有适合做游戏背景音频制作的大模型</a></div>
+      <div class="item-title-zh">问与答：有没有适合做游戏背景音频制作的大模型？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · gamedev · audio</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The user is looking for a large AI model capable of generating game background audio. They prefer a model that supports API integration for skill-based applications.</p>
+      <p class="summary-zh">用户寻求能够通过API调用并生成游戏背景音乐的大模型，以集成到现有应用中。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;llm&quot;, &quot;coding&quot;, &quot;deepseek&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265079#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 各位巨佬，可以推荐一下目前比较好用的编程模型嘛？</a></div>
+      <div class="item-title-zh">程序员：大家能推荐一些目前好用且省心的编程模型吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">llm · coding · deepseek</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer reports frustration with DeepSeek V4.1-flash&#x27;s performance regarding code vulnerabilities and logical gaps. They are seeking a more reliable and intelligent programming model for their tasks.</p>
+      <p class="summary-zh">开发者抱怨DeepSeek模型代码漏洞多且理解力不足，希望寻求更智能、更稳定的编程助手模型。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;gemini&quot;, &quot;google&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Gemini Decision 2</a></div>
+      <div class="item-title-zh">Gemini决策2：Hacker News讨论摘要</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gemini · google · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This discussion thread explores the second phase of Google Gemini&#x27;s decision-making capabilities. Users share technical insights and feedback on recent updates to the model.</p>
+      <p class="summary-zh">Hacker News讨论了关于Google Gemini决策能力的最新进展及相关技术反馈。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;macos&quot;, &quot;automation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank" rel="noopener" onclick="event.stopPropagation()">Gemini’s computer use is now free on Mac</a></div>
+      <div class="item-title-zh">Gemini的计算机操作功能现已在Mac上免费提供</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · macos · automation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Google has expanded its Gemini macOS app to include free computer use capabilities. Users can now automate desktop tasks like extracting data from PDFs directly from their chat window.</p>
+      <p class="summary-zh">Google在macOS版Gemini中免费推出了计算机自动操作功能，可协助用户处理文档处理等桌面任务。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;nyt&quot;, &quot;google&quot;, &quot;licensing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal" target="_blank" rel="noopener" onclick="event.stopPropagation()">The New York Times reaches AI licensing deal with Google</a></div>
+      <div class="item-title-zh">《纽约时报》与Google达成AI内容许可协议</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nyt · google · licensing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The New York Times has signed a multi-year deal allowing Google to train its AI models on the publication&#x27;s content. This partnership includes the use of summaries and excerpts in AI products.</p>
+      <p class="summary-zh">《纽约时报》与Google签署多年期协议，允许后者利用其内容训练AI模型并在产品中进行摘录与总结。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;anthropic&quot;, &quot;singularity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Point at which humans can no longer keep pace with AI has begun, Anthropic says</a></div>
+      <div class="item-title-zh">Anthropic：人类已无法跟上AI的发展速度</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">BBC &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · anthropic · singularity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Anthropic co-founder Jack Clark states that the &#x27;singularity&#x27; phase in AI development has begun. He argues that AI&#x27;s evolution is now surpassing the pace at which humans can adapt.</p>
+      <p class="summary-zh">Anthropic联合创始人表示，AI已进入“奇点”阶段，其发展速度已超越人类的跟进能力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;ai&quot;, &quot;judgment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/the-judgement-bubble" target="_blank" rel="noopener" onclick="event.stopPropagation()">The judgement bubble</a></div>
+      <div class="item-title-zh">判断力泡沫：为什么超级AI时代人类的判断依然重要</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · ai · judgment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This blog post examines the value of human judgment in an era dominated by advanced AI. It argues that while AI provides advice, the ultimate decision-making remains a uniquely human capability.</p>
+      <p class="summary-zh">OpenAI博客探讨了在超级AI时代人类判断力的重要性，强调决策最终仍取决于人类经验。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;cybersecurity&quot;, &quot;nginx&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener" onclick="event.stopPropagation()">Dynamic Weird Machine Programming</a></div>
+      <div class="item-title-zh">动态怪异机器编程：利用GPT-6分析NGINX漏洞</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · cybersecurity · nginx</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI details how they used GPT-6 Cyber to uncover vulnerabilities in NGINX. The study shows that certain system flaws are more exploitable than previously assumed through dynamic analysis.</p>
+      <p class="summary-zh">OpenAI利用GPT-6对NGINX漏洞进行深度分析，发现系统漏洞往往比预想中更容易被利用。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;testing&quot;, &quot;automation&quot;, &quot;programming&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265085#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。</a></div>
+      <div class="item-title-zh">程序员：面对AI提效后的测试瓶颈，大家有什么好的解决建议？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">testing · automation · programming</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer is struggling with testing bottlenecks in complex, branch-heavy business logic. They are seeking advice on transitioning from traditional manual testing to effective automated integration and UI testing.</p>
+      <p class="summary-zh">程序员面对业务逻辑复杂导致的测试效率低下问题，正在寻求从传统测试向自动化测试转型的经验与建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;macos&quot;, &quot;rust&quot;, &quot;tools&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265082#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 我做了一个用来管理环境变量的客户端小工具：EnvMaster，想分享给大家</a></div>
+      <div class="item-title-zh">分享创造：我开发了一个名为EnvMaster的macOS环境变量管理小工具</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">macos · rust · tools</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">EnvMaster is a new macOS tool designed to manage environment variables without manually editing config files. It features grouping, secure local input, and AI-assisted configuration.</p>
+      <p class="summary-zh">开发者推出EnvMaster，这是一款旨在通过图形界面简化macOS环境变量管理的工具，支持多环境分组与安全录入。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;tech&quot;, &quot;news&quot;, &quot;summaries&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/120800" target="_blank" rel="noopener" onclick="event.stopPropagation()">派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等</a></div>
+      <div class="item-title-zh">派早报：问界新M7上市、DeepSeek V4.1 Flash-1214发布</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">少数派 &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tech · news · summaries</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This daily brief covers major tech news including the launch of the AITO M7 and the release of DeepSeek V4.1 Flash. Other items include new music models from Google and emergency alert features.</p>
+      <p class="summary-zh">今日早报汇总了问界新M7发布、DeepSeek新模型上线以及Google音乐模型等科技要闻。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;lg&quot;, &quot;led&quot;, &quot;display&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027" target="_blank" rel="noopener" onclick="event.stopPropagation()">Sky blue is the future of LG’s RGB LED TVs</a></div>
+      <div class="item-title-zh">LG展示下一代RGB LED电视，天蓝色成为核心竞争力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">lg · led · display</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">LG is set to debut its new 116-inch Quad Color Micro LED TV at CES 2027. The display introduces a cyan light source to enhance color accuracy and depth.</p>
+      <p class="summary-zh">LG将在CES 2027展示其新型四色Micro LED电视，通过增加青色光源提升显示效果。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;tech&quot;, &quot;testing&quot;, &quot;fraud&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank" rel="noopener" onclick="event.stopPropagation()">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a></div>
+      <div class="item-title-zh">Rtings发现电视固件包含其公司名称，疑似存在针对测试的作弊行为</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tech · testing · fraud</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Testing site Rtings has uncovered evidence of TV firmware tailored to recognize their testing procedures. This suggests manufacturers may be optimizing performance specifically to skew test results.</p>
+      <p class="summary-zh">测评机构Rtings发现电视固件中存在针对其测试流程的特殊优化，怀疑厂商存在测试作弊行为。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="TECH" data-tags="[&quot;privacy&quot;, &quot;health&quot;, &quot;security&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.health100.com/phr_privacy_policy" target="_blank" rel="noopener" onclick="event.stopPropagation()">Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</a></div>
+      <div class="item-title-zh">隐私与安全公告：Health100个人健康记录隐私政策</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">privacy · health · security</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This notice outlines the privacy protections and data handling policies for Health100&#x27;s personal health records. Users are encouraged to review how their sensitive medical information is managed.</p>
+      <p class="summary-zh">Health100发布个人健康记录隐私政策说明，旨在告知用户其敏感医疗数据的存储与处理方式。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="TECH" data-tags="[&quot;smartdevice&quot;, &quot;deals&quot;, &quot;calendar&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal" target="_blank" rel="noopener" onclick="event.stopPropagation()">Skylight’s latest smart calendars have returned to their best price of the year</a></div>
+      <div class="item-title-zh">Skylight智能日历回归年度最低价</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">smartdevice · deals · calendar</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The 15-inch Skylight Calendar 2 is currently on sale at its lowest price ever. This smart home device is being promoted as a practical tool for organizing family schedules in 2027.</p>
+      <p class="summary-zh">Skylight智能日历现已降至年度最低价，作为家庭日程管理设备，此促销备受关注。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="TECH" data-tags="[&quot;gaming&quot;, &quot;gta6&quot;, &quot;ps5&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">Grand Theft Auto VI on PS5 is discounted for the first time</a></div>
+      <div class="item-title-zh">PS5版《侠盗猎车手6》首次开启折扣优惠</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gaming · gta6 · ps5</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">For the first time since its launch, Grand Theft Auto VI is available at a discounted price for PS5. The deal is currently being offered via retailer Woot for digital codes.</p>
+      <p class="summary-zh">PS5版《侠盗猎车手6》首次推出折扣活动，目前通过零售商Woot提供数字代码购买优惠。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;paypal&quot;, &quot;fiserv&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978128-paypal-got-the-bid-fiserv-got-the-discount-time-to-switch-to-fiserv?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">PayPal Got The Bid, Fiserv Got The Discount - Time To Switch To Fiserv</a></div>
+      <div class="item-title-zh">PayPal赢得竞标，Fiserv获得折扣：现在是转向Fiserv的时候了</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">paypal · fiserv · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article discusses the financial implications of PayPal&#x27;s successful bid and the subsequent discount provided to Fiserv. It suggests that investors should consider switching their focus to Fiserv.</p>
+      <p class="summary-zh">文章分析了PayPal竞标成功及Fiserv获得折扣后的财务影响，建议投资者关注Fiserv的投资价值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;stocks&quot;, &quot;fulton&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978127-fulton-financial-recent-correction-is-largely-market-driven?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Fulton Financial&#x27;s Recent Correction Is Largely Market-Driven</a></div>
+      <div class="item-title-zh">Fulton Financial的近期回调很大程度上是市场驱动的</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · stocks · fulton</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The recent stock price correction for Fulton Financial is attributed primarily to broader market trends rather than internal performance issues. Analysts remain focused on external market variables affecting the company.</p>
+      <p class="summary-zh">分析认为Fulton Financial的股价回调主要由市场整体波动引起，而非公司内部问题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;retirement&quot;, &quot;psychology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?</a></div>
+      <div class="item-title-zh">退休后拥有300万美元却感到内疚？理财专家的自我剖析</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · retirement · psychology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A retired couple with $3 million in assets struggles with feelings of guilt despite their financial success. The wife, a former finance professional, reflects on why their secure retirement feels unsettling.</p>
+      <p class="summary-zh">一对拥有300万美元储蓄的退休夫妇表达了对财务成功后的负罪感，文章探讨了这种心理压力背后的原因。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;biotech&quot;, &quot;stocks&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978126-assembly-biosciences-looks-cheap-ahead-of-its-hdv-results?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Assembly Biosciences Looks Cheap Ahead Of Its HDV Results</a></div>
+      <div class="item-title-zh">Assembly Biosciences在HDV结果公布前股价被低估</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">biotech · stocks · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Assembly Biosciences is seen as an undervalued investment opportunity ahead of its upcoming HDV trial data release. Market sentiment remains cautious but optimistic about potential clinical breakthroughs.</p>
+      <p class="summary-zh">市场分析指出，在HDV临床试验结果发布前，Assembly Biosciences的股票表现出被低估的迹象。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;investor&quot;, &quot;industry&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978130-albany-innovative-materials-inc-ain-albany-international-corp-analyst-investor-day-slideshow?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Albany Innovative Materials, Inc. (AIN) Albany International Corp. - Analyst/Investor Day - Slideshow</a></div>
+      <div class="item-title-zh">Albany International分析师及投资者日活动摘要</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · investor · industry</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Albany International held its annual analyst and investor day, presenting new insights into its innovative materials business. The session focused on long-term strategy and growth prospects.</p>
+      <p class="summary-zh">Albany International举办了分析师与投资者日活动，重点介绍了公司在新材料领域的创新战略与增长前景。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="FINA" data-tags="[&quot;buffett&quot;, &quot;finance&quot;, &quot;charity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will</a></div>
+      <div class="item-title-zh">沃伦·巴菲特将99%的遗产捐赠给慈善机构</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">buffett · finance · charity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Warren Buffett&#x27;s will reveals that 99% of his estate is earmarked for charity. This massive donation reflects his characteristic approach to investment and long-term legacy.</p>
+      <p class="summary-zh">巴菲特遗嘱中99%的遗产将用于慈善事业，这一决定与其一贯的投资哲学保持高度一致。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="FINA" data-tags="[&quot;nvidia&quot;, &quot;stocks&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’</a></div>
+      <div class="item-title-zh">英伟达股价在不到50个交易日内下跌50%</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · stocks · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia&#x27;s stock has faced a steep decline, losing half its value in less than 50 trading days. Analysts suggest investors remain patient as the company navigates a volatile market.</p>
+      <p class="summary-zh">英伟达股价在短时间内遭遇腰斩，分析师建议投资者在市场剧烈波动下保持耐心。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;realestate&quot;, &quot;marriage&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?</a></div>
+      <div class="item-title-zh">夫妻买房分歧：妻子想买45万美元的房，我们只有8万美元现金</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · realestate · marriage</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A couple is debating a major real estate purchase amidst financial strain. With three children and limited cash savings, the husband questions the feasibility of the proposed $450,000 home purchase.</p>
+      <p class="summary-zh">面对三名子女和有限的现金流，一对夫妇对是否购买45万美元房产产生了激烈的财务分歧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;biotech&quot;, &quot;science&quot;, &quot;medicine&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978131-absci-corporation-absi-discusses-interim-headline-trial-data-for-absminus-201-in-pattern-hair?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss - Slideshow</a></div>
+      <div class="item-title-zh">Absci Corporation探讨ABS-201治疗斑秃的初期试验数据</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">biotech · science · medicine</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Absci Corporation has presented interim data from its HEADLINE trial for the drug ABS-201. The focus is on the efficacy of this new treatment for pattern hair loss.</p>
+      <p class="summary-zh">Absci公司披露了ABS-201药物在治疗斑秃方面的中期临床试验数据，引发市场关注。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;paleontology&quot;, &quot;science&quot;, &quot;taiwan&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">World’s oldest saltwater crocodile fossil found in Taiwan</a></div>
+      <div class="item-title-zh">在台湾发现世界最古老的咸水鳄鱼化石</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">paleontology · science · taiwan</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The discovery of a saltwater crocodile jawbone fragment in Taiwan dates the species back over 400,000 years. This finding significantly expands the known geographical range and history of these predators.</p>
+      <p class="summary-zh">台湾发现的一块鳄鱼化石证明咸水鳄的历史可追溯至40万年前，并拓宽了对其栖息范围的认知。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="SCI" data-tags="[&quot;biology&quot;, &quot;science&quot;, &quot;animals&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Naked mole rats can breathe through their skin</a></div>
+      <div class="item-title-zh">裸鼹鼠可以通过皮肤呼吸</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">biology · science · animals</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientists have discovered that naked mole rats obtain a significant portion of their oxygen through their skin. This unique adaptation distinguishes them from most other mammals.</p>
+      <p class="summary-zh">研究发现裸鼹鼠具备通过皮肤吸收氧气的独特生理机制，这在哺乳动物中十分罕见。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="SCI" data-tags="[&quot;climate&quot;, &quot;environment&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cleaning up ships’ pollution caused even more warming than we thought</a></div>
+      <div class="item-title-zh">气候研究：船舶污染减排产生的“副作用”加剧了变暖</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">climate · environment · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New research suggests that climate models underestimated the warming impact of reducing sulphur emissions from ships. The cleanup of shipping fuel inadvertently unmasked significant greenhouse effects.</p>
+      <p class="summary-zh">研究发现船舶硫排放减少带来的气候效应被严重低估，这种减排反而意外加剧了全球变暖。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="SCI" data-tags="[&quot;physics&quot;, &quot;science&quot;, &quot;tech&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Invisibility fields could make objects disappear without a cloak</a></div>
+      <div class="item-title-zh">隐身场技术：无需遮盖即可实现物体隐形</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 10h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">physics · science · tech</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientists have developed electromagnetic fields capable of manipulating light to make objects disappear. This breakthrough moves beyond traditional cloaking materials toward field-based invisibility.</p>
+      <p class="summary-zh">科学家开发出利用电磁场操控光线的技术，使物体无需遮盖即可实现隐形，技术取得重大突破。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="SCI" data-tags="[&quot;history&quot;, &quot;science&quot;, &quot;anthropology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">How I created a winter feast using the foraging techniques of ancient humans</a></div>
+      <div class="item-title-zh">人类祖先的冬日盛宴：重现古人类觅食技巧</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 10h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">history · science · anthropology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Writer Benjamin Taub explores ancient foraging techniques to create a winter feast. The experiment sheds light on the sophisticated knowledge early humans possessed about edible plants.</p>
+      <p class="summary-zh">作者通过重现古人类的觅食技巧制作冬日盛宴，展示了人类祖先在自然生存方面的精湛智慧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;fitness&quot;, &quot;health&quot;, &quot;exercise&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265084#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[健身] 太久没练某个部位的话，再练的时候还是不要一下子上太大强度。上周日练了下髋关节内收，今天凌晨三点多直接给我疼醒了。下半夜反复疼醒。。平躺、侧卧、趴着都不行，大腿内侧根部疼。现在坐在工位上还在疼。</a></div>
+      <div class="item-title-zh">健身：久未锻炼后切忌盲目上强度，髋关节内收肌劳损经历分享</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fitness · health · exercise</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The user shares a painful experience of returning to exercise after a long break, which led to severe hip adductor muscle strain. They warn against jumping back into high-intensity training too quickly.</p>
+      <p class="summary-zh">用户分享了因长期不运动后突然进行大强度训练导致髋关节受伤的经历，提醒大家运动需循序渐进。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;g20&quot;, &quot;trump&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trump closes G20 summit by defending relationship with Putin</a></div>
+      <div class="item-title-zh">特朗普在G20峰会闭幕时为与普京的关系辩护</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">g20 · trump · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The two-day G20 summit highlighted significant disagreements between the US and its allies on several key issues. The gathering will move to the UK for next year&#x27;s session.</p>
+      <p class="summary-zh">G20峰会闭幕，期间暴露了美国与其盟友在多个议题上的严重分歧。下一届峰会将在英国举行。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;family&quot;, &quot;finance&quot;, &quot;legal&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?</a></div>
+      <div class="item-title-zh">已故母亲承诺留给我的珠宝，妹妹要求提供证明，我该怎么办？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">family · finance · legal</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A person is facing a family conflict over their mother&#x27;s jewelry, which was left at their father&#x27;s house. They are seeking advice on how to handle their sister&#x27;s demand for proof of ownership.</p>
+      <p class="summary-zh">用户因母亲遗留珠宝的归属权问题与妹妹产生纠纷，正在寻求处理此类家庭遗产问题的法律或沟通建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="34" data-cat="WORLD" data-tags="[&quot;g20&quot;, &quot;trump&quot;, &quot;russia&quot;]">
+  <div class="item-row">
+    <span class="item-idx">34</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">G20 exposes rifts between Trump and allies on Russia</a></div>
+      <div class="item-title-zh">G20峰会揭示特朗普与盟友在俄罗斯问题上的分歧</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="34" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="34" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">g20 · trump · russia</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The BBC reports on significant tensions emerging between the US and its allies during the G20 summit. The disagreements center primarily on foreign policy approaches toward Russia.</p>
+      <p class="summary-zh">报道指出G20峰会期间，美国与其盟友在对待俄罗斯的外交政策上出现了明显的立场冲突。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="35" data-cat="WORLD" data-tags="[&quot;ukraine&quot;, &quot;russia&quot;, &quot;war&quot;]">
+  <div class="item-row">
+    <span class="item-idx">35</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Russia and Ukraine begin largest prisoner exchange of the war</a></div>
+      <div class="item-title-zh">俄乌两国开始进行战争中最大规模的战俘交换</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="35" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="35" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ukraine · russia · war</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Russia and Ukraine have commenced a major prisoner exchange, the largest since the start of the conflict. The first phase of the swap took place in Belarus following recent talks.</p>
+      <p class="summary-zh">俄乌双方在白俄罗斯进行了战争爆发以来最大规模的战俘交换，此前双方达成了相关协议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="36" data-cat="WORLD" data-tags="[&quot;germany&quot;, &quot;politics&quot;, &quot;migration&quot;]">
+  <div class="item-row">
+    <span class="item-idx">36</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">AfD premier plans office to organise &#x27;remigration&#x27; from eastern German state</a></div>
+      <div class="item-title-zh">德国AfD党官员计划设立办公室组织“再移民”计划</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="36" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="36" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">germany · politics · migration</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A local AfD leader in Saxony-Anhalt has announced controversial plans to create an office dedicated to &#x27;remigration&#x27;. This move has sparked significant political debate regarding migration policy.</p>
+      <p class="summary-zh">德国AfD党官员在萨克森-安哈尔特州提出设立“再移民”办公室的计划，引发了激烈的政治争议。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">36 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">02:44 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+<a class="archive-date" href="/archive/2026-11-29.html">2026-11-29</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-16';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
