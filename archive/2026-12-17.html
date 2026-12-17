@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">32</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">6</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">3</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">7</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-17 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Thu Dec 17 2026 &middot; 32 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;telegram&quot;, &quot;opensource&quot;, &quot;chatbot&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265558#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 开源了一个有记忆、懂气氛的 TG AI 机器人：能发语音，百变人设与情感音色，自动切入群聊，可曲线接入微信</a></div>
+      <div class="item-title-zh">[分享创造] 开源了一个有记忆、懂气氛的 TG AI 机器人</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">telegram · opensource · chatbot · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author has open-sourced a Telegram AI bot that features long-term memory, voice capabilities, and personalized emotional tones. It supports easy deployment and can be integrated with WeChat proxies.</p>
+      <p class="summary-zh">作者开源了一款具备长期记忆、语音功能及个性化情感音色的Telegram AI机器人。该项目部署简单，并支持与微信代理功能集成。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;geopolitics&quot;, &quot;tech&quot;, &quot;rareearth&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Download: AI’s year in 10 charts and China’s grip on rare earths</a></div>
+      <div class="item-title-zh">下载：AI的2026年十张图表与中国的稀土控制</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · geopolitics · tech · rareearth</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This summary highlights the state of AI in 2026 through key data charts and explores China&#x27;s strategic grip on rare earth elements. These topics remain critical to the global technological landscape.</p>
+      <p class="summary-zh">本文通过关键数据图表盘点了2026年的AI发展现状，并探讨了中国对稀土资源的战略控制。这些议题对全球科技版图至关重要。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;statistics&quot;, &quot;innovation&quot;, &quot;tech&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/" target="_blank" rel="noopener" onclick="event.stopPropagation()">These 10 charts show what changed in AI in 2026</a></div>
+      <div class="item-title-zh">这10张图表展示了2026年AI的变化</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · statistics · innovation · tech</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Through ten detailed charts, this article illustrates the rapid evolution and societal impact of AI in 2026. Key themes include global power concentration and breakthroughs in problem-solving capabilities.</p>
+      <p class="summary-zh">本文通过十张详细图表展示了2026年AI的快速演变及其社会影响。核心议题包括全球权力集中及AI在解决复杂问题方面的突破。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;huawei&quot;, &quot;llm&quot;, &quot;security&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://news.ycombinator.com/item?id=50933107" target="_blank" rel="noopener" onclick="event.stopPropagation()">Opus5.5 safeguards trigger when asking about Huawei GPU and local models</a></div>
+      <div class="item-title-zh">Opus5.5在询问华为GPU和本地模型时触发安全机制</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · huawei · llm · security</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Users reported that the Opus5.5 AI model triggers safety safeguards when queried about Huawei GPUs and local LLMs. This highlights the cautious nature of current AI moderation protocols.</p>
+      <p class="summary-zh">用户报告称，在询问关于华为GPU和本地大模型的问题时，Opus5.5 AI模型会触发安全限制。这凸显了当前AI审核机制的谨慎性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;google&quot;, &quot;microsoft&quot;, &quot;ai&quot;, &quot;tech&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/120876" target="_blank" rel="noopener" onclick="event.stopPropagation()">派早报：Google 发布决策模型 Gemini Decision 2 等</a></div>
+      <div class="item-title-zh">派早报：Google发布决策模型Gemini Decision 2等</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">少数派 &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · microsoft · ai · tech</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This tech brief summarizes the latest news, including Google&#x27;s Gemini Decision 2 model and new lightweight AI releases from Microsoft. It provides a quick snapshot of industry developments.</p>
+      <p class="summary-zh">本科技简报汇总了最新行业动态，包括谷歌的Gemini Decision 2模型及微软发布的新型轻量化AI。它为读者提供了快速掌握行业变化的途径。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;business&quot;, &quot;ai&quot;, &quot;marketing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/business/customer-stories/perfectted" target="_blank" rel="noopener" onclick="event.stopPropagation()">PerfectTed is making AI everyone’s advantage</a></div>
+      <div class="item-title-zh">PerfectTed正在让AI成为每个人的优势</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · business · ai · marketing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">PerfectTed leverages OpenAI&#x27;s technology to scale its matcha brand and streamline operations. The case study demonstrates how AI tools can empower teams to unlock creativity and efficiency.</p>
+      <p class="summary-zh">PerfectTed利用OpenAI的技术扩展其抹茶品牌并简化运营流程。该案例展示了AI工具如何赋能团队以提升创造力和效率。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;internet&quot;, &quot;network&quot;, &quot;v2ex&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265559#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[问与答] 这两天国际访问是不是又炸了。</a></div>
+      <div class="item-title-zh">[问与答] 这两天国际访问是不是又炸了</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">internet · network · v2ex</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Users are reporting significant connectivity issues when accessing international websites recently. Multiple ISPs appear to be affected, causing frustrations with global network speeds.</p>
+      <p class="summary-zh">用户反馈近期访问国际网站时网络连接严重受阻。多家互联网服务提供商均受到影响，导致全球网络访问速度极慢。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;v2ex&quot;, &quot;community&quot;, &quot;social&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265557#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享发现] V2EX 是不是给 Pro 加了等级机制，看到大家的 Pro 后面跟着奇怪的名字</a></div>
+      <div class="item-title-zh">[分享发现] V2EX是否增加了会员等级机制</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">v2ex · community · social</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Users have noticed new membership titles appearing on V2EX profiles, sparking curiosity. The community is speculating on the introduction of a new tiered membership system.</p>
+      <p class="summary-zh">用户发现V2EX个人资料页面出现了新的会员称号，引发了广泛讨论。社区成员推测平台可能引入了全新的会员等级制度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;web&quot;, &quot;design&quot;, &quot;creative&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265556#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享发现] 我也做了一个虚拟的城市角落网站</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">web · design · creative</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The developer created a website featuring static views of virtual urban corners, inspired by meditation-focused web experiences. It offers users a serene, stationary perspective of various environments.</p>
+      <p class="summary-zh">开发者受禅修类网站启发，制作了一个展示虚拟城市角落静态景观的网站。它为用户提供了多种宁静的固定视角环境。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;iphone&quot;, &quot;security&quot;, &quot;privacy&quot;, &quot;apple&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1265555#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享发现] Facet 如何让「此通话将录音」提示音消失？</a></div>
+      <div class="item-title-zh">[分享发现] Facet如何让“此通话将录音”提示音消失</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">iphone · security · privacy · apple</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A new tool called Facet uses a sandbox escape vulnerability to disable the automated call recording notification on iPhones. It raises questions about Apple&#x27;s security patching and update policies.</p>
+      <p class="summary-zh">工具Facet利用沙盒逃逸漏洞禁用了iPhone上的自动通话录音提示。此现象引发了对苹果安全补丁及更新策略的关注。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;tiktok&quot;, &quot;regulation&quot;, &quot;law&quot;, &quot;privacy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features" target="_blank" rel="noopener" onclick="event.stopPropagation()">TikTok hit with record $1.6 billion EU fine over ‘addictive’ design</a></div>
+      <div class="item-title-zh">TikTok因“令人上瘾”的设计被欧盟罚款创纪录的16亿美元</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tiktok · regulation · law · privacy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The European Union has fined TikTok 1.6 billion dollars for its addictive design features that negatively impact users. The platform is criticized for infinite scrolling and personalized feed mechanics.</p>
+      <p class="summary-zh">欧盟对TikTok处以16亿美元罚款，原因是其令人上瘾的设计对用户造成负面影响。该平台因无限滚动及个性化推荐机制受到批评。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;tiktok&quot;, &quot;law&quot;, &quot;tech&quot;, &quot;socialmedia&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll</a></div>
+      <div class="item-title-zh">为什么欧盟对TikTok罚款20亿美元并要求其取消无限滚动</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tiktok · law · tech · socialmedia</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Under the Digital Services Act, the EU has issued a massive fine to TikTok and mandated changes to its interface. Authorities claim the design acts like a slot machine to keep users hooked.</p>
+      <p class="summary-zh">根据《数字服务法》，欧盟对TikTok开出巨额罚单并要求其修改界面。监管机构认为其设计如同老虎机，旨在诱导用户沉迷。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;security&quot;, &quot;privacy&quot;, &quot;iot&quot;, &quot;govee&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks" target="_blank" rel="noopener" onclick="event.stopPropagation()">Your Govee smart Christmas lights could have given a hacker your home address</a></div>
+      <div class="item-title-zh">你的Govee智能圣诞灯可能泄露了你的家庭住址</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">security · privacy · iot · govee</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Security researchers discovered a vulnerability in Govee smart lights that could expose user addresses to hackers. The incident highlights the growing privacy risks of connected home devices.</p>
+      <p class="summary-zh">安全研究人员发现Govee智能灯存在漏洞，可能导致用户住址被黑客获取。此事件凸显了互联家居设备日益严重的隐私风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="TECH" data-tags="[&quot;tiktok&quot;, &quot;regulation&quot;, &quot;eu&quot;, &quot;socialmedia&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">TikTok fined €1.9bn and told to stop &#x27;addictive features&#x27;</a></div>
+      <div class="item-title-zh">TikTok被罚款19亿欧元并被要求停止“上瘾功能”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tiktok · regulation · eu · socialmedia</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">TikTok faces a 1.9 billion euro fine and has been ordered by the EU to remove features deemed addictive. The company expressed strong disagreement and plans to appeal the ruling.</p>
+      <p class="summary-zh">TikTok被欧盟罚款19亿欧元，并被强制要求移除被视为令人上瘾的功能。该公司对此表示强烈反对，并计划提起上诉。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;stock&quot;, &quot;investing&quot;, &quot;analysis&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978627-undercovered-stocks-google-alexandria-real-estate-servicenow-and-more?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Undercovered Dozen: Google, Alexandria Real Estate, ServiceNow And More</a></div>
+      <div class="item-title-zh">被低估的十二家公司：谷歌、亚历山大房地产、ServiceNow 等</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stock · investing · analysis</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article highlights twelve companies that may be undervalued by current market assessments. Investors are encouraged to look closer at their growth potential and fundamentals.</p>
+      <p class="summary-zh">文章列举了十二家当前可能被市场低估的公司。建议投资者深入研究其增长潜力和基本面表现。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;redwire&quot;, &quot;stocks&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978626-redwire-the-record-backlog-still-has-to-turn-into-cash?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Redwire: The Record Backlog Still Has To Turn Into Cash</a></div>
+      <div class="item-title-zh">Redwire：积压订单仍需转化为实际现金流</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">redwire · stocks · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Redwire faces the challenge of converting its significant backlog of orders into tangible revenue. Investors remain cautious until these contracts result in positive cash flow.</p>
+      <p class="summary-zh">Redwire目前面临将大量积压订单转化为实际收入的挑战。在这些合同转化为正向现金流之前，投资者保持谨慎态度。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;fabrinet&quot;, &quot;investing&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978625-fabrinet-growth-is-increasing-and-the-stock-is-much-cheaper?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Fabrinet: Growth Is Increasing And The Stock Is Much Cheaper</a></div>
+      <div class="item-title-zh">Fabrinet：增长正在加速且股价更具吸引力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">fabrinet · investing · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Fabrinet shows promising signs of accelerating growth while maintaining a more attractive stock valuation. Market analysts suggest the company is currently undervalued.</p>
+      <p class="summary-zh">Fabrinet显示出增长加速的迹象，同时其股价估值更具吸引力。市场分析人士认为该公司目前被低估。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;acquisition&quot;, &quot;cannabis&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978623-organigram-set-to-acquire-aurora-cannabis-but-risk-remains?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Organigram Set To Acquire Aurora Cannabis, But Risk Remains</a></div>
+      <div class="item-title-zh">Organigram准备收购Aurora Cannabis，但风险依然存在</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">acquisition · cannabis · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Organigram is planning to acquire Aurora Cannabis, a move that could reshape the market. However, significant financial and integration risks remain for stakeholders.</p>
+      <p class="summary-zh">Organigram计划收购Aurora Cannabis，此举可能重塑市场格局。但对利益相关者而言，重大的财务和整合风险依然存在。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;nvidia&quot;, &quot;stock&quot;, &quot;ai&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978622-nvidia-buy-ahead-of-the-us-government-upgrade?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade)</a></div>
+      <div class="item-title-zh">Nvidia：在美国政府干预前买入（评级上调）</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · stock · ai · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Analysts have upgraded Nvidia, suggesting investors buy ahead of potential U.S. government regulatory impacts. The company&#x27;s market position remains strong despite geopolitical pressures.</p>
+      <p class="summary-zh">分析师上调了Nvidia的评级，建议投资者在美国政府可能的监管影响之前买入。尽管面临地缘政治压力，其市场地位依然稳固。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;banking&quot;, &quot;ai&quot;, &quot;regulation&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law" target="_blank" rel="noopener" onclick="event.stopPropagation()">Who’s responsible for what an AI agent does with your money? No one’s sure</a></div>
+      <div class="item-title-zh">谁应对AI代理使用你的资金负责？目前尚不明确</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">banking · ai · regulation · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Major banks have updated their policies to distance themselves from liability regarding AI agents accessing user accounts. As AI automation grows, legal and financial accountability remains a gray area.</p>
+      <p class="summary-zh">各大银行已更新政策，明确拒绝为AI代理访问用户账户产生的后果承担责任。随着AI自动化的普及，法律和财务责任仍处于模糊地带。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;trading&quot;, &quot;tech&quot;, &quot;outage&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage</a></div>
+      <div class="item-title-zh">“我们基本是盲飞”——Schwab用户抱怨热门Thinkorswim桌面平台宕机</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · trading · tech · outage</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The popular trading platform Thinkorswim experienced a major outage, leaving many Schwab customers unable to manage their positions. Traders expressed deep frustration over the lack of access during critical market hours.</p>
+      <p class="summary-zh">热门交易平台Thinkorswim发生重大宕机，导致许多Schwab用户无法管理仓位。交易员对关键市场时段无法访问平台表示强烈不满。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;tax&quot;, &quot;legal&quot;, &quot;money&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?</a></div>
+      <div class="item-title-zh">我儿子将收到30万美元的和解金，如何保护它免受国税局征税？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · tax · legal · money</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A parent seeks financial advice on protecting a 300,000 dollar settlement from taxation for their son. The article explores legal methods to manage and shelter windfalls from the IRS.</p>
+      <p class="summary-zh">一位家长寻求财务建议，以保护其儿子收到的30万美元和解金免于征税。文章探讨了管理和避税的合法手段。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;health&quot;, &quot;covid19&quot;, &quot;flu&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Covid restrictions caused a major flu strain to go extinct</a></div>
+      <div class="item-title-zh">新冠限制措施导致一种主要流感毒株灭绝</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · health · covid19 · flu</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Research indicates that global Covid-19 restrictions inadvertently caused a specific, once-prevalent flu strain to go extinct. This unique observation sheds light on the interplay between public health measures and infectious disease evolution.</p>
+      <p class="summary-zh">研究表明，全球新冠防疫限制措施无意中导致了一种曾经广泛流行的流感毒株灭绝。这一观察揭示了公共卫生措施与传染病演变之间的关联。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;climate&quot;, &quot;volcano&quot;, &quot;history&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Explosive volcano may have caused ancient AMOC shutdown</a></div>
+      <div class="item-title-zh">爆发的火山可能导致了古代大西洋经向翻转环流的停滞</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · climate · volcano · history</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientific modeling suggests that a massive volcanic eruption may have triggered an ice sheet collapse 12,900 years ago, disrupting global climate systems. This finding provides insight into ancient environmental shifts.</p>
+      <p class="summary-zh">科学模型表明，一次大规模火山爆发可能导致了1.29万年前的冰盖崩塌，进而扰乱了全球气候系统。该发现为理解古代环境变迁提供了见解。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;ufo&quot;, &quot;science&quot;, &quot;government&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">What was inside the hundreds of documents the US government released on UFOs?</a></div>
+      <div class="item-title-zh">美国政府发布数百份关于UFO的文件里写了什么？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ufo · science · government · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The US government released extensive documentation regarding UAP sightings, sparking global interest. The documents detail internal reports and observations but remain inconclusive regarding extraterrestrial origins.</p>
+      <p class="summary-zh">美国政府发布了关于不明空中现象的大量文档，引发了全球关注。文件详细记录了内部报告和观察，但关于外星起源的结论仍不明确。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;food&quot;, &quot;nutrition&quot;, &quot;market&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The soup aisle is getting a makeover thanks to America’s unyielding quest for protein</a></div>
+      <div class="item-title-zh">得益于美国对蛋白质的渴求，汤品货架正在改头换面</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">food · nutrition · market</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Major food companies are reformulating their soups to include healthier, protein-rich ingredients. This shift targets consumers who view soup as a versatile nutritional option.</p>
+      <p class="summary-zh">大型食品公司正在改良汤品配方，增加更健康的蛋白质成分。此举旨在吸引那些将汤视为多功能营养补充的消费者。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;politics&quot;, &quot;usa&quot;, &quot;epstein&quot;, &quot;law&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Congress to vote on overriding Trump after he vetoes new Epstein bill</a></div>
+      <div class="item-title-zh">国会投票推翻特朗普对新爱泼斯坦法案的否决</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">politics · usa · epstein · law</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Lawmakers are prepared to challenge President Trump&#x27;s veto of a new bill related to the Epstein case. The upcoming vote could signify a major defiance of executive authority.</p>
+      <p class="summary-zh">议员们准备挑战特朗普总统对爱泼斯坦案相关新法案的否决。即将举行的投票可能标志着对行政权力的重大反抗。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;philippines&quot;, &quot;politics&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Sara Duterte ousted as Philippines vice-president and banned from politics</a></div>
+      <div class="item-title-zh">莎拉·杜特尔特被罢免菲律宾副总统职务并禁止从政</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">philippines · politics · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Philippines Senate has convicted Vice President Sara Duterte of unexplained wealth, leading to her removal and a lifetime ban from politics. This ruling significantly alters the country&#x27;s political landscape.</p>
+      <p class="summary-zh">菲律宾参议院裁定副总统莎拉·杜特尔特不明财产罪成立，导致其被罢免并被终身禁止从政。此判决显著改变了菲律宾政治格局。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;china&quot;, &quot;geopolitics&quot;, &quot;rareearth&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why is the world so worried about China’s control of rare earths?</a></div>
+      <div class="item-title-zh">为什么世界如此担心中国对稀土的控制？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MIT Tech Review &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">china · geopolitics · rareearth · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Global leaders are increasingly concerned about supply chain vulnerabilities due to China&#x27;s dominance in rare earth metal production. These materials are essential for modern technology and green energy transitions.</p>
+      <p class="summary-zh">全球领导人愈发担忧因中国在稀土金属生产中的主导地位而导致的供应链漏洞。这些材料对现代科技和绿色能源转型至关重要。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;epstein&quot;, &quot;politics&quot;, &quot;usa&quot;, &quot;law&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">What&#x27;s in the new Epstein bill and why is Trump trying to block it?</a></div>
+      <div class="item-title-zh">新爱泼斯坦法案包含什么内容，为什么特朗普试图阻止它？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">epstein · politics · usa · law</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The new Epstein bill aims to mandate the release of sensitive files to increase public transparency. Trump&#x27;s opposition to the bill has sparked a heated debate over government accountability.</p>
+      <p class="summary-zh">新爱泼斯坦法案旨在强制公开敏感文件以提升透明度。特朗普对该法案的反对引发了关于政府问责制的激烈辩论。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;india&quot;, &quot;eu&quot;, &quot;trade&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">India and EU sign &#x27;mother of all deals&#x27; as Trump reshapes global trade</a></div>
+      <div class="item-title-zh">印度与欧盟签署“母体协议”，特朗普正在重塑全球贸易</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">india · eu · trade · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">India and the EU have finalized a landmark trade deal aimed at strengthening economic ties. The agreement comes as Trump&#x27;s tariff-heavy policies reshape the international trade landscape.</p>
+      <p class="summary-zh">印度与欧盟签署了一项旨在加强经济关系的里程碑式贸易协议。该协议是在特朗普的高关税政策重塑全球贸易格局的背景下达成的。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;canada&quot;, &quot;privacy&quot;, &quot;law&quot;, &quot;policy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://news.ycombinator.com/item?id=50927980" target="_blank" rel="noopener" onclick="event.stopPropagation()">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></div>
+      <div class="item-title-zh">告诉HN：加拿大刚刚通过了破坏隐私的C-22法案，公司正在离开</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">Hacker News &middot; 14h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">canada · privacy · law · policy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Canadian citizens and tech companies are reacting to the passage of Bill C-22, citing severe privacy concerns. Many businesses are reportedly planning to exit the market in response to the new regulations.</p>
+      <p class="summary-zh">加拿大公民与科技公司对C-22法案的通过做出了反应，指责其严重损害隐私。据称，许多企业正计划以此为由退出市场。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">32 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">13:55 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+<a class="archive-date" href="/archive/2026-12-03.html">2026-12-03</a>
+<a class="archive-date" href="/archive/2026-12-02.html">2026-12-02</a>
+<a class="archive-date" href="/archive/2026-11-30.html">2026-11-30</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-17';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
