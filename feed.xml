@@ -6,7 +6,183 @@
 <atom:link href="https://news.wuwuwu.cc/feed.xml" rel="self" type="application/rss+xml"/>
 <description>每日中英双语科技与世界新闻摘要 · summarized by Gemini</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:53:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:59:47 +0000</lastBuildDate>
+<item>
+<title>【分享创造】年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演</title>
+<link>https://www.v2ex.com/t/1266096#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1266096#reply0</guid>
+<pubDate>Sun, 20 Dec 2026 12:53:50 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演，第一步就卡住了——于是我用 libsodium 做了「密语 Secret Whisper」</strong></p><p>A user performed a &#x27;30-day disappearance&#x27; simulation to ensure family access to digital assets. They developed a tool using libsodium to securely pass sensitive account information to loved ones.</p><p>作者为应对突发失联情况，对家庭数字化资产交接进行了桌面推演。为此他开发了一款基于 libsodium 的工具，以安全地将重要账号密码交付给家人。</p><p>Tags: security · privacy · cryptography</p>]]></description>
+</item>
+<item>
+<title>【分享创造】12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战</title>
+<link>https://www.v2ex.com/t/1266095#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1266095#reply0</guid>
+<pubDate>Sun, 20 Dec 2026 12:50:46 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>[分享创造] 12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战</strong></p><p>A developer optimized Qwen3.8 model inference on a 3080 Ti by creating a custom engine named Pedal. This significantly increased speed to 50 tok/s while maintaining accuracy.</p><p>开发者通过自研引擎 Pedal 优化了 Qwen3.8 模型在 3080 Ti 上的推理速度。该方案在保持模型精度的前提下，大幅提升了输出效率。</p><p>Tags: llm · optimization · gpu</p>]]></description>
+</item>
+<item>
+<title>【问与答】做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏</title>
+<link>https://www.v2ex.com/t/1266094#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1266094#reply0</guid>
+<pubDate>Sun, 20 Dec 2026 12:46:20 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[问与答] 做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏</strong></p><p>A creator built a curated directory of over 3600 web-based daily games. The site features a &#x27;Today&#x27;s Five&#x27; selection to help users find engaging puzzles and trivia.</p><p>创作者整理了一个收录 3600 多款网页小游戏的目录网站。该网站每日精选五款游戏，旨在为用户提供便捷的解谜娱乐体验。</p><p>Tags: web · gaming · curation</p>]]></description>
+</item>
+<item>
+<title>通胀不会轻易离去：我所看好的 3 只商业发展公司（BDCs）</title>
+<link>https://seekingalpha.com/article/4979249-inflation-isnt-going-anywhere-soon-3-bdcs-i-like-for-safe-income?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4979249-inflation-isnt-going-anywhere-soon-3-bdcs-i-like-for-safe-income?source=feed_all_articles</guid>
+<pubDate>Sun, 20 Dec 2026 12:45:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Inflation Isn&#x27;t Going Anywhere Soon: 3 BDCs I Like For Safe Income</strong></p><p>In a climate of persistent inflation, the author identifies three Business Development Companies (BDCs) that offer reliable income. These picks are highlighted for their potential to maintain steady payouts.</p><p>在持续的通胀环境下，作者推荐了三只能够提供稳定收入的商业发展公司。这些标的因其保持派息的能力而受到青睐。</p><p>Tags: investment · finance · inflation</p>]]></description>
+</item>
+<item>
+<title>美光科技：为何我们在创纪录财报发布后依然看跌</title>
+<link>https://seekingalpha.com/article/4979265-micron-why-we-are-still-bearish-after-record-earnings?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4979265-micron-why-we-are-still-bearish-after-record-earnings?source=feed_all_articles</guid>
+<pubDate>Sun, 20 Dec 2026 12:45:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Micron: Why We Are Still Bearish After Record Earnings</strong></p><p>Despite posting record-breaking earnings, analysts remain bearish on Micron Technology. They suggest that the company&#x27;s current performance may not be sustainable in the long term.</p><p>尽管美光科技发布了创纪录的财报，但分析师对其持看跌态度。他们认为该公司目前的业绩增长可能难以持续。</p><p>Tags: micron · stock · semiconductor</p>]]></description>
+</item>
+<item>
+<title>阻止 Anthropic 抓取您的网站内容</title>
+<link>https://github.com/LEXUGE/robotic</link>
+<guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
+<pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Block Anthropic traffic from your websites</strong></p><p>This article discusses methods for website owners to block web crawlers used by AI companies like Anthropic. It provides practical tips for protecting intellectual property from unauthorized training data scraping.</p><p>本文探讨了网站所有者如何通过技术手段屏蔽 Anthropic 等 AI 公司的网络爬虫。文章提供了保护知识产权免遭未经授权爬取的实用建议。</p><p>Tags: ai · web · scraping</p>]]></description>
+</item>
+<item>
+<title>我正通过一次买入一只股票的方式，构建我的美国梦</title>
+<link>https://seekingalpha.com/article/4978721-im-buying-the-american-dream-one-stock-at-a-time?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4978721-im-buying-the-american-dream-one-stock-at-a-time?source=feed_all_articles</guid>
+<pubDate>Sun, 20 Dec 2026 12:30:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>I&#x27;m Buying The American Dream One Stock At A Time</strong></p><p>The author outlines a long-term investment strategy focused on systematically acquiring quality stocks. This approach aims to build wealth steadily over time as part of an &#x27;American Dream&#x27; strategy.</p><p>作者详细阐述了一种通过系统化买入优质股票来构建个人财富的长期投资策略。这种方式旨在稳步积累资产，实现投资目标。</p><p>Tags: investing · finance · stocks</p>]]></description>
+</item>
+<item>
+<title>【程序员】观察到最近非常流行各种语音转文字，我放弃了</title>
+<link>https://www.v2ex.com/t/1266093#reply3</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1266093#reply3</guid>
+<pubDate>Sun, 20 Dec 2026 12:24:30 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了</strong></p><p>A developer discusses abandoning a project focused on speech-to-text tools. They cite high competition and the commoditization of AI features as reasons for exiting the market.</p><p>一名开发者分享了他放弃语音转文字类项目的原因。他认为该领域竞争过于激烈，且 AI 基础功能的平民化使其难以商业化。</p><p>Tags: ai · development · market</p>]]></description>
+</item>
+<item>
+<title>SpaceX：我曾看好它，但我低估了其机遇</title>
+<link>https://seekingalpha.com/article/4979273-spacex-i-was-bullish-but-i-underestimated-the-opportunity?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4979273-spacex-i-was-bullish-but-i-underestimated-the-opportunity?source=feed_all_articles</guid>
+<pubDate>Sun, 20 Dec 2026 12:17:03 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>SpaceX: I Was Bullish, But I Underestimated The Opportunity</strong></p><p>The author reflects on their previous bullish stance on SpaceX and admits they severely underestimated its growth potential. The piece analyzes why the company&#x27;s future prospects are even brighter than anticipated.</p><p>作者回顾了自己对比亚迪的看好，并承认严重低估了其发展潜力。文章分析了为何该公司的未来机遇远超预期。</p><p>Tags: spacex · investment · aerospace</p>]]></description>
+</item>
+<item>
+<title>【分享创造】开源了一个「律师的 IDE」：让 Claude Code 通过本机 MCP 给 Word 提可审阅的修订</title>
+<link>https://www.v2ex.com/t/1266092#reply1</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1266092#reply1</guid>
+<pubDate>Sun, 20 Dec 2026 12:16:51 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 开源了一个「律师的 IDE」：让 Claude Code 通过本机 MCP 给 Word 提可审阅的修订</strong></p><p>A lawyer-developer created an open-source IDE for legal professionals. The tool uses Claude Code and MCP to suggest tracked changes directly in Microsoft Word documents.</p><p>一名律师开发者开源了一款法律行业 IDE。该工具利用 Claude Code 和 MCP，能直接在 Word 文档中提出可审阅的修订建议。</p><p>Tags: ai · legal · productivity</p>]]></description>
+</item>
+<item>
+<title>戴尔：1320 亿美元的 AI 服务器积压订单揭示了什么？</title>
+<link>https://seekingalpha.com/article/4979272-dell-what-132b-ai-server-backlog-cannot-tell-you?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4979272-dell-what-132b-ai-server-backlog-cannot-tell-you?source=feed_all_articles</guid>
+<pubDate>Sun, 20 Dec 2026 12:13:33 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Dell: What A $132B AI Server Backlog Can&#x27;t Tell You</strong></p><p>An analysis of Dell&#x27;s massive backlog of AI server orders. The article questions what these figures imply for the company&#x27;s future growth and competitive position.</p><p>本文分析了戴尔公司庞大的 AI 服务器积压订单。作者探讨了这些数据对公司未来增长及市场竞争地位的影响。</p><p>Tags: dell · ai · servers</p>]]></description>
+</item>
+<item>
+<title>OpenAI 声称解决了另一个著名的数学千禧年难题</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
+<pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</strong></p><p>OpenAI announces that its AI has solved a prestigious, decades-old mathematical Millennium Prize problem. This achievement highlights the rapidly advancing problem-solving capabilities of AI in scientific fields.</p><p>OpenAI 宣布其 AI 已成功解决了一道困扰数学界数十年的千禧年难题。这一成就凸显了 AI 在科研领域处理复杂问题的能力正迅速提升。</p><p>Tags: openai · math · science</p>]]></description>
+</item>
+<item>
+<title>约旦处决三名涉教堂枪击案的男子</title>
+<link>https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sun, 20 Dec 2026 11:32:25 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Jordan executes three men over deadly church shooting</strong></p><p>Jordan has executed three individuals convicted in a deadly church shooting. This event was part of a broader series of executions carried out by the nation.</p><p>约旦近期执行了多名死刑犯的判决，其中包括三名涉嫌教堂枪击案的男子。这是该国近十年来最大规模的一次死刑执行。</p><p>Tags: jordan · news · justice</p>]]></description>
+</item>
+<item>
+<title>以色列总理艾森科特称政府“绝不投降”，抗议活动转趋暴力</title>
+<link>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sun, 20 Dec 2026 11:14:22 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Israeli PM Eisenkot says government &#x27;will not surrender&#x27; as protests turn violent</strong></p><p>As anti-government protests in Israel turn violent, Prime Minister Eisenkot reaffirms the government&#x27;s refusal to surrender. The situation remains tense amid public calls for political change.</p><p>以色列国内反政府抗议活动愈演愈烈并演变为暴力冲突，总理艾森科特对此表示绝不投降。当前政治局势依旧十分紧张。</p><p>Tags: israel · politics · protests</p>]]></description>
+</item>
+<item>
+<title>Show HN：一个专门用于深度钻研的网页浏览器</title>
+<link>https://news.ycombinator.com/item?id=50975131</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50975131</guid>
+<pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Show HN: A web browser for going down rabbit holes</strong></p><p>A developer shares a new web browser design tailored for &#x27;rabbit holes&#x27; and deep research. It is built to help users keep track of information during intense browsing sessions.</p><p>一名开发者分享了一款专为深度钻研和探索设计的网页浏览器。该工具旨在帮助用户在沉浸式浏览时更有效地管理信息流。</p><p>Tags: browser · productivity · research</p>]]></description>
+</item>
+<item>
+<title>2026 年 5 部最佳科幻电影——包括一部出人意料的儿童友好型作品</title>
+<link>https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant</strong></p><p>This article reviews the top five science fiction films of 2026. One standout entry is praised for being unexpectedly suitable for a younger audience.</p><p>文章盘点了 2026 年的五部最佳科幻电影。其中一部影片因其出人意料地适合儿童观看而受到特别推荐。</p><p>Tags: sci-fi · movies · culture</p>]]></description>
+</item>
+<item>
+<title>TypeScript 新的 Content Mapper API 是个大事件</title>
+<link>https://colinhacks.com/essays/typescript-content-mappers</link>
+<guid isPermaLink="true">https://colinhacks.com/essays/typescript-content-mappers</guid>
+<pubDate>Sun, 20 Dec 2026 07:48:49 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>TypeScript&#x27;s new Content Mapper API is a big deal</strong></p><p>The introduction of TypeScript&#x27;s Content Mapper API marks a significant shift for developers. It simplifies data mapping processes, enhancing overall code maintainability.</p><p>TypeScript 推出的 Content Mapper API 对开发者意义重大。该接口简化了数据映射流程，显著提升了代码的可维护性。</p><p>Tags: typescript · programming · api</p>]]></description>
+</item>
+<item>
+<title>澳大利亚内政部遭遇最新一波网络攻击</title>
+<link>https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sun, 20 Dec 2026 05:26:43 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks</strong></p><p>Multiple Australian organizations, including the Home Affairs department, have been targeted by recent cyber-attacks. Authorities are working to mitigate the impact of these security breaches.</p><p>包括内政部在内的多家澳大利亚机构近期遭遇了网络攻击。相关部门正努力减轻这些安全入侵带来的负面影响。</p><p>Tags: cybersecurity · australia · government</p>]]></description>
+</item>
+<item>
+<title>万斯在保守派大会上遭嘘声并质问抗议者</title>
+<link>https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sun, 20 Dec 2026 04:15:07 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Vance calls out hecklers as he&#x27;s booed at conservative conference</strong></p><p>Vice President Vance faced significant pushback during an appearance at AmericaFest. He actively confronted hecklers in the crowd during his speech.</p><p>副总统万斯在出席 AmericaFest 大会时遭遇了观众的强烈嘘声。他在演讲过程中直接回击了现场的抗议者。</p><p>Tags: politics · usa · vance</p>]]></description>
+</item>
+<item>
+<title>塞尔维亚寻求国际帮助调查工厂爆炸案</title>
+<link>https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sun, 20 Dec 2026 02:00:53 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Serbia seeks international help to investigate factory explosion</strong></p><p>Serbia has requested international assistance to investigate a deadly factory explosion. The cause remains unknown, amid rumors of potential foreign intelligence involvement.</p><p>塞尔维亚已请求国际援助，以调查近日发生的一起工厂爆炸案。目前起因尚不明确，有传闻称此事可能与外国间谍活动有关。</p><p>Tags: serbia · explosion · investigation</p>]]></description>
+</item>
+<item>
+<title>我弟弟破产了，父母正以折扣价把价值 85 万美元的房子卖给他。我反对是否自私？</title>
+<link>https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories</guid>
+<pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</strong></p><p>A reader struggles with their parents&#x27; decision to sell a family home at a discount to an insolvent brother. They question if their opposition is ethically motivated or selfish.</p><p>一位读者对父母折价售房给破产弟弟的行为感到不满。他们正在反思自己持反对意见的动机是否公平公正。</p><p>Tags: finance · family · realestate</p>]]></description>
+</item>
+<item>
+<title>AI 变得更强、反弹也更猛烈的一年</title>
+<link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+<guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+<pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>The year AI got better, and the backlash got worse</strong></p><p>A retrospective on the AI landscape in 2026. The report covers the rapid advancement of AI agents and the growing public backlash against the technology.</p><p>本文回顾了 2026 年的 AI 发展历程。报告分析了 AI 代理能力的飞速提升，以及公众对该技术日益加剧的抵触情绪。</p><p>Tags: ai · review · technology</p>]]></description>
+</item>
 <item>
 <title>为防御而建：针对AI安全隐忧选择性增加WCBR</title>
 <link>https://seekingalpha.com/article/4979182-built-for-the-breach-selectively-add-wcbr-around-ai-security-fears?source=feed_all_articles</link>
@@ -1430,182 +1606,6 @@
 <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
 <category>AI</category>
 <description><![CDATA[<p><strong>OpenAI claims ChatGPT will use your computer faster than you can with Skydive</strong></p><p>OpenAI&#x27;s Skydive interface, powered by the new GPT-6.1 Terra model, aims to automate desktop tasks at high speed. It can actively interact with macOS applications on behalf of the user.</p><p>OpenAI 的 Skydive 界面由 GPT-6.1 Terra 模型驱动，旨在高速自动化桌面任务。它能够代替用户与 macOS 应用进行交互。</p><p>Tags: openai · ai · productivity</p>]]></description>
-</item>
-<item>
-<title>新的激励措施能迫使石油和天然气生产商封堵甲烷泄漏吗？</title>
-<link>https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Mon, 14 Dec 2026 18:12:33 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Will new incentives finally force oil and gas producers to plug methane leaks?</strong></p><p>Initiatives backed by King Charles aim to incentivize energy producers to eliminate methane leaks. Methane remains a significant contributor to global climate change.</p><p>在查尔斯国王的支持下，多项举措旨在激励能源生产商消除甲烷泄漏。甲烷仍是导致全球气候变化的主要因素之一。</p><p>Tags: environment · energy · climate</p>]]></description>
-</item>
-<item>
-<title>AI 克隆经济</title>
-<link>https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/</guid>
-<pubDate>Mon, 14 Dec 2026 18:07:49 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>The AI clone economy</strong></p><p>The article explores the emerging trend of professional AI cloning, such as doctors digitizing themselves for market research. It highlights the potential ethical and economic implications.</p><p>文章探讨了职业 AI 克隆的新趋势，例如医生为了市场调研而对自己进行数字化。文章重点分析了其潜在的道德和经济影响。</p><p>Tags: ai · ethics · business</p>]]></description>
-</item>
-<item>
-<title>认识 Skydive</title>
-<link>https://openai.com/index/meet-skydive</link>
-<guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
-<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Meet Skydive</strong></p><p>Skydive allows ChatGPT to perceive and control a Mac environment in real-time. It follows user instructions to execute complex tasks directly within the operating system.</p><p>Skydive 使 ChatGPT 能够实时感知并操作 Mac 环境。它根据用户的指令，直接在操作系统内执行复杂的任务。</p><p>Tags: openai · automation · macos</p>]]></description>
-</item>
-<item>
-<title>保险是答案吗？</title>
-<link>https://openai.com/index/is-insurance-the-answer</link>
-<guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
-<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Is insurance the answer?</strong></p><p>Dean Ball discusses the role of independent assessments in pricing risk for frontier AI development. Insurance could provide a mechanism to manage safety failures in research labs.</p><p>Dean Ball 讨论了独立评估在为前沿 AI 开发定价风险中的作用。保险可以作为管理研究实验室安全故障的一种机制。</p><p>Tags: ai · insurance · safety</p>]]></description>
-</item>
-<item>
-<title>缺乏答案的情况下，关于致命的塞尔维亚爆炸事件的传言四起</title>
-<link>https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Mon, 14 Dec 2026 17:55:28 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>In the absence of answers, rumours swirl over deadly Serbian explosion</strong></p><p>An investigation into the causes of the Prva Iskra explosion continues amidst rumors. Theories range from human error to potential state-sponsored sabotage.</p><p>针对 Prva Iskra 爆炸原因的调查在各种流言中持续进行。理论涵盖了从人为错误到可能的国家级破坏等多种可能性。</p><p>Tags: explosion · serbia · news</p>]]></description>
-</item>
-<item>
-<title>俄罗斯确认在乌克兰的圣诞节和新年停火</title>
-<link>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Mon, 14 Dec 2026 16:23:19 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Russia confirms Christmas and New Year ceasefires in Ukraine</strong></p><p>Russia has announced limited ceasefires during the holiday season. If upheld, these six days could provide a temporary reprieve for civilians in the conflict zone.</p><p>俄罗斯宣布在假期期间实行有限停火。如果得以遵守，这六天将为冲突地区的平民提供暂时的喘息机会。</p><p>Tags: russia · ukraine · ceasefire</p>]]></description>
-</item>
-<item>
-<title>美国育龄妇女中近半数患有缺铁症</title>
-<link>https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Mon, 14 Dec 2026 16:05:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Iron deficiency affects nearly half of women of reproductive age in the US</strong></p><p>New medical guidelines have updated the diagnostic thresholds for iron deficiency. As a result, nearly half of American women aged 12 to 49 are now classified as iron deficient.</p><p>新的医疗指南更新了缺铁症的诊断阈值。因此，近半数 12 至 49 岁的美国女性现在被归类为缺铁群体。</p><p>Tags: health · science · medicine</p>]]></description>
-</item>
-<item>
-<title>以色列新内阁批准对 2023 年 10 月 7 日袭击事件进行调查</title>
-<link>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Mon, 14 Dec 2026 16:03:02 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Israel&#x27;s new cabinet approves inquiry into 7 October 2023 attack</strong></p><p>The Israeli government has formally approved an inquiry into the security failures surrounding the October 7th Hamas attack. This is the first official investigation into the event.</p><p>以色列政府已正式批准对 10 月 7 日哈马斯袭击事件相关的安全失误进行调查。这是对该事件的首次官方调查。</p><p>Tags: israel · conflict · politics</p>]]></description>
-</item>
-<item>
-<title>13 个极其困难的科学谜题来测试你的头脑</title>
-<link>https://www.newscientist.com/article/2589328-13-fiendishly-difficult-scientific-riddles-to-test-your-mind/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2589328-13-fiendishly-difficult-scientific-riddles-to-test-your-mind/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>13 fiendishly difficult scientific riddles to test your mind</strong></p><p>The article presents 13 challenging scientific riddles covering history, biology, and mathematics. It serves as a stimulating exercise for those interested in scientific exploration.</p><p>文章提出了 13 个涵盖历史、生物学和数学的科学谜题。旨在为对科学探索感兴趣的读者提供头脑风暴。</p><p>Tags: science · riddles · education</p>]]></description>
-</item>
-<item>
-<title>OpenAI 公布了被认为还需要数十年才能证明的数学证明</title>
-<link>https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Mon, 14 Dec 2026 15:50:10 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>OpenAI reveals mathematical proof that was thought to be decades away</strong></p><p>OpenAI has published proofs for 12 complex mathematical problems, including Schanuel&#x27;s conjecture. This accomplishment showcases the rapid advancement of AI in abstract mathematics.</p><p>OpenAI 公布了包括 Schanuel 猜想在内的 12 个复杂数学难题的证明。这一成就展示了 AI 在抽象数学领域的快速进步。</p><p>Tags: openai · ai · mathematics</p>]]></description>
-</item>
-<item>
-<title>中国地震造成 61 人死亡，救援人员在严寒天气下搜寻幸存者</title>
-<link>https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Mon, 14 Dec 2026 15:03:43 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>China earthquake kills 61 as rescuers search for survivors in freezing weather</strong></p><p>A major earthquake in Gansu, China, has resulted in 61 fatalities and collapsed buildings. Rescue teams are working in freezing conditions to find trapped survivors.</p><p>中国甘肃发生大地震，导致 61 人遇难，多处房屋倒塌。救援队正在严寒天气下搜寻被困者。</p><p>Tags: earthquake · china · disaster</p>]]></description>
-</item>
-<item>
-<title>下载：医生的 AI 克隆和不完全的突破</title>
-<link>https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/</guid>
-<pubDate>Mon, 14 Dec 2026 13:10:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>The Download: AI clones of doctors and not-quite-breakthroughs</strong></p><p>The newsletter covers how doctors are being paid to train AI clones of themselves for market research. It also discusses the latest tech news and incomplete scientific breakthroughs.</p><p>本期通讯讨论了医生如何通过创建 AI 克隆来赚取市场研究费用。同时还涵盖了最新的科技新闻和科研动态。</p><p>Tags: ai · tech · healthcare</p>]]></description>
-</item>
-<item>
-<title>测谎小游戏</title>
-<link>https://www.v2ex.com/t/1264386#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1264386#reply0</guid>
-<pubDate>Sun, 13 Dec 2026 22:19:21 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 测谎小游戏</strong></p><p>A simple web-based lie detector game is available for users to try out. The developer invites everyone to play and enjoy the experience.</p><p>这是一个有趣的网页测谎小游戏，开发者欢迎大家参与尝试。感兴趣的朋友可以通过提供的链接直接游玩。</p><p>Tags: web · game · fun</p>]]></description>
-</item>
-<item>
-<title>在线音视频转文字工具 Transcribe 1</title>
-<link>https://www.v2ex.com/t/1264385#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1264385#reply0</guid>
-<pubDate>Sun, 13 Dec 2026 21:45:07 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 做了个在线音视频转文字工具 Transcribe 1，支持导出 SRT</strong></p><p>Transcribe 1 is a new web tool that converts audio and video files into text, supporting 93 languages. It allows users to view transcriptions directly and export them as SRT subtitle files.</p><p>Transcribe 1 是一款支持 93 种语言的网页工具，可将音视频录音转写为文本。用户可以在线查看转写结果，并支持导出为 SRT 字幕文件。</p><p>Tags: ai · tool · transcription · srt</p>]]></description>
-</item>
-<item>
-<title>OnePlus Pad 2 Pro 上的原生 macOS</title>
-<link>https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</link>
-<guid isPermaLink="true">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</guid>
-<pubDate>Sun, 13 Dec 2026 21:00:41 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Native macOS on OnePlus Pad 2 Pro</strong></p><p>Discussions are surfacing about running native macOS on the OnePlus Pad 2 Pro. The community is exploring the technical feasibility of this hardware conversion.</p><p>社区正在探讨在一加 Pad 2 Pro 上运行原生 macOS 的可能性。这引发了关于硬件兼容性和技术实现的讨论。</p><p>Tags: macos · oneplus · hardware</p>]]></description>
-</item>
-<item>
-<title>什么能拯救标普 500 指数？答案可能让你惊讶（技术分析）</title>
-<link>https://seekingalpha.com/article/4977409-what-can-save-the-s-and-p500-the-answer-may-surprise-you-technical-analysis?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4977409-what-can-save-the-s-and-p500-the-answer-may-surprise-you-technical-analysis?source=feed_all_articles</guid>
-<pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>What Can Save The S&amp;P 500? The Answer May Surprise You (Technical Analysis)</strong></p><p>This article explores technical analysis perspectives on the future of the S&amp;P 500. It offers counterintuitive insights into what might stabilize or boost the market.</p><p>本文从技术分析角度探讨了标普 500 指数的未来走向。文章提出了一些可能让人意外的见解，分析了支撑市场的关键因素。</p><p>Tags: stocks · sp500 · finance · analysis</p>]]></description>
-</item>
-<item>
-<title>塞尔维亚爆炸死亡人数升至 14 人</title>
-<link>https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Sun, 13 Dec 2026 20:59:41 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Serbia explosion death toll rises to 14 as thousands still displaced</strong></p><p>The death toll from the explosion in Barič has risen to 14, with thousands remaining displaced. Officials warn against speculating about the cause of the disaster.</p><p>塞尔维亚巴里奇爆炸事件的死亡人数已升至 14 人，仍有数千人流离失所。官方呼吁公众不要对事故原因进行猜测。</p><p>Tags: serbia · explosion · news</p>]]></description>
-</item>
-<item>
-<title>URNM 在铀矿行业提供极佳的风险回报</title>
-<link>https://seekingalpha.com/article/4977471-urnm-offers-an-excellent-risk-reward-in-the-uranium-industry?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4977471-urnm-offers-an-excellent-risk-reward-in-the-uranium-industry?source=feed_all_articles</guid>
-<pubDate>Sun, 13 Dec 2026 20:35:13 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>URNM Offers An Excellent Risk Reward In The Uranium Industry</strong></p><p>The article analyzes the URNM ETF, suggesting it offers an excellent risk-reward ratio for investors in the uranium industry. It highlights market potential within the sector.</p><p>本文分析了 URNM 铀矿 ETF，认为该基金在铀产业中提供了极佳的风险回报比。文章强调了该领域未来的投资潜力。</p><p>Tags: uranium · etf · investing · finance</p>]]></description>
-</item>
-<item>
-<title>TCW Core Plus Bond ETF 2026 年第三季度评述</title>
-<link>https://seekingalpha.com/article/4977470-tcw-core-plus-bond-etf-q3-2026-commentary?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4977470-tcw-core-plus-bond-etf-q3-2026-commentary?source=feed_all_articles</guid>
-<pubDate>Sun, 13 Dec 2026 20:32:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>TCW Core Plus Bond ETF Q3 2026 Commentary</strong></p><p>This report provides a commentary on the performance and outlook of the TCW Core Plus Bond ETF for Q3 2026. It focuses on bond market trends and fund strategy.</p><p>这份报告评述了 TCW Core Plus 债券 ETF 在 2026 年第三季度的表现。内容重点关注了债券市场趋势及该基金的投资策略。</p><p>Tags: bonds · etf · finance · q3</p>]]></description>
-</item>
-<item>
-<title>FTEC：利用富达优秀的科技 ETF 在抛售中增持</title>
-<link>https://seekingalpha.com/article/4977469-ftec-reload-on-sell-off-with-fidelitys-excellent-technology-etf?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4977469-ftec-reload-on-sell-off-with-fidelitys-excellent-technology-etf?source=feed_all_articles</guid>
-<pubDate>Sun, 13 Dec 2026 20:31:25 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>FTEC: Reload On Sell-Off With Fidelity&#x27;s Excellent Technology ETF</strong></p><p>The author recommends reloading positions in Fidelity&#x27;s FTEC technology ETF during market sell-offs. The article highlights the fund&#x27;s quality and potential for recovery.</p><p>作者建议在市场抛售期间，趁机增持富达旗下的 FTEC 科技 ETF。文章分析了该基金的质量及其长期复苏潜力。</p><p>Tags: etf · stocks · tech · finance</p>]]></description>
-</item>
-<item>
-<title>关于超大规模数据中心服务商</title>
-<link>https://seekingalpha.com/article/4977472-the-next-ai-trade-belongs-to-the-hyperscalers?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4977472-the-next-ai-trade-belongs-to-the-hyperscalers?source=feed_all_articles</guid>
-<pubDate>Sun, 13 Dec 2026 20:30:00 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>All About The Hyperscalers</strong></p><p>This piece provides an overview of &#x27;hyperscalers&#x27; and their evolving role in the tech landscape. It examines the impact these companies have on global infrastructure.</p><p>本文概述了“超大规模数据中心服务商”及其在科技领域不断演变的作用。文章探讨了这些巨头对全球数字基础设施的影响。</p><p>Tags: hyperscale · cloud · infrastructure</p>]]></description>
-</item>
-<item>
-<title>询问 HN：你正在做什么？（2026 年 12 月）</title>
-<link>https://news.ycombinator.com/item?id=50880426</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50880426</guid>
-<pubDate>Sun, 13 Dec 2026 19:58:37 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Ask HN: What are you working on? (December 2026)</strong></p><p>The Hacker News community shares their current projects, side hustles, and professional endeavors for December 2026. It serves as a monthly check-in for developers and entrepreneurs.</p><p>Hacker News 社区用户分享了他们 2026 年 12 月正在进行的项目和工作。这是一个开发者与创业者交流进度的月度互动贴。</p><p>Tags: hackernews · community · dev</p>]]></description>
 </item>
 </channel>
 </rss>

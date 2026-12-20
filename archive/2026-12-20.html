@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">34</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">8</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-20 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Sun Dec 20 2026 &middot; 34 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;llm&quot;, &quot;optimization&quot;, &quot;gpu&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1266095#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战</a></div>
+      <div class="item-title-zh">【分享创造】12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">llm · optimization · gpu</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer optimized Qwen3.8 model inference on a 3080 Ti by creating a custom engine named Pedal. This significantly increased speed to 50 tok/s while maintaining accuracy.</p>
+      <p class="summary-zh">开发者通过自研引擎 Pedal 优化了 Qwen3.8 模型在 3080 Ti 上的推理速度。该方案在保持模型精度的前提下，大幅提升了输出效率。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;math&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem" target="_blank" rel="noopener" onclick="event.stopPropagation()">OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</a></div>
+      <div class="item-title-zh">OpenAI 声称解决了另一个著名的数学千禧年难题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · math · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI announces that its AI has solved a prestigious, decades-old mathematical Millennium Prize problem. This achievement highlights the rapidly advancing problem-solving capabilities of AI in scientific fields.</p>
+      <p class="summary-zh">OpenAI 宣布其 AI 已成功解决了一道困扰数学界数十年的千禧年难题。这一成就凸显了 AI 在科研领域处理复杂问题的能力正迅速提升。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;security&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</a></div>
+      <div class="item-title-zh">“这让我彻夜难眠”：流氓 AI 代理会清空我的银行账户和毕生积蓄吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MarketWatch &middot; 15h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · security · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A concerned individual asks about the risks posed by rogue AI agents to personal banking security. The article addresses the growing anxiety surrounding AI-driven cyber threats.</p>
+      <p class="summary-zh">一名焦虑的读者提出了关于流氓 AI 代理盗取个人银行账户的风险。文章探讨了社会对 AI 引发的网络安全威胁日益增长的担忧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;review&quot;, &quot;technology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener" onclick="event.stopPropagation()">The year AI got better, and the backlash got worse</a></div>
+      <div class="item-title-zh">AI 变得更强、反弹也更猛烈的一年</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 21h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · review · technology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A retrospective on the AI landscape in 2026. The report covers the rapid advancement of AI agents and the growing public backlash against the technology.</p>
+      <p class="summary-zh">本文回顾了 2026 年的 AI 发展历程。报告分析了 AI 代理能力的飞速提升，以及公众对该技术日益加剧的抵触情绪。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;ai&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener" onclick="event.stopPropagation()">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></div>
+      <div class="item-title-zh">保持联系：衡量人类对代理驱动的 AI 研究的监督</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">OpenAI Blog &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · ai · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI evaluates the level of human oversight required for AI agents conducting research. The study tracks how researchers verify and guide autonomous scientific decisions.</p>
+      <p class="summary-zh">OpenAI 正在评估人类对 AI 代理进行科研时的监督水平。该研究旨在追踪人类如何核实并引导 AI 做出科学决策。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;security&quot;, &quot;privacy&quot;, &quot;cryptography&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1266096#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演，第一步就卡住了——于是我用 libsodium 做了「密语 Secret Whisper」</a></div>
+      <div class="item-title-zh">【分享创造】年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">security · privacy · cryptography</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A user performed a &#x27;30-day disappearance&#x27; simulation to ensure family access to digital assets. They developed a tool using libsodium to securely pass sensitive account information to loved ones.</p>
+      <p class="summary-zh">作者为应对突发失联情况，对家庭数字化资产交接进行了桌面推演。为此他开发了一款基于 libsodium 的工具，以安全地将重要账号密码交付给家人。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;web&quot;, &quot;gaming&quot;, &quot;curation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1266094#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[问与答] 做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏</a></div>
+      <div class="item-title-zh">【问与答】做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">web · gaming · curation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A creator built a curated directory of over 3600 web-based daily games. The site features a &#x27;Today&#x27;s Five&#x27; selection to help users find engaging puzzles and trivia.</p>
+      <p class="summary-zh">创作者整理了一个收录 3600 多款网页小游戏的目录网站。该网站每日精选五款游戏，旨在为用户提供便捷的解谜娱乐体验。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;web&quot;, &quot;scraping&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.com/LEXUGE/robotic" target="_blank" rel="noopener" onclick="event.stopPropagation()">Block Anthropic traffic from your websites</a></div>
+      <div class="item-title-zh">阻止 Anthropic 抓取您的网站内容</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · web · scraping</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article discusses methods for website owners to block web crawlers used by AI companies like Anthropic. It provides practical tips for protecting intellectual property from unauthorized training data scraping.</p>
+      <p class="summary-zh">本文探讨了网站所有者如何通过技术手段屏蔽 Anthropic 等 AI 公司的网络爬虫。文章提供了保护知识产权免遭未经授权爬取的实用建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;development&quot;, &quot;market&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1266093#reply3" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了</a></div>
+      <div class="item-title-zh">【程序员】观察到最近非常流行各种语音转文字，我放弃了</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · development · market</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer discusses abandoning a project focused on speech-to-text tools. They cite high competition and the commoditization of AI features as reasons for exiting the market.</p>
+      <p class="summary-zh">一名开发者分享了他放弃语音转文字类项目的原因。他认为该领域竞争过于激烈，且 AI 基础功能的平民化使其难以商业化。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;legal&quot;, &quot;productivity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1266092#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 开源了一个「律师的 IDE」：让 Claude Code 通过本机 MCP 给 Word 提可审阅的修订</a></div>
+      <div class="item-title-zh">【分享创造】开源了一个「律师的 IDE」：让 Claude Code 通过本机 MCP 给 Word 提可审阅的修订</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · legal · productivity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A lawyer-developer created an open-source IDE for legal professionals. The tool uses Claude Code and MCP to suggest tracked changes directly in Microsoft Word documents.</p>
+      <p class="summary-zh">一名律师开发者开源了一款法律行业 IDE。该工具利用 Claude Code 和 MCP，能直接在 Word 文档中提出可审阅的修订建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;browser&quot;, &quot;productivity&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://news.ycombinator.com/item?id=50975131" target="_blank" rel="noopener" onclick="event.stopPropagation()">Show HN: A web browser for going down rabbit holes</a></div>
+      <div class="item-title-zh">Show HN：一个专门用于深度钻研的网页浏览器</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">browser · productivity · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer shares a new web browser design tailored for &#x27;rabbit holes&#x27; and deep research. It is built to help users keep track of information during intense browsing sessions.</p>
+      <p class="summary-zh">一名开发者分享了一款专为深度钻研和探索设计的网页浏览器。该工具旨在帮助用户在沉浸式浏览时更有效地管理信息流。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;typescript&quot;, &quot;programming&quot;, &quot;api&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank" rel="noopener" onclick="event.stopPropagation()">TypeScript&#x27;s new Content Mapper API is a big deal</a></div>
+      <div class="item-title-zh">TypeScript 新的 Content Mapper API 是个大事件</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">typescript · programming · api</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The introduction of TypeScript&#x27;s Content Mapper API marks a significant shift for developers. It simplifies data mapping processes, enhancing overall code maintainability.</p>
+      <p class="summary-zh">TypeScript 推出的 Content Mapper API 对开发者意义重大。该接口简化了数据映射流程，显著提升了代码的可维护性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;shopping&quot;, &quot;deals&quot;, &quot;holiday&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">These are our favorite on-sale gifts you can still grab ahead of Christmas</a></div>
+      <div class="item-title-zh">这些是我们推荐的圣诞节前仍可入手的打折好礼</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 18h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">shopping · deals · holiday</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Verge curates a list of holiday gift deals available before Christmas. These products offer great value and are currently marked down at various retailers.</p>
+      <p class="summary-zh">The Verge 整理了一份圣诞节前值得入手的优惠礼品清单。这些商品目前在各大零售商处都有不错的折扣。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;investment&quot;, &quot;finance&quot;, &quot;inflation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4979249-inflation-isnt-going-anywhere-soon-3-bdcs-i-like-for-safe-income?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Inflation Isn&#x27;t Going Anywhere Soon: 3 BDCs I Like For Safe Income</a></div>
+      <div class="item-title-zh">通胀不会轻易离去：我所看好的 3 只商业发展公司（BDCs）</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">investment · finance · inflation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">In a climate of persistent inflation, the author identifies three Business Development Companies (BDCs) that offer reliable income. These picks are highlighted for their potential to maintain steady payouts.</p>
+      <p class="summary-zh">在持续的通胀环境下，作者推荐了三只能够提供稳定收入的商业发展公司。这些标的因其保持派息的能力而受到青睐。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;micron&quot;, &quot;stock&quot;, &quot;semiconductor&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4979265-micron-why-we-are-still-bearish-after-record-earnings?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Micron: Why We Are Still Bearish After Record Earnings</a></div>
+      <div class="item-title-zh">美光科技：为何我们在创纪录财报发布后依然看跌</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">micron · stock · semiconductor</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Despite posting record-breaking earnings, analysts remain bearish on Micron Technology. They suggest that the company&#x27;s current performance may not be sustainable in the long term.</p>
+      <p class="summary-zh">尽管美光科技发布了创纪录的财报，但分析师对其持看跌态度。他们认为该公司目前的业绩增长可能难以持续。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;investing&quot;, &quot;finance&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4978721-im-buying-the-american-dream-one-stock-at-a-time?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">I&#x27;m Buying The American Dream One Stock At A Time</a></div>
+      <div class="item-title-zh">我正通过一次买入一只股票的方式，构建我的美国梦</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">investing · finance · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author outlines a long-term investment strategy focused on systematically acquiring quality stocks. This approach aims to build wealth steadily over time as part of an &#x27;American Dream&#x27; strategy.</p>
+      <p class="summary-zh">作者详细阐述了一种通过系统化买入优质股票来构建个人财富的长期投资策略。这种方式旨在稳步积累资产，实现投资目标。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;spacex&quot;, &quot;investment&quot;, &quot;aerospace&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4979273-spacex-i-was-bullish-but-i-underestimated-the-opportunity?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">SpaceX: I Was Bullish, But I Underestimated The Opportunity</a></div>
+      <div class="item-title-zh">SpaceX：我曾看好它，但我低估了其机遇</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">spacex · investment · aerospace</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author reflects on their previous bullish stance on SpaceX and admits they severely underestimated its growth potential. The piece analyzes why the company&#x27;s future prospects are even brighter than anticipated.</p>
+      <p class="summary-zh">作者回顾了自己对比亚迪的看好，并承认严重低估了其发展潜力。文章分析了为何该公司的未来机遇远超预期。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;dell&quot;, &quot;ai&quot;, &quot;servers&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4979272-dell-what-132b-ai-server-backlog-cannot-tell-you?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Dell: What A $132B AI Server Backlog Can&#x27;t Tell You</a></div>
+      <div class="item-title-zh">戴尔：1320 亿美元的 AI 服务器积压订单揭示了什么？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">dell · ai · servers</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An analysis of Dell&#x27;s massive backlog of AI server orders. The article questions what these figures imply for the company&#x27;s future growth and competitive position.</p>
+      <p class="summary-zh">本文分析了戴尔公司庞大的 AI 服务器积压订单。作者探讨了这些数据对公司未来增长及市场竞争地位的影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;tax&quot;, &quot;settlement&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?</a></div>
+      <div class="item-title-zh">我儿子将从诉讼中获得 30 万美元和解金，如何保护其免受国税局影响？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · tax · settlement</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A parent seeks financial advice on how to manage a large settlement for their son. The focus is on tax-efficient strategies and long-term asset protection.</p>
+      <p class="summary-zh">一位家长就如何管理其儿子的巨额和解金寻求财务建议。重点在于如何实现税务合规并实现长期的资产保值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;family&quot;, &quot;advice&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</a></div>
+      <div class="item-title-zh">“我妻子认为给他钱很傻”：我弟弟需要 2000 美元给孩子买圣诞礼物，我该答应吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 14h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · family · advice</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An individual is debating whether to lend money to their brother for holiday gifts. The dilemma centers on personal family boundaries versus financial assistance.</p>
+      <p class="summary-zh">一名读者在纠结是否应借钱给弟弟购买圣诞礼物。此困境反映了个人家庭边界与亲情援助之间的微妙权衡。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;family&quot;, &quot;realestate&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</a></div>
+      <div class="item-title-zh">我弟弟破产了，父母正以折扣价把价值 85 万美元的房子卖给他。我反对是否自私？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 14h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · family · realestate</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A reader struggles with their parents&#x27; decision to sell a family home at a discount to an insolvent brother. They question if their opposition is ethically motivated or selfish.</p>
+      <p class="summary-zh">一位读者对父母折价售房给破产弟弟的行为感到不满。他们正在反思自己持反对意见的动机是否公平公正。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;math&quot;, &quot;ethics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The latest mathpocalypse drop is a new low for responsible scientific disclosure</a></div>
+      <div class="item-title-zh">最新的 mathpocalypse 事件是对负责任科学披露的新低点</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · math · ethics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author criticizes the trend of announcing major mathematical breakthroughs on social media without sufficient detail. They call for more responsible and transparent scientific communication.</p>
+      <p class="summary-zh">作者批评了当前在社交媒体上简略发布重大数学突破的趋势。他们呼吁进行更负责任、更透明的科学传播。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;ai&quot;, &quot;biology&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Claude conjectures have nothing to do with the big problems in biology</a></div>
+      <div class="item-title-zh">Claude 的猜想与生物学的大问题无关</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · biology · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Anthropic&#x27;s list of biological discoveries made by Claude AI is analyzed as trifling. Experts argue that these findings fail to address the core challenges in modern biology.</p>
+      <p class="summary-zh">专家分析认为 Anthropic 利用 Claude AI 得出的生物学发现意义有限。这些成果未能触及现代生物学的核心难题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;nature&quot;, &quot;innovation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Fungus-infused wood glows in the dark</a></div>
+      <div class="item-title-zh">注入真菌的木头能在黑暗中发光</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · nature · innovation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers have discovered that infusing wood with bioluminescent fungi makes it glow. This innovation offers potential applications for sustainable, eco-friendly lighting.</p>
+      <p class="summary-zh">研究发现，将生物发光真菌注入木材可使其在黑暗中发光。这一创新为开发环保照明产品提供了新思路。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;health&quot;, &quot;adhd&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">US-approved nerve stimulator may not actually help children with ADHD</a></div>
+      <div class="item-title-zh">美国批准的神经刺激器可能实际上并不能帮助 ADHD 儿童</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · health · adhd</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New research suggests that an FDA-approved nerve stimulator for ADHD in children may lack real benefits. The findings challenge the device&#x27;s efficacy despite initial approvals.</p>
+      <p class="summary-zh">最新研究显示，一款获批用于治疗儿童 ADHD 的神经刺激器可能并无显著疗效。该结论挑战了该设备的有效性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;longevity&quot;, &quot;ethics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why people aren’t always on board with longevity research</a></div>
+      <div class="item-title-zh">为什么人们并不总是支持长寿研究</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · longevity · ethics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article explores the skepticism surrounding longevity research and the desire to reverse aging. It highlights both the ethical concerns and the personal fears associated with these advancements.</p>
+      <p class="summary-zh">本文深入探讨了人们对长寿及延缓衰老研究的质疑态度。文章揭示了这些技术进步背后所引发的道德担忧与心理顾虑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;jordan&quot;, &quot;news&quot;, &quot;justice&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jordan executes three men over deadly church shooting</a></div>
+      <div class="item-title-zh">约旦处决三名涉教堂枪击案的男子</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">jordan · news · justice</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Jordan has executed three individuals convicted in a deadly church shooting. This event was part of a broader series of executions carried out by the nation.</p>
+      <p class="summary-zh">约旦近期执行了多名死刑犯的判决，其中包括三名涉嫌教堂枪击案的男子。这是该国近十年来最大规模的一次死刑执行。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;israel&quot;, &quot;politics&quot;, &quot;protests&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Israeli PM Eisenkot says government &#x27;will not surrender&#x27; as protests turn violent</a></div>
+      <div class="item-title-zh">以色列总理艾森科特称政府“绝不投降”，抗议活动转趋暴力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">israel · politics · protests</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">As anti-government protests in Israel turn violent, Prime Minister Eisenkot reaffirms the government&#x27;s refusal to surrender. The situation remains tense amid public calls for political change.</p>
+      <p class="summary-zh">以色列国内反政府抗议活动愈演愈烈并演变为暴力冲突，总理艾森科特对此表示绝不投降。当前政治局势依旧十分紧张。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;sci-fi&quot;, &quot;movies&quot;, &quot;culture&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant</a></div>
+      <div class="item-title-zh">2026 年 5 部最佳科幻电影——包括一部出人意料的儿童友好型作品</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">New Scientist &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">sci-fi · movies · culture</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article reviews the top five science fiction films of 2026. One standout entry is praised for being unexpectedly suitable for a younger audience.</p>
+      <p class="summary-zh">文章盘点了 2026 年的五部最佳科幻电影。其中一部影片因其出人意料地适合儿童观看而受到特别推荐。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;cybersecurity&quot;, &quot;australia&quot;, &quot;government&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks</a></div>
+      <div class="item-title-zh">澳大利亚内政部遭遇最新一波网络攻击</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cybersecurity · australia · government</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Multiple Australian organizations, including the Home Affairs department, have been targeted by recent cyber-attacks. Authorities are working to mitigate the impact of these security breaches.</p>
+      <p class="summary-zh">包括内政部在内的多家澳大利亚机构近期遭遇了网络攻击。相关部门正努力减轻这些安全入侵带来的负面影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;politics&quot;, &quot;usa&quot;, &quot;vance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Vance calls out hecklers as he&#x27;s booed at conservative conference</a></div>
+      <div class="item-title-zh">万斯在保守派大会上遭嘘声并质问抗议者</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">politics · usa · vance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Vice President Vance faced significant pushback during an appearance at AmericaFest. He actively confronted hecklers in the crowd during his speech.</p>
+      <p class="summary-zh">副总统万斯在出席 AmericaFest 大会时遭遇了观众的强烈嘘声。他在演讲过程中直接回击了现场的抗议者。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;serbia&quot;, &quot;explosion&quot;, &quot;investigation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Serbia seeks international help to investigate factory explosion</a></div>
+      <div class="item-title-zh">塞尔维亚寻求国际帮助调查工厂爆炸案</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 10h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">serbia · explosion · investigation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Serbia has requested international assistance to investigate a deadly factory explosion. The cause remains unknown, amid rumors of potential foreign intelligence involvement.</p>
+      <p class="summary-zh">塞尔维亚已请求国际援助，以调查近日发生的一起工厂爆炸案。目前起因尚不明确，有传闻称此事可能与外国间谍活动有关。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;culture&quot;, &quot;history&quot;, &quot;art&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/119975" target="_blank" rel="noopener" onclick="event.stopPropagation()">中国古代寺庙认神指南</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">culture · history · art</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A guide to identifying deities in ancient Chinese temples. It covers artistic styles and the historical context of Buddhist sculpture and religious iconography.</p>
+      <p class="summary-zh">这是一份辨识中国古代寺庙神像的指南。文章涵盖了佛教雕塑的艺术风格及相关的历史宗教背景。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="34" data-cat="WORLD" data-tags="[&quot;culture&quot;, &quot;health&quot;, &quot;longevity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">34</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Download: Changing Hollywood’s longevity narrative</a></div>
+      <div class="item-title-zh">下载：改变好莱坞的寿命叙事</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MIT Tech Review &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="34" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="34" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">culture · health · longevity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A discussion on how media and Hollywood are shifting their perspective on longevity and aging. The article examines the intersection of technology and human health narratives.</p>
+      <p class="summary-zh">本文探讨了媒体及好莱坞在寿命与衰老议题上的视角转变。文章审视了科技与人类健康叙事之间的关联。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">34 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">12:59 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+<a class="archive-date" href="/archive/2026-12-06.html">2026-12-06</a>
+<a class="archive-date" href="/archive/2026-12-05.html">2026-12-05</a>
+<a class="archive-date" href="/archive/2026-12-04.html">2026-12-04</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-20';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
