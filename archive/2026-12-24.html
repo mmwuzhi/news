@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">33</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">6</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">4</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">7</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-24 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Thu Dec 24 2026 &middot; 33 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;meta&quot;, &quot;版权&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener" onclick="event.stopPropagation()">Meta employees knew AI answers might ‘drive traffic away from publishers’</a></div>
+      <div class="item-title-zh">Meta员工曾知晓AI答案可能导致流量流失</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">meta · 版权 · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Internal documents reveal that Meta employees discussed how their AI models could divert traffic away from publishers. This information surfaced during a copyright lawsuit.</p>
+      <p class="summary-zh">内部文件披露，Meta员工曾讨论其AI模型如何导致发布商流量流失。这一信息是在版权诉讼期间浮出水面的。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;openai&quot;, &quot;山姆·奥特曼&quot;, &quot;ai监管&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails</a></div>
+      <div class="item-title-zh">山姆·奥特曼警告AI正变得比人类更聪明，并提议设立联邦监管措施</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">openai · 山姆·奥特曼 · ai监管</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">OpenAI CEO Sam Altman warns that AI intelligence is outpacing humans and proposes federal oversight. He suggests placing limits on the cognitive capabilities of future AI systems.</p>
+      <p class="summary-zh">OpenAI首席执行官山姆·奥特曼警告称，AI的智慧正超越人类，并提议进行联邦监管。他建议限制未来AI系统的认知能力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;英伟达&quot;, &quot;黄仁勋&quot;, &quot;ai模型&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jensen Huang says Nvidia will now be a frontier AI model company</a></div>
+      <div class="item-title-zh">黄仁勋称英伟达现在将成为一家前沿AI模型公司</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">英伟达 · 黄仁勋 · ai模型</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Jensen Huang announced that Nvidia is pivoting to become a developer of frontier AI models. This move signals an expansion from hardware manufacturing to software intelligence.</p>
+      <p class="summary-zh">黄仁勋宣布英伟达将转型成为一家前沿AI模型公司。此举标志着其业务重心从硬件制造向软件智能的重大扩展。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="AI" data-tags="[&quot;未来冲击&quot;, &quot;ai社会影响&quot;, &quot;心理&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI is giving people an extreme case of future shock</a></div>
+      <div class="item-title-zh">AI正在给人们带来极端的“未来冲击”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">未来冲击 · ai社会影响 · 心理</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The rapid advancement of AI is causing significant societal anxiety, often referred to as future shock. Professors and experts are observing how individuals cope with such swift technological shifts.</p>
+      <p class="summary-zh">AI的迅猛发展正在引发被称为“未来冲击”的社会焦虑。教授与专家们正在观察人们如何应对如此快速的技术变迁。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="AI" data-tags="[&quot;大模型&quot;, &quot;优化&quot;, &quot;推理&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">大模型 · 优化 · 推理</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The release of Neutrino-2, a 26-billion parameter reasoning model, demonstrates significant optimization, running efficiently within 4.8 GB of memory.</p>
+      <p class="summary-zh">Neutrino-2模型正式发布，该具有260亿参数的推理模型展示了出色的优化能力，仅需4.8GB内存即可运行。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="AI" data-tags="[&quot;哲学&quot;, &quot;ai感悟&quot;, &quot;心理&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121024" target="_blank" rel="noopener" onclick="event.stopPropagation()">震惊瘫坐之余，我们如何思考 AI「神迹」</a></div>
+      <div class="item-title-zh">震惊瘫坐之余，我们如何思考AI“神迹”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">少数派 &middot; 11h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">哲学 · ai感悟 · 心理</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This piece explores how to maintain philosophical and emotional composure in the age of rapid AI progress. It encourages readers to find peace amid technological disruption.</p>
+      <p class="summary-zh">本文探讨了在AI飞速发展的时代，我们应如何保持哲学与情感上的从容。它鼓励读者在技术颠覆中寻找内心的平静。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;程序员&quot;, &quot;独立开发&quot;, &quot;职业规划&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267393#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？</a></div>
+      <div class="item-title-zh">程序员：有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">程序员 · 独立开发 · 职业规划</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A programmer is considering leaving their job due to the rising threat of AI layoffs. They are seeking advice from those who have achieved stable monthly earnings of over 10k through indie development.</p>
+      <p class="summary-zh">一名程序员因担忧AI导致裁员，萌生了离开职场的想法。他正在向同行咨询如何通过独立开发实现稳定月入过万。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;markdown&quot;, &quot;开源&quot;, &quot;编辑器&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267392#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 非常好用的 markdown 编辑器</a></div>
+      <div class="item-title-zh">【分享创造】非常好用的 markdown 编辑器</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">markdown · 开源 · 编辑器</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MarkLite is an open-source local desktop editor designed for developers and writers. It offers a distraction-free environment with support for multiple formats and no cloud tracking.</p>
+      <p class="summary-zh">MarkLite是一款面向开发者和写作者的开源本地桌面编辑器。它提供纯净的写作环境，支持多种格式，且不涉及任何云端追踪。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;出海&quot;, &quot;ai应用&quot;, &quot;创业&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267391#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 一个非技术出身的人，用 AI 做了第二个出海工具站，分享一下近期的实践</a></div>
+      <div class="item-title-zh">【分享创造】一个非技术出身的人，用AI做了第二个出海工具站</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">出海 · ai应用 · 创业</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A non-technical entrepreneur successfully built a second global tool website using AI. They emphasize the strategy of finding user needs before developing the product.</p>
+      <p class="summary-zh">一名非技术背景的创业者利用AI成功打造了第二个出海工具网站。他强调了先挖掘用户需求再进行产品开发的策略。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;swift&quot;, &quot;openai&quot;, &quot;claude&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267389#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 做了个本地 Swift 代理 PrefixLens，用来抓 Claude/OpenAI Prompt Cache 突然失效的具体字节位置（MIT CLI 开源）</a></div>
+      <div class="item-title-zh">【分享创造】做了个本地Swift代理PrefixLens，用来抓Claude/OpenAI Prompt Cache失效字节</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">swift · openai · claude</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">PrefixLens is a local Swift-based proxy tool for debugging Prompt Cache failures in Claude and OpenAI API calls. It highlights exact byte offsets where caching mechanisms fail.</p>
+      <p class="summary-zh">PrefixLens是一款基于Swift的本地代理工具，用于调试Claude和OpenAI API中Prompt缓存失效的问题。它能精确标注缓存失效的字节位置。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;软件更新&quot;, &quot;开发&quot;, &quot;技术&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://loyal.ai/puli1.5" target="_blank" rel="noopener" onclick="event.stopPropagation()">Loyal Puli 1.5</a></div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">软件更新 · 开发 · 技术</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Loyal Puli 1.5 has been released, bringing updates to its software functionality. Users and developers are discussing the latest changes in community forums.</p>
+      <p class="summary-zh">Loyal Puli 1.5版本正式发布，带来了多项软件功能更新。用户和开发者正在社区论坛中讨论最新变动。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="TECH" data-tags="[&quot;圣诞礼物&quot;, &quot;数字产品&quot;, &quot;生活方式&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">Here are 25 thoughtful digital gifts you can still pick up before Christmas</a></div>
+      <div class="item-title-zh">这里有25份可以在圣诞节前买到的贴心数字礼物</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">圣诞礼物 · 数字产品 · 生活方式</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">As Christmas shipping deadlines approach, this guide suggests 25 digital gifts that can be purchased instantly. These alternatives avoid delivery delays and shipping fees.</p>
+      <p class="summary-zh">随着圣诞节快递截止日期临近，本指南推荐了25份可以即时购买的数字礼物。这些替代方案避免了物流延误与运费成本。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="TECH" data-tags="[&quot;spacex&quot;, &quot;马斯克&quot;, &quot;无人机&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Musk&#x27;s SpaceX says it restricted satellite speeds in Ukraine over drone warfare</a></div>
+      <div class="item-title-zh">马斯克的SpaceX称限制乌克兰卫星速度是因无人机作战</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">spacex · 马斯克 · 无人机</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">SpaceX stated it limited satellite internet speeds in Ukraine to prevent the misuse of its technology in drone warfare. The move was a response to unauthorized activity.</p>
+      <p class="summary-zh">SpaceX表示限制了乌克兰的卫星上网速度，以防止其技术在无人机作战中被滥用。此举是对未经授权活动的直接回应。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="TECH" data-tags="[&quot;meta&quot;, &quot;隐私&quot;, &quot;智能眼镜&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank" rel="noopener" onclick="event.stopPropagation()">Meta ordered to stop selling smart glasses in the Netherlands</a></div>
+      <div class="item-title-zh">Meta被令停止在荷兰销售智能眼镜</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">meta · 隐私 · 智能眼镜</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A Dutch court has ordered Meta to cease sales of its smart glasses in the Netherlands. The ruling cites failure to implement privacy safeguards required by GDPR.</p>
+      <p class="summary-zh">荷兰法院已下令Meta停止在其国内销售智能眼镜。该裁决指出，Meta未能落实GDPR所要求的隐私保护措施。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;运输业&quot;, &quot;股票&quot;, &quot;融资&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980166-universal-logistics-holdings-will-probably-continue-riding-the-trucking-cycle-but-financing-makes-it-risky?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Universal Logistics Holdings Will Probably Continue Riding The Trucking Cycle, But Financing Makes It Risky</a></div>
+      <div class="item-title-zh">Universal Logistics Holdings可能会继续处于卡车运输周期，但融资使其具有风险</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">运输业 · 股票 · 融资</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Universal Logistics Holdings is expected to continue navigating the trucking market cycle. However, its current financing structure poses significant risks to investors.</p>
+      <p class="summary-zh">Universal Logistics Holdings预计将继续在卡车运输市场周期中运营。然而，其现有的融资结构给投资者带来了显著风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;标普500&quot;, &quot;科技股&quot;, &quot;市场分析&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980196-sp500-2027-market-outlook-tech-will-lead-the-way-again?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">S&amp;P 500 2027 Market Outlook: Tech Will Lead The Way Again</a></div>
+      <div class="item-title-zh">标普500 2027年市场展望：科技股将再次领先</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">标普500 · 科技股 · 市场分析</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The 2027 outlook for the S&amp;P 500 predicts that the technology sector will regain its leadership position. Market analysts suggest continued growth in tech-driven innovation.</p>
+      <p class="summary-zh">标普500指数2027年市场展望预测科技板块将再次引领市场。分析师认为科技驱动的创新将带动持续增长。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;vertiv&quot;, &quot;ai基础设施&quot;, &quot;投资&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980195-vertiv-powering-the-ai-boom-without-getting-burned?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Vertiv: Powering The AI Boom Without Getting Burned</a></div>
+      <div class="item-title-zh">Vertiv：在不被烧伤的情况下为AI热潮提供动力</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">vertiv · ai基础设施 · 投资</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Vertiv is positioning itself to support the infrastructure needs of the AI boom. The company must balance rapid expansion with operational efficiency to avoid potential pitfalls.</p>
+      <p class="summary-zh">Vertiv正致力于支撑AI热潮所需的基础设施建设。该公司需在快速扩张与运营效率之间取得平衡，以规避潜在风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;wagn&quot;, &quot;投资组合&quot;, &quot;帕伯莱&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980193-wagn-revisiting-pabrais-highest-conviction-investments-after-a-double-digit-nav-gain?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">WAGN: Revisiting Pabrai&#x27;s Highest-Conviction Investments After A Double-Digit NAV Gain</a></div>
+      <div class="item-title-zh">WAGN：在净资产价值实现两位数增长后重温帕伯莱的最高信念投资</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">wagn · 投资组合 · 帕伯莱</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Following a significant double-digit gain in net asset value, WAGN&#x27;s investment portfolio is under review. Investors are re-evaluating Pabrai’s core conviction stocks.</p>
+      <p class="summary-zh">在净资产价值取得两位数大幅增长后，WAGN的投资组合备受关注。投资者正在重新评估帕伯莱的核心高信念股票。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;etf&quot;, &quot;金融工具&quot;, &quot;理财&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980192-caie-etf-that-democratized-autocallable-yield-notes?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">CAIE: ETF That Democratized Autocallable Yield Notes</a></div>
+      <div class="item-title-zh">CAIE：将自动回调收益票据民主化的ETF</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">etf · 金融工具 · 理财</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The CAIE ETF aims to make autocallable yield notes accessible to a broader range of investors. This move democratizes access to complex structured financial products.</p>
+      <p class="summary-zh">CAIE ETF旨在让更广泛的投资者能够接触到自动回调收益票据。此举推动了复杂结构化金融产品的普惠化。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="FINA" data-tags="[&quot;借贷&quot;, &quot;家庭关系&quot;, &quot;理财&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Is it fair to ask a family member for a loan right before Christmas?</a></div>
+      <div class="item-title-zh">圣诞节前向家人借钱公平吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">借贷 · 家庭关系 · 理财</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article discusses the ethical and interpersonal complexities of asking family members for loans during the holidays. It highlights the importance of setting boundaries in financial relationships.</p>
+      <p class="summary-zh">文章探讨了在假期期间向家人借钱所涉及的道德和人际关系复杂性。它强调了在财务关系中建立界限的重要性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="FINA" data-tags="[&quot;股市&quot;, &quot;投资策略&quot;, &quot;vix&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.</a></div>
+      <div class="item-title-zh">股市尚未见底，但我为何依然选择买入</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">股市 · 投资策略 · vix</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Despite indicators suggesting further market downturns, the author explains their strategy for buying stocks during periods of high volatility. They argue that specific market signals justify the risk.</p>
+      <p class="summary-zh">尽管有迹象表明股市将进一步下跌，作者解释了自己在高波动时期的买入策略。他们认为特定的市场信号证明了这种风险是合理的。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="FINA" data-tags="[&quot;英伟达&quot;, &quot;股票&quot;, &quot;数据分析&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">How Nvidia tumbled from its perch as the world’s most valuable company — in one chart</a></div>
+      <div class="item-title-zh">英伟达如何从全球最有价值公司的宝座上跌落，一张图看懂</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">英伟达 · 股票 · 数据分析</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A visual analysis charts Nvidia&#x27;s stock performance over the past two years alongside major events. The report explains the factors that led to its shift in market valuation.</p>
+      <p class="summary-zh">一份视觉分析图表追踪了英伟达过去两年的股票表现及关键事件。该报告解释了导致其市场估值变动的核心因素。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;神经科学&quot;, &quot;生物学&quot;, &quot;母乳喂养&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">We finally know which neurons trigger the release of breast milk</a></div>
+      <div class="item-title-zh">我们终于知道了触发母乳分泌的神经元</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">神经科学 · 生物学 · 母乳喂养</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientists have identified specific nipple neurons that sense suckling and trigger lactation. This discovery may explain breastfeeding difficulties and guide future medical treatments.</p>
+      <p class="summary-zh">科学家发现了感应吮吸并触发母乳分泌的特定乳头神经元。这一发现可能有助于解释母乳喂养困难的原因，并指导未来的医疗方案。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;养老&quot;, &quot;健康管理&quot;, &quot;生活方式&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121231" target="_blank" rel="noopener" onclick="event.stopPropagation()">30 岁开始的养老计划，为了 80 岁还能独立拉屎</a></div>
+      <div class="item-title-zh">30岁开始的养老计划，为了80岁还能独立拉屎</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">少数派 &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">养老 · 健康管理 · 生活方式</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A lighthearted but practical guide on personal health and financial planning starting at age 30. The goal is to ensure independence and quality of life in old age.</p>
+      <p class="summary-zh">这是一篇关于从30岁起进行个人健康与财务规划的实用指南。其核心目标是确保在老年时依然能够拥有独立自主的生活质量。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;心理健康&quot;, &quot;社交媒体&quot;, &quot;青少年&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">We’ll soon find out if banning social media boosts children’s mental health</a></div>
+      <div class="item-title-zh">我们很快就会知道禁止社交媒体是否能提升儿童的心理健康</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">心理健康 · 社交媒体 · 青少年</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A 2027 clinical trial will provide the first randomized evidence on whether banning social media improves children&#x27;s mental health. The results are highly anticipated by researchers.</p>
+      <p class="summary-zh">一项2027年的临床试验将提供首个随机证据，以验证禁止社交媒体是否能提升儿童心理健康。研究界对该结果充满期待。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="SCI" data-tags="[&quot;航空燃料&quot;, &quot;绿色能源&quot;, &quot;环境&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The problem with crop-based jet fuel</a></div>
+      <div class="item-title-zh">基于作物的喷气燃料的问题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 21h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">航空燃料 · 绿色能源 · 环境</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article analyzes the environmental and practical challenges of producing sustainable aviation fuel from crops like corn and soybeans. It highlights the complexities of scaling these alternatives.</p>
+      <p class="summary-zh">文章分析了利用玉米和大豆等作物生产可持续航空燃料所面临的环境与实践挑战。它强调了扩大这些替代燃料产能的复杂性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;虚拟地产&quot;, &quot;数据汇总&quot;, &quot;world&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267387#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[WORLD] WORLD 0.90.4｜七岛地块汇总（12/24）</a></div>
+      <div class="item-title-zh">【WORLD】WORLD 0.90.4｜七岛地块汇总（12/24）</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">虚拟地产 · 数据汇总 · world</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This report summarizes the land distribution and pricing across seven islands in the WORLD project as of December 24. Most plots remain unsold with varying price ranges.</p>
+      <p class="summary-zh">本报告汇总了截至12月24日WORLD项目中七座岛屿的地块分布与价格情况。大多数地块尚未售出，价格区间分布广泛。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;乌克兰&quot;, &quot;停火协议&quot;, &quot;外交&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ukraine and European allies call for 48-hour truce to extend into January</a></div>
+      <div class="item-title-zh">乌克兰及欧洲盟友呼吁将48小时停火协议延长至1月</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">乌克兰 · 停火协议 · 外交</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Ukraine, along with the UK and France, is pushing to extend the current ceasefire by at least two weeks. They are seeking diplomatic support to maintain the truce into January.</p>
+      <p class="summary-zh">乌克兰及英国、法国等盟友正在推动将当前的停火协议延长至少两周。他们寻求外交支持，以确保停火能够持续至1月份。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;职场&quot;, &quot;圣诞节&quot;, &quot;人际交往&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</a></div>
+      <div class="item-title-zh">我是不讨喜同事的秘密圣诞老人，我该送他那本25美元的《人性的弱点》吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">职场 · 圣诞节 · 人际交往</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An office worker debates the appropriateness of giving a self-help book to an unpopular colleague as a Secret Santa gift. The dilemma touches on workplace etiquette and office social dynamics.</p>
+      <p class="summary-zh">一名员工正在纠结是否要在秘密圣诞老人活动中向不受欢迎的同事赠送一本自助书籍。这个困境涉及职场礼仪与人际关系。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;气象&quot;, &quot;圣诞假期&quot;, &quot;交通&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">A stormy Christmas Eve and more travel disruption ahead for millions of Americans</a></div>
+      <div class="item-title-zh">暴风雨般的平安夜及更多交通中断影响数百万美国人</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">气象 · 圣诞假期 · 交通</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Severe weather on Christmas Eve is causing widespread travel disruptions across the US. Millions face flight cancellations and flood warnings, impacting holiday plans.</p>
+      <p class="summary-zh">平安夜的恶劣天气正导致美国全国范围内的交通中断。数以百万计的民众面临航班取消和洪水预警，严重影响了假期出行。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;新加坡&quot;, &quot;社会新闻&quot;, &quot;警务&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Singapore bus driver shot dead by police after dramatic expressway chase</a></div>
+      <div class="item-title-zh">新加坡公交车司机在高速公路追逐后被警方击毙</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 10h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">新加坡 · 社会新闻 · 警务</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A dramatic expressway chase in Singapore involving a bus resulted in a fatal police shooting. Numerous vehicles were damaged, and multiple people sustained injuries.</p>
+      <p class="summary-zh">新加坡发生了一起涉及公交车的惊险高速公路追逐事件，最终导致一名司机被警方击毙。多辆汽车受损，多人受轻伤。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;边境&quot;, &quot;数据公开&quot;, &quot;新闻调查&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/" target="_blank" rel="noopener" onclick="event.stopPropagation()">See the data behind our investigation of deaths at the border</a></div>
+      <div class="item-title-zh">查看我们对边境死亡调查背后的数据</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MIT Tech Review &middot; 21h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">边境 · 数据公开 · 新闻调查</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MIT Tech Review releases the data from its investigation into border deaths near surveillance sites. The goal is to provide researchers and journalists with open access to the findings.</p>
+      <p class="summary-zh">MIT科技评论公布了其关于边境监视区死亡事件调查的数据。此举旨在为研究人员和记者提供对调查结果的开放访问。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;边境&quot;, &quot;监控&quot;, &quot;真相调查&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.</a></div>
+      <div class="item-title-zh">联邦监控视频或许能揭示边境死亡的真相，但地方调查员却看不到</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MIT Tech Review &middot; 21h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">边境 · 监控 · 真相调查</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The investigation reveals a gap in access to federal surveillance footage regarding border-related deaths. Families and local authorities often lack the evidence needed for transparency.</p>
+      <p class="summary-zh">调查揭示了获取边境死亡事件联邦监控录像的困难。受害者家属和地方当局往往缺乏实现透明度所需的关键证据。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">33 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">14:34 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+<a class="archive-date" href="/archive/2026-12-08.html">2026-12-08</a>
+<a class="archive-date" href="/archive/2026-12-07.html">2026-12-07</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-24';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
