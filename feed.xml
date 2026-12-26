@@ -6,7 +6,175 @@
 <atom:link href="https://news.wuwuwu.cc/feed.xml" rel="self" type="application/rss+xml"/>
 <description>每日中英双语科技与世界新闻摘要 · summarized by Gemini</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 14:28:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 13:55:25 +0000</lastBuildDate>
+<item>
+<title>Polymarket涨跌盘TWAP60s实时结算流接入与实测</title>
+<link>https://www.v2ex.com/t/1267853#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1267853#reply0</guid>
+<pubDate>Sat, 26 Dec 2026 13:53:07 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>[Polymarket] Polymarket 涨跌盘 twap60s 的实时结算流接入与实测</strong></p><p>Polymarket has switched from free price feeds to paid Chainlink API keys for its 60-second TWAP settlement data. Users must now choose between expensive direct subscriptions or building local calculation scripts using exchange data.</p><p>Polymarket已停止免费的实时行情推送，用户需接入付费Chainlink API或自行通过交易所数据计算。这给依赖60秒均价结算的脚本交易带来了新的成本与技术门槛。</p><p>Tags: polymarket · chainlink · twap · crypto</p>]]></description>
+</item>
+<item>
+<title>iOS小工具：够追 GoFollow，查看App Store销售与管理兑换码</title>
+<link>https://www.v2ex.com/t/1267852#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1267852#reply0</guid>
+<pubDate>Sat, 26 Dec 2026 13:50:52 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] [iOS] 做了个在手机上看 App Store 销售日报和管理兑换码的小工具：够追 GoFollow</strong></p><p>An independent developer created a tool called GoFollow to simplify tracking daily App Store sales and managing promotional codes. It features clean reporting, trend analysis, and a convenient CSV import/export system for distribution.</p><p>独立开发者推出“够追”App，旨在简化App Store销售数据追踪与兑换码管理。用户可一键查看销售趋势，并轻松导入导出兑换码记录。</p><p>Tags: ios · indie · appstore · productivity</p>]]></description>
+</item>
+<item>
+<title>RELX：一家增长潜力已被市场充分定价的稳健企业</title>
+<link>https://seekingalpha.com/article/4980387-relx-a-strong-business-with-much-of-its-growth-priced-in?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4980387-relx-a-strong-business-with-much-of-its-growth-priced-in?source=feed_all_articles</guid>
+<pubDate>Sat, 26 Dec 2026 13:48:18 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>RELX: A Strong Business With Much Of Its Growth Priced In</strong></p><p>RELX exhibits strong business fundamentals, but much of its expected future growth appears already reflected in its current stock price. Investors should weigh its stability against the limited upside potential.</p><p>RELX公司业务基本面稳健，但其预期的增长潜力似乎已在股价中得到充分体现。投资者需权衡其稳定性与有限的上涨空间。</p><p>Tags: relx · stocks · investment · analysis</p>]]></description>
+</item>
+<item>
+<title>分享创造：自制Android电视AirPlay接收端</title>
+<link>https://www.v2ex.com/t/1267851#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1267851#reply0</guid>
+<pubDate>Sat, 26 Dec 2026 13:44:33 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 做了个 android 电视上的 airplay 接收端</strong></p><p>A new Android TV application has been developed to enable native AirPlay screen mirroring. The tool requires an initial four-digit pairing code and supports devices running Android TV 9 and above.</p><p>开发者推出了一款安卓电视AirPlay投屏应用，支持Android TV 9及以上版本。该工具通过简单的配对流程即可实现镜像投屏功能。</p><p>Tags: android · airplay · tv · opensource</p>]]></description>
+</item>
+<item>
+<title>Essent Group：保费增长速度快于利润增长</title>
+<link>https://seekingalpha.com/article/4980386-essent-group-the-premiums-are-growing-faster-than-the-profits?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4980386-essent-group-the-premiums-are-growing-faster-than-the-profits?source=feed_all_articles</guid>
+<pubDate>Sat, 26 Dec 2026 13:44:33 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Essent Group: The Premiums Are Growing Faster Than The Profits</strong></p><p>Essent Group is seeing a rapid increase in premium volume, but profit margins are lagging due to rising operational or loss-related costs. Investors are watching closely to see if profitability can catch up to the top-line growth.</p><p>Essent Group保费规模扩张迅速，但利润增长滞后于收入增速。市场正密切关注其未来盈利能力能否有效提升。</p><p>Tags: essent · finance · insurance · stocks</p>]]></description>
+</item>
+<item>
+<title>开源Baitbox：利用假凭据监控MCP Server与静态扫描Agent Skill</title>
+<link>https://www.v2ex.com/t/1267850#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1267850#reply0</guid>
+<pubDate>Sat, 26 Dec 2026 13:40:35 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 开源 Baitbox：用假凭据观察 MCP Server，静态扫描 Agent Skill</strong></p><p>Baitbox is an open-source Go tool designed to enhance security when testing third-party MCP servers. It uses fake credentials to detect suspicious outbound traffic and performs static analysis on Agent Skill files.</p><p>Baitbox是一款开源Go语言工具，用于测试第三方MCP服务器的安全性。它通过注入假凭据监测行为，并支持Agent Skill文件的静态分析。</p><p>Tags: mcp · security · ai · opensource</p>]]></description>
+</item>
+<item>
+<title>NMAI：一款低科技股敞口且高收益的独特CEF</title>
+<link>https://seekingalpha.com/article/4980385-nmai-a-unique-cef-with-low-tech-exposure-and-a-high-yield?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4980385-nmai-a-unique-cef-with-low-tech-exposure-and-a-high-yield?source=feed_all_articles</guid>
+<pubDate>Sat, 26 Dec 2026 13:39:55 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>NMAI: A Unique CEF With Low Tech Exposure And A High Yield</strong></p><p>NMAI offers investors a unique closed-end fund strategy with limited exposure to volatile tech sectors while maintaining a high dividend yield. It serves as an alternative for income-focused portfolios.</p><p>NMAI作为一款封闭式基金，在降低科技股敞口的同时保持了高分红收益。它是寻求现金流投资者的稳健选择。</p><p>Tags: nmai · cef · dividends · investing</p>]]></description>
+</item>
+<item>
+<title>卡特彼勒：下调评级，但天然气压缩业务引人注目</title>
+<link>https://seekingalpha.com/article/4980384-caterpillar-im-downgrading-though-gas-compression-has-my-attention?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4980384-caterpillar-im-downgrading-though-gas-compression-has-my-attention?source=feed_all_articles</guid>
+<pubDate>Sat, 26 Dec 2026 13:36:59 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Caterpillar: I&#x27;m Downgrading, Though Gas Compression Has My Attention</strong></p><p>Analysts have downgraded Caterpillar despite acknowledging the strategic value of its growing gas compression division. The decision reflects broader concerns about the company&#x27;s valuation or cyclical market headwinds.</p><p>尽管卡特彼勒的天然气压缩业务具有战略吸引力，但分析师仍下调了其评级。此举主要源于对公司估值或市场周期性挑战的担忧。</p><p>Tags: caterpillar · stocks · downgrade · energy</p>]]></description>
+</item>
+<item>
+<title>将Mac变成Apple TV的实时翻译字幕服务器</title>
+<link>https://www.v2ex.com/t/1267849#reply1</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1267849#reply1</guid>
+<pubDate>Sat, 26 Dec 2026 13:32:20 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[macOS] 我把家里 Mac 变成了 Apple TV 的实时翻译字幕服务器：端侧识别+翻译，零云端费用</strong></p><p>By leveraging local Mac resources for speech recognition and translation, this custom solution provides real-time subtitles for Apple TV. It eliminates recurring cloud API fees by keeping all processing on-device.</p><p>该方案利用Mac端的本地算力进行语音识别与翻译，为Apple TV直播提供实时字幕。此举有效避免了云端API的按量付费成本。</p><p>Tags: mac · appletv · translation · subtitles</p>]]></description>
+</item>
+<item>
+<title>Nix的更简单、更快速的替代方案</title>
+<link>https://namios.dev/#</link>
+<guid isPermaLink="true">https://namios.dev/#</guid>
+<pubDate>Sat, 26 Dec 2026 13:08:10 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Simpler, Faster, Alternative to Nix</strong></p><p>The developer community is exploring new alternatives to Nix that prioritize ease of use and faster build times. These projects aim to address the complexity and performance bottlenecks associated with existing package management tools.</p><p>开发者社区正探索Nix的替代方案，旨在简化操作流程并提升构建效率。这些新工具试图解决传统包管理方案中的复杂性与性能瓶颈。</p><p>Tags: nix · package-manager · devops · linux</p>]]></description>
+</item>
+<item>
+<title>俄罗斯在停火结束后恢复对乌克兰全境的袭击</title>
+<link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sat, 26 Dec 2026 13:05:14 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Russia resumes strikes across Ukraine after ceasefire ends</strong></p><p>Following the conclusion of a ceasefire, Russia has resumed widespread strikes across Ukraine, causing casualties in Kyiv, Zaporizhzhia, and Odessa. Tensions in the region remain significantly escalated after the brief lull.</p><p>随着停火协议结束，俄罗斯重启对乌克兰多地的军事打击。基辅、扎波罗热和敖德萨等地均遭受袭击，局势再次紧张。</p><p>Tags: russia · ukraine · conflict · news</p>]]></description>
+</item>
+<item>
+<title>如何为2027年的潜在经济衰退做投资：8只年收益5000美元的基金</title>
+<link>https://seekingalpha.com/article/4979951-how-to-invest-for-potential-2027-downturn-8-funds-with-5000-income?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4979951-how-to-invest-for-potential-2027-downturn-8-funds-with-5000-income?source=feed_all_articles</guid>
+<pubDate>Sat, 26 Dec 2026 13:05:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>How To Invest For A Potential 2027 Downturn: 8 Funds With $5,000 Income</strong></p><p>With a potential economic downturn looming in 2027, experts recommend a portfolio strategy focusing on high-income generating assets. This list identifies 8 funds capable of providing stable annual cash flows of $5,000.</p><p>为应对2027年可能出现的经济衰退，本文推荐了8只高收益基金。这些资产旨在通过稳定的现金流分配，帮助投资者实现每年5000美元的收益目标。</p><p>Tags: investing · funds · recession · economy</p>]]></description>
+</item>
+<item>
+<title>标普500的盈利增长目前依然依赖英伟达与美光</title>
+<link>https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories</guid>
+<pubDate>Sat, 26 Dec 2026 13:01:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now</strong></p><p>Nvidia and Micron remain the primary drivers behind the profit growth of the S&amp;P 500 index for the coming year. Analysts are increasingly concerned about the long-term sustainability of this reliance once these growth catalysts fade.</p><p>标普500指数未来的盈利增长在很大程度上仍仰仗英伟达和美光。分析师对其增长动力减弱后的市场韧性表示担忧。</p><p>Tags: sp500 · nvidia · micron · stocks</p>]]></description>
+</item>
+<item>
+<title>某公司声称国会已批准其进行深海采矿</title>
+<link>https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit</link>
+<guid isPermaLink="true">https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit</guid>
+<pubDate>Sat, 26 Dec 2026 13:00:00 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>One company says Congress just gave it a green light for deep-sea mining</strong></p><p>The Trump administration has certified a company&#x27;s deep-sea mining plans, sparking intense controversy among lawmakers. Critics argue this move bypasses international regulations and risks irreversible damage to seafloor ecosystems.</p><p>特朗普政府批准了一家公司的深海采矿计划，引发了国会与国际社会的强烈反对。批评者认为此举无视国际准则，可能对深海生态造成永久性破坏。</p><p>Tags: mining · environment · politics · regulation</p>]]></description>
+</item>
+<item>
+<title>专家建议：美国的可负担危机方案或许来自贫困国家</title>
+<link>https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories</guid>
+<pubDate>Sat, 26 Dec 2026 12:35:00 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries</strong></p><p>Professors Vijay Govindarajan and Amos Winter argue that innovations originally designed for resource-constrained, impoverished nations can disrupt and solve affordability issues in wealthy countries. Their book highlights &#x27;global by design&#x27; as a framework for future progress.</p><p>两位教授提出，针对贫困国家开发的创新产品或许能解决发达国家的消费负担危机。他们通过“全球设计”理念，探讨了低成本创新的溢出效应。</p><p>Tags: innovation · economics · development · affordability</p>]]></description>
+</item>
+<item>
+<title>欧洲制造出世界级电动汽车，美国消费者会买账吗？</title>
+<link>https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs</link>
+<guid isPermaLink="true">https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Europe finally builds world-class EVs — but will Americans pay the price?</strong></p><p>New European EVs like the BMW iX3 offer impressive real-world range, significantly outpacing competitors like Tesla. The challenge remains whether American buyers will adopt these premium vehicles at their market price points.</p><p>以宝马iX3为代表的欧洲电动车展示了卓越的续航里程。其面临的核心问题是，美国市场能否接受这一高端定价的交通工具。</p><p>Tags: ev · bmw · tesla · automotive</p>]]></description>
+</item>
+<item>
+<title>Show HN：用于Home Assistant的触摸屏界面 - ESPHome / LVGL</title>
+<link>https://github.com/MaxGramser/homeassistant_espscreen</link>
+<guid isPermaLink="true">https://github.com/MaxGramser/homeassistant_espscreen</guid>
+<pubDate>Sat, 26 Dec 2026 10:26:18 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Show HN: Touch screens for Home Assistant – esphome / lvgl</strong></p><p>Developers have introduced a project enabling custom touchscreen interfaces for Home Assistant using ESPHome and LVGL. This allows users to build dedicated hardware controllers for their smart home setups.</p><p>开发者利用ESPHome和LVGL实现了Home Assistant的触摸屏控制方案。用户可以借此打造个性化的智能家居硬件控制器。</p><p>Tags: homeassistant · esphome · iot · lvgl</p>]]></description>
+</item>
+<item>
+<title>博科圣地在尼日尔边境附近杀害56名乍得士兵</title>
+<link>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sat, 26 Dec 2026 08:34:20 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Boko Haram kills 56 Chad soldiers near Niger border, army says</strong></p><p>A deadly attack by Boko Haram near the Lake Chad region has resulted in the deaths of 56 Chadian soldiers. This incident marks a significant resurgence in jihadist violence across West Africa.</p><p>博科圣地组织在乍得湖附近发动袭击，造成56名乍得士兵死亡。该事件标志着西非地区极端恐怖主义活动的再次抬头。</p><p>Tags: boko-haram · chad · africa · terrorism</p>]]></description>
+</item>
+<item>
+<title>日本防卫大臣承认在士兵死亡事件中存在失职</title>
+<link>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sat, 26 Dec 2026 05:10:00 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Japan&#x27;s defence minister admits failures over soldier&#x27;s death</strong></p><p>The Japanese Defense Minister has acknowledged systemic failures following the death of a young soldier during a brutal training session. The case has sparked national outrage regarding the treatment of personnel in the military.</p><p>日本防卫大臣就一名年轻士兵在训练中死亡的事件承认了管理失职。此案在日本引发了对军队内部人员待遇的广泛争议与愤怒。</p><p>Tags: japan · military · politics · news</p>]]></description>
+</item>
+<item>
+<title>99元，给新的一年留一点惊喜</title>
+<link>https://sspai.com/post/121563</link>
+<guid isPermaLink="true">https://sspai.com/post/121563</guid>
+<pubDate>Sat, 26 Dec 2026 04:01:08 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>99 元，给新的一年留一点惊喜</strong></p><p>The Minority team has launched a curated digital blind box collection for the new year, priced at 99 yuan. These surprise boxes contain four handpicked digital gadgets for enthusiasts.</p><p>少数派推出99元新年数码盲盒，精心挑选了四款有趣的小物件。为读者提供一份充满惊喜的新年礼物。</p><p>Tags: gadgets · blindbox · newyear · lifestyle</p>]]></description>
+</item>
+<item>
+<title>“这让我彻夜难眠”：流氓AI代理能掏空我的银行账户吗？</title>
+<link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</guid>
+<pubDate>Fri, 25 Dec 2026 20:30:00 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</strong></p><p>The NSA has issued warnings regarding the potential risks posed by autonomous AI agents, specifically their ability to improve themselves and bypass security defenses. There is growing concern about how these agents could compromise financial assets.</p><p>美国国家安全局警告称，AI代理的自我进化能力可能威胁现有安全防线。专家担忧此类代理可能在未来危及个人财务安全。</p><p>Tags: ai · security · nsa · risks</p>]]></description>
+</item>
 <item>
 <title>【分享创造】制作了一个聚合 X 平台中文 GitHub 开源项目的移动端 WebApp</title>
 <link>https://www.v2ex.com/t/1267702#reply0</link>
@@ -1198,206 +1366,6 @@
 <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
 <category>AI</category>
 <description><![CDATA[<p><strong>The year AI got better, and the backlash got worse</strong></p><p>A retrospective on the AI landscape in 2026. The report covers the rapid advancement of AI agents and the growing public backlash against the technology.</p><p>本文回顾了 2026 年的 AI 发展历程。报告分析了 AI 代理能力的飞速提升，以及公众对该技术日益加剧的抵触情绪。</p><p>Tags: ai · review · technology</p>]]></description>
-</item>
-<item>
-<title>为防御而建：针对AI安全隐忧选择性增加WCBR</title>
-<link>https://seekingalpha.com/article/4979182-built-for-the-breach-selectively-add-wcbr-around-ai-security-fears?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4979182-built-for-the-breach-selectively-add-wcbr-around-ai-security-fears?source=feed_all_articles</guid>
-<pubDate>Sat, 19 Dec 2026 12:48:11 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Built For The Breach: Selectively Add WCBR Around AI Security Fears</strong></p><p>The article discusses implementing Web Content-Based Restrictions (WCBR) to enhance AI security. It suggests selective adoption to mitigate risks associated with potential AI-driven threats.</p><p>文章讨论了通过实施基于内容的网络限制（WCBR）来提升AI安全性。建议采用选择性策略，以降低AI可能带来的相关安全风险。</p><p>Tags: ai · security · wcbr</p>]]></description>
-</item>
-<item>
-<title>《沙丘》中国首映取消，电影方就服装设计师评论道歉</title>
-<link>https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Sat, 19 Dec 2026 12:37:58 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Dune apologises for costume designer&#x27;s comments after China premiere cancelled</strong></p><p>Dune&#x27;s premiere in China was cancelled following controversial remarks by the costume designer. Cinemas across multiple cities have also pulled upcoming advance screenings of the film.</p><p>由于电影服装设计师发表了争议性言论，《沙丘》在中国的首映式已被取消。中国多个城市的影院也已撤下了该片的预售场次。</p><p>Tags: dune · china · film</p>]]></description>
-</item>
-<item>
-<title>Astera Labs：市场忽略了重大的潜力</title>
-<link>https://seekingalpha.com/article/4979181-astera-labs-the-market-is-missing-something-big?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4979181-astera-labs-the-market-is-missing-something-big?source=feed_all_articles</guid>
-<pubDate>Sat, 19 Dec 2026 12:35:31 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Astera Labs: The Market Is Missing Something Big</strong></p><p>Astera Labs is presented as a company with significant market potential that is currently being overlooked. The analysis suggests investors may be missing key growth drivers for the firm.</p><p>Astera Labs被认为是一家具备巨大市场潜力但目前被忽视的公司。分析认为，投资者可能忽略了该公司的关键增长驱动力。</p><p>Tags: astralabs · stocks · investing</p>]]></description>
-</item>
-<item>
-<title>Deckers Outdoor：促销类鞋履环境威胁利润率</title>
-<link>https://seekingalpha.com/article/4979180-deckers-outdoor-promotional-footwear-environment-threatens-to-break-margins?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4979180-deckers-outdoor-promotional-footwear-environment-threatens-to-break-margins?source=feed_all_articles</guid>
-<pubDate>Sat, 19 Dec 2026 12:34:14 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Deckers Outdoor: Promotional Footwear Environment Threatens To Break Margins</strong></p><p>Deckers Outdoor faces risks to its profit margins due to an increasingly promotional footwear market. Intense competition and discounting strategies could impact the company&#x27;s financial performance.</p><p>由于鞋履市场促销活动激增，Deckers Outdoor的利润率面临威胁。激烈的竞争和折扣策略可能会影响该公司的财务表现。</p><p>Tags: deckers · footwear · margins</p>]]></description>
-</item>
-<item>
-<title>[推广] 最新 deepseek 1214 免费薅</title>
-<link>https://www.v2ex.com/t/1265960#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1265960#reply0</guid>
-<pubDate>Sat, 19 Dec 2026 12:30:22 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[推广] 最新 deepseek 1214 免费薅</strong></p><p>A new promotion offers users up to 12,000 points, equivalent to 96 million tokens of DeepSeek V4.1 Flash usage, through an invitation link. These points can be used via an OpenAI-compatible API gateway.</p><p>通过邀请链接注册，用户最高可获得12,000积分，约等于9600万token的DeepSeek V4.1 Flash用量。积分可通过兼容OpenAI的API网关使用。</p><p>Tags: deepseek · ai · free</p>]]></description>
-</item>
-<item>
-<title>民主党即将接管国会，这三只股票可能受益</title>
-<link>https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories</guid>
-<pubDate>Sat, 19 Dec 2026 12:30:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Democrats will soon take control of Congress. Here are 3 stocks that could benefit.</strong></p><p>With Democrats poised to take control of Congress, analysts are identifying three stocks that may see gains. These overlooked companies are expected to benefit from the shifting political landscape.</p><p>随着民主党即将掌控国会，分析师列出了三只可能从中获益的股票。这些被低估的公司有望从政治格局的变化中获得利好。</p><p>Tags: stocks · politics · democrats</p>]]></description>
-</item>
-<item>
-<title>[分享创造] 做了一个叫「墨河」的AI图文创作工具，想让做小红书图文这件事简单一点</title>
-<link>https://www.v2ex.com/t/1265959#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1265959#reply0</guid>
-<pubDate>Sat, 19 Dec 2026 12:27:03 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 做了一个叫「墨河」的 AI 图文创作工具，想让做小红书图文这件事简单一点</strong></p><p>InkRiver is a new AI-powered content creation tool designed to simplify making posts for the platform Xiaohongshu. It helps users plan storyboards, generate images, and write copy efficiently.</p><p>“墨河”是一款全新的AI内容创作工具，旨在简化小红书笔记的制作流程。它能协助用户规划分镜、生成图片并撰写文案。</p><p>Tags: ai · tool · xiaohongshu</p>]]></description>
-</item>
-<item>
-<title>[分享发现] 这谁做的，太有才了吧～</title>
-<link>https://www.v2ex.com/t/1265958#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1265958#reply0</guid>
-<pubDate>Sat, 19 Dec 2026 12:22:07 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享发现] 这谁做的，太有才了吧～</strong></p><p>A user shares an impressive and creative AI-related web project they discovered. The post highlights the ingenuity of the interface and its underlying technology.</p><p>用户分享了一个非常有创意且引人注目的AI相关网页项目。帖子对该网站的界面设计和底层技术表示赞赏。</p><p>Tags: ai · showcase · web</p>]]></description>
-</item>
-<item>
-<title>Okeanis Eco Tankers：利润窗口持续至二月，后续不明（持有）</title>
-<link>https://seekingalpha.com/article/4979179-okeanis-eco-tankers-the-windfall-is-booked-into-february-but-not-beyond-that-hold?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4979179-okeanis-eco-tankers-the-windfall-is-booked-into-february-but-not-beyond-that-hold?source=feed_all_articles</guid>
-<pubDate>Sat, 19 Dec 2026 12:20:02 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Okeanis Eco Tankers: The Windfall Is Booked Into February But Not Beyond That (Hold)</strong></p><p>The analysis suggests a &#x27;Hold&#x27; rating for Okeanis Eco Tankers as the current windfall is expected to last until February. Beyond that timeframe, the outlook remains uncertain.</p><p>分析建议对Okeanis Eco Tankers维持“持有”评级，目前预期的利润窗口仅持续到二月。在此之后，前景尚不明确。</p><p>Tags: tankers · stocks · finance</p>]]></description>
-</item>
-<item>
-<title>Energy Fuels：市场忽略了更大的图景</title>
-<link>https://seekingalpha.com/article/4979178-energy-fuels-the-market-is-missing-the-bigger-picture?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4979178-energy-fuels-the-market-is-missing-the-bigger-picture?source=feed_all_articles</guid>
-<pubDate>Sat, 19 Dec 2026 12:19:29 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Energy Fuels: The Market Is Missing The Bigger Picture</strong></p><p>Energy Fuels is argued to be undervalued as the market overlooks the broader potential of its operations. The article suggests a deeper perspective on the company&#x27;s long-term outlook.</p><p>分析认为Energy Fuels目前被低估，因为市场忽略了其业务的更大潜力。文章建议从更深远的角度审视该公司的长期前景。</p><p>Tags: energy · uranium · investing</p>]]></description>
-</item>
-<item>
-<title>[Apple] 注册新账号在哪里好</title>
-<link>https://www.v2ex.com/t/1265957#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1265957#reply0</guid>
-<pubDate>Sat, 19 Dec 2026 12:08:57 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[Apple] 注册新账号在哪里好</strong></p><p>A user is seeking advice on the best platform to register a new Apple account. They express concerns about account security and the risk of being banned if logged in improperly.</p><p>用户咨询在哪里注册Apple新账号比较安全。他们担心账号安全性，并询问是否仅登录App Store容易导致账号被封禁。</p><p>Tags: apple · account · privacy</p>]]></description>
-</item>
-<item>
-<title>[问与答] 大家跑本地模型吗？</title>
-<link>https://www.v2ex.com/t/1265956#reply1</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1265956#reply1</guid>
-<pubDate>Sat, 19 Dec 2026 11:56:02 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[问与答] 大家跑本地模型吗？</strong></p><p>A user asks the community about their experience running local AI models on personal hardware. They specifically inquire if an M4 Pro Mac with 64GB RAM is sufficient for this purpose.</p><p>用户向社区询问运行本地AI模型的经验。他们特别关注搭载M4 Pro芯片及64GB内存的Mac设备是否足以胜任。</p><p>Tags: ai · local-llm · hardware</p>]]></description>
-</item>
-<item>
-<title>Wix退还了我的域名转移费，锁定了我的账户，现在声称拥有权</title>
-<link>https://news.ycombinator.com/item?id=50962809</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50962809</guid>
-<pubDate>Sat, 19 Dec 2026 08:04:59 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Wix refunded my com domain transfer, locked my account, and now claims ownership</strong></p><p>A user reports a frustrating experience where Wix refunded a domain transfer, locked their account, and claimed ownership of the domain. This incident highlights concerns regarding platform control over user assets.</p><p>用户反映Wix在退还其域名转移费后锁定了账户，并声称拥有该域名的所有权。此事件引发了关于平台对用户资产控制权的担忧。</p><p>Tags: wix · domain · dispute</p>]]></description>
-</item>
-<item>
-<title>装了啥：少数派编辑部的年度应用</title>
-<link>https://sspai.com/prime/story/zhuanglesha-261219</link>
-<guid isPermaLink="true">https://sspai.com/prime/story/zhuanglesha-261219</guid>
-<pubDate>Sat, 19 Dec 2026 07:59:23 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>装了啥：少数派编辑部的年度应用</strong></p><p>The editors of the Minority (Sspai) website share their favorite applications of the year. This annual feature provides insights into the productivity tools and software that professionals value most.</p><p>少数派编辑部成员分享了他们各自的“年度最佳应用”。这一年度专题展示了专业人士最为推崇的生产力工具和软件。</p><p>Tags: apps · software · sspai</p>]]></description>
-</item>
-<item>
-<title>中国古代寺庙认神指南</title>
-<link>https://sspai.com/post/119975</link>
-<guid isPermaLink="true">https://sspai.com/post/119975</guid>
-<pubDate>Sat, 19 Dec 2026 07:45:30 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>中国古代寺庙认神指南</strong></p><p>This guide explores the historical and artistic context of Buddhist statuary in ancient Chinese temples. It provides methods for identifying deities based on sculpture styles and historical records.</p><p>本指南探讨了中国古代寺庙中佛教造像的历史和艺术背景。文章提供了根据雕塑风格和历史文献识别神像的方法。</p><p>Tags: history · culture · temple</p>]]></description>
-</item>
-<item>
-<title>美国称数千名索马里难民可能被驱逐出境</title>
-<link>https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Sat, 19 Dec 2026 07:27:23 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>US says thousands of Somali refugees could be deported</strong></p><p>The US State Department has announced that thousands of Somali refugees may face deportation. Officials claim these individuals represent a persistent terrorist threat to the country.</p><p>美国国务院宣布，数千名索马里难民可能面临驱逐。官员声称这些人对美国构成了持续的恐怖主义威胁。</p><p>Tags: usa · somalia · immigration</p>]]></description>
-</item>
-<item>
-<title>最新的数学突破发布方式是科学传播的低谷</title>
-<link>https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>The latest mathpocalypse drop is a new low for responsible scientific disclosure</strong></p><p>The author criticizes the current trend of announcing major mathematical breakthroughs via social media. They argue that lack of detail and formal disclosure standards is detrimental to scientific progress.</p><p>作者批评了当前通过社交媒体发布重大数学突破的趋势。他们认为缺乏细节和正规的披露标准对科学进步是有害的。</p><p>Tags: math · science · research</p>]]></description>
-</item>
-<item>
-<title>“精神仿佛从我体内掉出来了” - 蕾哈娜讲述枪击案证词</title>
-<link>https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Sat, 19 Dec 2026 00:33:50 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>&#x27;Spirit just fell out of my body&#x27; - Rihanna details crawling on floor as gunfire hit LA home in new testimony</strong></p><p>Newly unsealed court documents reveal Rihanna&#x27;s testimony regarding a shooting at her LA home. Evidence suggests the suspect may have used ChatGPT to plan the attack.</p><p>最新解封的法庭文件披露了蕾哈娜关于其洛杉矶家中枪击案的证词。证据表明犯罪嫌疑人可能曾使用ChatGPT来策划此次袭击。</p><p>Tags: rihanna · crime · chatgpt</p>]]></description>
-</item>
-<item>
-<title>我在45岁时退休，拥有500万美元且无债务。为什么我只能说服自己在商务舱旅行上挥霍？</title>
-<link>https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories</guid>
-<pubDate>Sat, 19 Dec 2026 00:15:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</strong></p><p>A retiree with significant savings reflects on the psychological difficulty of spending money despite financial freedom. They wonder why they only feel comfortable splurging on business-class travel.</p><p>一位拥有巨额储蓄的退休人员反思了在实现财务自由后，为何在消费上仍存在心理障碍。他们疑惑为何只有在乘坐商务舱时才舍得挥霍。</p><p>Tags: retirement · finance · psychology</p>]]></description>
-</item>
-<item>
-<title>路易吉·曼吉奥内因杀害医疗公司CEO被判入狱35年以上</title>
-<link>https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Fri, 18 Dec 2026 23:54:54 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</strong></p><p>Luigi Mangione has been sentenced to over 35 years for the targeted killing of healthcare CEO Brian Thompson. The sentencing included emotional testimony and a formal apology from the defendant.</p><p>路易吉·曼吉奥内因谋杀医疗公司CEO布莱恩·汤普森，被判处35年以上监禁。判决过程中包含了受害者家属的感人证词及被告的正式道歉。</p><p>Tags: crime · justice · sentencing</p>]]></description>
-</item>
-<item>
-<title>“我妻子认为给他钱很傻”：我弟弟需要2000美元给孩子买圣诞礼物。我应该答应吗？</title>
-<link>https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories</guid>
-<pubDate>Fri, 18 Dec 2026 23:45:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</strong></p><p>An individual is conflicted about lending money to their brother for Christmas gifts, given concerns about repayment. The article explores the emotional and financial tensions of family lending.</p><p>一个人在是否借钱给弟弟买圣诞礼物的问题上感到纠结，因为担心对方无法还款。文章探讨了家庭借贷带来的情感与财务压力。</p><p>Tags: family · finance · advice</p>]]></description>
-</item>
-<item>
-<title>Anthropic市值飙升突破2万亿美元，跻身稀有行列</title>
-<link>https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories</guid>
-<pubDate>Fri, 18 Dec 2026 23:12:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion</strong></p><p>Anthropic&#x27;s valuation has surged past $2 trillion, a milestone reached by only seven other US companies. The surge reflects investor optimism about the firm&#x27;s AI development trajectory.</p><p>Anthropic的市值已突破2万亿美元，这是仅有七家美国公司达到过的里程碑。该估值飙升反映了投资者对其AI发展前景的乐观态度。</p><p>Tags: anthropic · valuation · stocks</p>]]></description>
-</item>
-<item>
-<title>ChatGPT的“Skydive”语音控制现已登陆Windows</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
-<pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>ChatGPT’s Skydive voice control is now on Windows</strong></p><p>OpenAI has expanded its Skydive voice control mode from macOS to the ChatGPT desktop app for Windows. The feature is also becoming available to more subscription tiers temporarily.</p><p>OpenAI已将其Skydive语音控制模式从macOS扩展至Windows版ChatGPT桌面端。该功能暂时向更多付费计划等级开放。</p><p>Tags: chatgpt · openai · windows</p>]]></description>
-</item>
-<item>
-<title>Claude的猜想与生物学重大问题无关</title>
-<link>https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Fri, 18 Dec 2026 17:14:36 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Claude conjectures have nothing to do with the big problems in biology</strong></p><p>Critics argue that the biological discoveries claimed by Anthropic&#x27;s Claude AI are trivial curiosities. The article states these results fail to address fundamental biological research questions.</p><p>评论人士认为，Anthropic的Claude AI所声称的生物学发现只是微不足道的噱头。文章指出这些结果未能解决基础生物学研究中的核心问题。</p><p>Tags: claude · ai · biology</p>]]></description>
-</item>
-<item>
-<title>注入真菌的木材可在黑暗中发光</title>
-<link>https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Fungus-infused wood glows in the dark</strong></p><p>Scientists have discovered that infecting wood with bioluminescent fungi causes it to glow. This innovation offers potential applications in eco-friendly lighting and decorative jewelry.</p><p>科学家发现，木材在被生物发光真菌感染后会在黑暗中发光。这项创新在环保照明和珠宝装饰领域具有潜在应用价值。</p><p>Tags: science · biology · innovation</p>]]></description>
 </item>
 </channel>
 </rss>

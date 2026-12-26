@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">31</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">3</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">4</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">8</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-26 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Sat Dec 26 2026 &middot; 31 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;security&quot;, &quot;nsa&quot;, &quot;risks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</a></div>
+      <div class="item-title-zh">“这让我彻夜难眠”：流氓AI代理能掏空我的银行账户吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MarketWatch &middot; 17h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · security · nsa · risks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The NSA has issued warnings regarding the potential risks posed by autonomous AI agents, specifically their ability to improve themselves and bypass security defenses. There is growing concern about how these agents could compromise financial assets.</p>
+      <p class="summary-zh">美国国家安全局警告称，AI代理的自我进化能力可能威胁现有安全防线。专家担忧此类代理可能在未来危及个人财务安全。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;tencent&quot;, &quot;openai&quot;, &quot;glm&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121513" target="_blank" rel="noopener" onclick="event.stopPropagation()">派早报：腾讯混元发布 Hy4.1 flash 模型等</a></div>
+      <div class="item-title-zh">派早报：腾讯混元发布Hy4.1 flash模型等</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">少数派 &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · tencent · openai · glm</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Tencent has released the Hy4.1 flash model, while Zhipu AI has open-sourced the GLM-5.4 model. OpenAI has also announced upgrades for ChatGPT and voice generation capabilities.</p>
+      <p class="summary-zh">今日AI动态：腾讯发布混元Hy4.1 flash模型，智谱开源GLM-5.4，OpenAI升级了ChatGPT的语音生成功能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;society&quot;, &quot;future&quot;, &quot;psychology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener" onclick="event.stopPropagation()">AI is giving people an extreme case of future shock</a></div>
+      <div class="item-title-zh">AI正在引发人们严重的未来冲击感</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">MIT Tech Review &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · society · future · psychology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The rapid integration of AI into daily life is causing widespread &#x27;future shock&#x27; among the public. Historian Louis Hyman observes that even simple automated tasks are fundamentally altering how humans perceive productivity and time.</p>
+      <p class="summary-zh">AI的快速普及让社会产生了严重的“未来冲击”。专家指出，即便简单的自动化行为也在从根本上改变人类对生产力的理解。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="TECH" data-tags="[&quot;ios&quot;, &quot;indie&quot;, &quot;appstore&quot;, &quot;productivity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267852#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] [iOS] 做了个在手机上看 App Store 销售日报和管理兑换码的小工具：够追 GoFollow</a></div>
+      <div class="item-title-zh">iOS小工具：够追 GoFollow，查看App Store销售与管理兑换码</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ios · indie · appstore · productivity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An independent developer created a tool called GoFollow to simplify tracking daily App Store sales and managing promotional codes. It features clean reporting, trend analysis, and a convenient CSV import/export system for distribution.</p>
+      <p class="summary-zh">独立开发者推出“够追”App，旨在简化App Store销售数据追踪与兑换码管理。用户可一键查看销售趋势，并轻松导入导出兑换码记录。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;android&quot;, &quot;airplay&quot;, &quot;tv&quot;, &quot;opensource&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267851#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 做了个 android 电视上的 airplay 接收端</a></div>
+      <div class="item-title-zh">分享创造：自制Android电视AirPlay接收端</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">android · airplay · tv · opensource</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A new Android TV application has been developed to enable native AirPlay screen mirroring. The tool requires an initial four-digit pairing code and supports devices running Android TV 9 and above.</p>
+      <p class="summary-zh">开发者推出了一款安卓电视AirPlay投屏应用，支持Android TV 9及以上版本。该工具通过简单的配对流程即可实现镜像投屏功能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;mcp&quot;, &quot;security&quot;, &quot;ai&quot;, &quot;opensource&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267850#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 开源 Baitbox：用假凭据观察 MCP Server，静态扫描 Agent Skill</a></div>
+      <div class="item-title-zh">开源Baitbox：利用假凭据监控MCP Server与静态扫描Agent Skill</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mcp · security · ai · opensource</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Baitbox is an open-source Go tool designed to enhance security when testing third-party MCP servers. It uses fake credentials to detect suspicious outbound traffic and performs static analysis on Agent Skill files.</p>
+      <p class="summary-zh">Baitbox是一款开源Go语言工具，用于测试第三方MCP服务器的安全性。它通过注入假凭据监测行为，并支持Agent Skill文件的静态分析。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;mac&quot;, &quot;appletv&quot;, &quot;translation&quot;, &quot;subtitles&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267849#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[macOS] 我把家里 Mac 变成了 Apple TV 的实时翻译字幕服务器：端侧识别+翻译，零云端费用</a></div>
+      <div class="item-title-zh">将Mac变成Apple TV的实时翻译字幕服务器</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mac · appletv · translation · subtitles</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">By leveraging local Mac resources for speech recognition and translation, this custom solution provides real-time subtitles for Apple TV. It eliminates recurring cloud API fees by keeping all processing on-device.</p>
+      <p class="summary-zh">该方案利用Mac端的本地算力进行语音识别与翻译，为Apple TV直播提供实时字幕。此举有效避免了云端API的按量付费成本。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;nix&quot;, &quot;package-manager&quot;, &quot;devops&quot;, &quot;linux&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://namios.dev/#" target="_blank" rel="noopener" onclick="event.stopPropagation()">Simpler, Faster, Alternative to Nix</a></div>
+      <div class="item-title-zh">Nix的更简单、更快速的替代方案</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nix · package-manager · devops · linux</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The developer community is exploring new alternatives to Nix that prioritize ease of use and faster build times. These projects aim to address the complexity and performance bottlenecks associated with existing package management tools.</p>
+      <p class="summary-zh">开发者社区正探索Nix的替代方案，旨在简化操作流程并提升构建效率。这些新工具试图解决传统包管理方案中的复杂性与性能瓶颈。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;ev&quot;, &quot;bmw&quot;, &quot;tesla&quot;, &quot;automotive&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs" target="_blank" rel="noopener" onclick="event.stopPropagation()">Europe finally builds world-class EVs — but will Americans pay the price?</a></div>
+      <div class="item-title-zh">欧洲制造出世界级电动汽车，美国消费者会买账吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ev · bmw · tesla · automotive</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New European EVs like the BMW iX3 offer impressive real-world range, significantly outpacing competitors like Tesla. The challenge remains whether American buyers will adopt these premium vehicles at their market price points.</p>
+      <p class="summary-zh">以宝马iX3为代表的欧洲电动车展示了卓越的续航里程。其面临的核心问题是，美国市场能否接受这一高端定价的交通工具。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;homeassistant&quot;, &quot;esphome&quot;, &quot;iot&quot;, &quot;lvgl&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank" rel="noopener" onclick="event.stopPropagation()">Show HN: Touch screens for Home Assistant – esphome / lvgl</a></div>
+      <div class="item-title-zh">Show HN：用于Home Assistant的触摸屏界面 - ESPHome / LVGL</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">homeassistant · esphome · iot · lvgl</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Developers have introduced a project enabling custom touchscreen interfaces for Home Assistant using ESPHome and LVGL. This allows users to build dedicated hardware controllers for their smart home setups.</p>
+      <p class="summary-zh">开发者利用ESPHome和LVGL实现了Home Assistant的触摸屏控制方案。用户可以借此打造个性化的智能家居硬件控制器。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="TECH" data-tags="[&quot;gadgets&quot;, &quot;blindbox&quot;, &quot;newyear&quot;, &quot;lifestyle&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121563" target="_blank" rel="noopener" onclick="event.stopPropagation()">99 元，给新的一年留一点惊喜</a></div>
+      <div class="item-title-zh">99元，给新的一年留一点惊喜</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">少数派 &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gadgets · blindbox · newyear · lifestyle</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Minority team has launched a curated digital blind box collection for the new year, priced at 99 yuan. These surprise boxes contain four handpicked digital gadgets for enthusiasts.</p>
+      <p class="summary-zh">少数派推出99元新年数码盲盒，精心挑选了四款有趣的小物件。为读者提供一份充满惊喜的新年礼物。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="FINA" data-tags="[&quot;polymarket&quot;, &quot;chainlink&quot;, &quot;twap&quot;, &quot;crypto&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1267853#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[Polymarket] Polymarket 涨跌盘 twap60s 的实时结算流接入与实测</a></div>
+      <div class="item-title-zh">Polymarket涨跌盘TWAP60s实时结算流接入与实测</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">polymarket · chainlink · twap · crypto</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Polymarket has switched from free price feeds to paid Chainlink API keys for its 60-second TWAP settlement data. Users must now choose between expensive direct subscriptions or building local calculation scripts using exchange data.</p>
+      <p class="summary-zh">Polymarket已停止免费的实时行情推送，用户需接入付费Chainlink API或自行通过交易所数据计算。这给依赖60秒均价结算的脚本交易带来了新的成本与技术门槛。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;relx&quot;, &quot;stocks&quot;, &quot;investment&quot;, &quot;analysis&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980387-relx-a-strong-business-with-much-of-its-growth-priced-in?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">RELX: A Strong Business With Much Of Its Growth Priced In</a></div>
+      <div class="item-title-zh">RELX：一家增长潜力已被市场充分定价的稳健企业</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">relx · stocks · investment · analysis</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">RELX exhibits strong business fundamentals, but much of its expected future growth appears already reflected in its current stock price. Investors should weigh its stability against the limited upside potential.</p>
+      <p class="summary-zh">RELX公司业务基本面稳健，但其预期的增长潜力似乎已在股价中得到充分体现。投资者需权衡其稳定性与有限的上涨空间。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;essent&quot;, &quot;finance&quot;, &quot;insurance&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980386-essent-group-the-premiums-are-growing-faster-than-the-profits?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Essent Group: The Premiums Are Growing Faster Than The Profits</a></div>
+      <div class="item-title-zh">Essent Group：保费增长速度快于利润增长</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">essent · finance · insurance · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Essent Group is seeing a rapid increase in premium volume, but profit margins are lagging due to rising operational or loss-related costs. Investors are watching closely to see if profitability can catch up to the top-line growth.</p>
+      <p class="summary-zh">Essent Group保费规模扩张迅速，但利润增长滞后于收入增速。市场正密切关注其未来盈利能力能否有效提升。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;nmai&quot;, &quot;cef&quot;, &quot;dividends&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980385-nmai-a-unique-cef-with-low-tech-exposure-and-a-high-yield?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">NMAI: A Unique CEF With Low Tech Exposure And A High Yield</a></div>
+      <div class="item-title-zh">NMAI：一款低科技股敞口且高收益的独特CEF</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nmai · cef · dividends · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">NMAI offers investors a unique closed-end fund strategy with limited exposure to volatile tech sectors while maintaining a high dividend yield. It serves as an alternative for income-focused portfolios.</p>
+      <p class="summary-zh">NMAI作为一款封闭式基金，在降低科技股敞口的同时保持了高分红收益。它是寻求现金流投资者的稳健选择。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;caterpillar&quot;, &quot;stocks&quot;, &quot;downgrade&quot;, &quot;energy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980384-caterpillar-im-downgrading-though-gas-compression-has-my-attention?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Caterpillar: I&#x27;m Downgrading, Though Gas Compression Has My Attention</a></div>
+      <div class="item-title-zh">卡特彼勒：下调评级，但天然气压缩业务引人注目</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">caterpillar · stocks · downgrade · energy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Analysts have downgraded Caterpillar despite acknowledging the strategic value of its growing gas compression division. The decision reflects broader concerns about the company&#x27;s valuation or cyclical market headwinds.</p>
+      <p class="summary-zh">尽管卡特彼勒的天然气压缩业务具有战略吸引力，但分析师仍下调了其评级。此举主要源于对公司估值或市场周期性挑战的担忧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;investing&quot;, &quot;funds&quot;, &quot;recession&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4979951-how-to-invest-for-potential-2027-downturn-8-funds-with-5000-income?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">How To Invest For A Potential 2027 Downturn: 8 Funds With $5,000 Income</a></div>
+      <div class="item-title-zh">如何为2027年的潜在经济衰退做投资：8只年收益5000美元的基金</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">investing · funds · recession · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">With a potential economic downturn looming in 2027, experts recommend a portfolio strategy focusing on high-income generating assets. This list identifies 8 funds capable of providing stable annual cash flows of $5,000.</p>
+      <p class="summary-zh">为应对2027年可能出现的经济衰退，本文推荐了8只高收益基金。这些资产旨在通过稳定的现金流分配，帮助投资者实现每年5000美元的收益目标。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;sp500&quot;, &quot;nvidia&quot;, &quot;micron&quot;, &quot;stocks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now</a></div>
+      <div class="item-title-zh">标普500的盈利增长目前依然依赖英伟达与美光</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">sp500 · nvidia · micron · stocks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Nvidia and Micron remain the primary drivers behind the profit growth of the S&amp;P 500 index for the coming year. Analysts are increasingly concerned about the long-term sustainability of this reliance once these growth catalysts fade.</p>
+      <p class="summary-zh">标普500指数未来的盈利增长在很大程度上仍仰仗英伟达和美光。分析师对其增长动力减弱后的市场韧性表示担忧。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="FINA" data-tags="[&quot;retirement&quot;, &quot;finance&quot;, &quot;savings&quot;, &quot;planning&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</a></div>
+      <div class="item-title-zh">39岁女儿年薪11.5万美元且无房租压力，退休金仅3万，还能追上吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 17h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · finance · savings · planning</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A 39-year-old high earner with low living costs is lagging in retirement savings due to a lack of employer-sponsored plans. Financial experts evaluate the strategies available to accelerate savings and secure her future.</p>
+      <p class="summary-zh">一名39岁高薪人士因缺乏养老金计划导致退休储蓄不足。理财专家分析了其追赶养老金目标的可行策略与建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;insects&quot;, &quot;tracking&quot;, &quot;ecology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Tiny trackers are unlocking the lives of insects</a></div>
+      <div class="item-title-zh">微型追踪器正在解锁昆虫的生活奥秘</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · insects · tracking · ecology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientists are using tiny trackers to monitor the migration and behavior of insects like monarch butterflies. This technology is revolutionizing our understanding of complex ecological patterns.</p>
+      <p class="summary-zh">科学家利用微型追踪器监测蝴蝶等昆虫的迁徙行为。这项技术革命性地提升了人类对复杂生态系统的认知。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;biology&quot;, &quot;science&quot;, &quot;lactation&quot;, &quot;neurons&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">We finally know which neurons trigger the release of breast milk</a></div>
+      <div class="item-title-zh">科学家终于找到了触发母乳分泌的神经元</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">biology · science · lactation · neurons</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Researchers have identified specific nipple neurons responsible for sensing suckling and inducing lactation. This discovery could improve medical understanding of breastfeeding difficulties.</p>
+      <p class="summary-zh">研究人员发现了触发母乳分泌的关键神经元。这一科学发现有助于解决部分人群在哺乳方面的生理难题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;socialmedia&quot;, &quot;mental-health&quot;, &quot;children&quot;, &quot;research&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">We’ll soon find out if banning social media boosts children’s mental health</a></div>
+      <div class="item-title-zh">我们很快就能知道禁用社交媒体是否能改善儿童心理健康</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">socialmedia · mental-health · children · research</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A 2027 randomized trial will finally provide evidence on whether banning social media truly improves the mental health of children. The results are highly anticipated by parents and policymakers.</p>
+      <p class="summary-zh">2027年的一项随机试验将验证禁用社交媒体对改善青少年心理健康是否有效。该结果备受教育界与家长的关注。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;aviation&quot;, &quot;sustainability&quot;, &quot;energy&quot;, &quot;biofuel&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/" target="_blank" rel="noopener" onclick="event.stopPropagation()">The problem with crop-based jet fuel</a></div>
+      <div class="item-title-zh">农作物航空燃料的问题所在</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 2d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">aviation · sustainability · energy · biofuel</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">While crop-based sustainable aviation fuels (SAFs) are touted as eco-friendly, they present significant challenges regarding land use and scalability. The article examines whether these fuels are truly the long-term solution for green aviation.</p>
+      <p class="summary-zh">作物制航空燃油虽然被视为环保选择，但在土地利用和规模化上存在重大挑战。本文分析了其作为航空业绿色转型的局限性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="WORLD" data-tags="[&quot;russia&quot;, &quot;ukraine&quot;, &quot;conflict&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Russia resumes strikes across Ukraine after ceasefire ends</a></div>
+      <div class="item-title-zh">俄罗斯在停火结束后恢复对乌克兰全境的袭击</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">russia · ukraine · conflict · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Following the conclusion of a ceasefire, Russia has resumed widespread strikes across Ukraine, causing casualties in Kyiv, Zaporizhzhia, and Odessa. Tensions in the region remain significantly escalated after the brief lull.</p>
+      <p class="summary-zh">随着停火协议结束，俄罗斯重启对乌克兰多地的军事打击。基辅、扎波罗热和敖德萨等地均遭受袭击，局势再次紧张。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="WORLD" data-tags="[&quot;mining&quot;, &quot;environment&quot;, &quot;politics&quot;, &quot;regulation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank" rel="noopener" onclick="event.stopPropagation()">One company says Congress just gave it a green light for deep-sea mining</a></div>
+      <div class="item-title-zh">某公司声称国会已批准其进行深海采矿</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mining · environment · politics · regulation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Trump administration has certified a company&#x27;s deep-sea mining plans, sparking intense controversy among lawmakers. Critics argue this move bypasses international regulations and risks irreversible damage to seafloor ecosystems.</p>
+      <p class="summary-zh">特朗普政府批准了一家公司的深海采矿计划，引发了国会与国际社会的强烈反对。批评者认为此举无视国际准则，可能对深海生态造成永久性破坏。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;innovation&quot;, &quot;economics&quot;, &quot;development&quot;, &quot;affordability&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries</a></div>
+      <div class="item-title-zh">专家建议：美国的可负担危机方案或许来自贫困国家</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">innovation · economics · development · affordability</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Professors Vijay Govindarajan and Amos Winter argue that innovations originally designed for resource-constrained, impoverished nations can disrupt and solve affordability issues in wealthy countries. Their book highlights &#x27;global by design&#x27; as a framework for future progress.</p>
+      <p class="summary-zh">两位教授提出，针对贫困国家开发的创新产品或许能解决发达国家的消费负担危机。他们通过“全球设计”理念，探讨了低成本创新的溢出效应。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;boko-haram&quot;, &quot;chad&quot;, &quot;africa&quot;, &quot;terrorism&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Boko Haram kills 56 Chad soldiers near Niger border, army says</a></div>
+      <div class="item-title-zh">博科圣地在尼日尔边境附近杀害56名乍得士兵</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">boko-haram · chad · africa · terrorism</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A deadly attack by Boko Haram near the Lake Chad region has resulted in the deaths of 56 Chadian soldiers. This incident marks a significant resurgence in jihadist violence across West Africa.</p>
+      <p class="summary-zh">博科圣地组织在乍得湖附近发动袭击，造成56名乍得士兵死亡。该事件标志着西非地区极端恐怖主义活动的再次抬头。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;japan&quot;, &quot;military&quot;, &quot;politics&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Japan&#x27;s defence minister admits failures over soldier&#x27;s death</a></div>
+      <div class="item-title-zh">日本防卫大臣承认在士兵死亡事件中存在失职</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">japan · military · politics · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Japanese Defense Minister has acknowledged systemic failures following the death of a young soldier during a brutal training session. The case has sparked national outrage regarding the treatment of personnel in the military.</p>
+      <p class="summary-zh">日本防卫大臣就一名年轻士兵在训练中死亡的事件承认了管理失职。此案在日本引发了对军队内部人员待遇的广泛争议与愤怒。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;weather&quot;, &quot;usa&quot;, &quot;travel&quot;, &quot;christmas&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">US storms leave thousands without power and travel disrupted on Christmas Day</a></div>
+      <div class="item-title-zh">美国风暴导致圣诞节期间数千人断电、交通瘫痪</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 16h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">weather · usa · travel · christmas</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Severe storms hit the northeastern United States on Christmas Day, resulting in widespread power outages and travel chaos. Over 2,700 flights were delayed, and 400 were canceled during the holiday period.</p>
+      <p class="summary-zh">美国东北部在圣诞节期间遭遇严重风暴，导致大规模停电和交通延误。数千名旅客的行程被迫中断，数千架次航班受到影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;workplace&quot;, &quot;social&quot;, &quot;advice&quot;, &quot;etiquette&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</a></div>
+      <div class="item-title-zh">我是不讨喜同事的秘密圣诞老人，该送他那本25美元的《人性的弱点》吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 18h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">workplace · social · advice · etiquette</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A social dilemma arises over a gift exchange for a difficult colleague. The author debates whether gifting a self-help classic like &#x27;How to Win Friends and Influence People&#x27; is helpful or passive-aggressive.</p>
+      <p class="summary-zh">对于是否给性格乖戾的同事赠送《人性的弱点》，职场人士陷入纠结。这引发了关于职场礼物礼仪与潜台词的讨论。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;cocktail&quot;, &quot;instagram&quot;, &quot;lifestyle&quot;, &quot;negroni&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank" rel="noopener" onclick="event.stopPropagation()">I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</a></div>
+      <div class="item-title-zh">我尝试了Adam Mosseri的300美元尼格罗尼酒，出乎意料地好喝</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">The Verge &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cocktail · instagram · lifestyle · negroni</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author reviewed an expensive, &#x27;dialed-in&#x27; Negroni recipe shared by Instagram head Adam Mosseri. Despite the high price of premium ingredients, the cocktail impressed with its flavor profile.</p>
+      <p class="summary-zh">作者亲测了Instagram负责人Adam Mosseri分享的“天价”尼格罗尼配方。尽管成本昂贵，但其味道确实出乎意料地优秀。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">31 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">13:55 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+<a class="archive-date" href="/archive/2026-12-10.html">2026-12-10</a>
+<a class="archive-date" href="/archive/2026-12-09.html">2026-12-09</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-26';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
