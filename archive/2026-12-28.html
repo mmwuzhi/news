@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">32</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">2</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">6</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">8</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-28 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Mon Dec 28 2026 &middot; 32 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;email&quot;, &quot;productivity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents" target="_blank" rel="noopener" onclick="event.stopPropagation()">I’m ready to hand my inbox over to AI</a></div>
+      <div class="item-title-zh">我准备好把我的收件箱交给AI来打理了</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">The Verge &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · email · productivity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author expresses exhaustion with manual email management and advocates for AI-driven inbox solutions. The goal is to offload repetitive tasks like filtering, unsubscribing, and sorting to intelligent agents.</p>
+      <p class="summary-zh">作者表达了对人工管理电子邮件的疲惫，主张使用AI驱动的收件箱解决方案。目标是将过滤、退订和分类等重复性任务移交给智能代理。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="AI" data-tags="[&quot;anthropic&quot;, &quot;ethics&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://twitter.com/centendwiz/status/2137249654743941211" target="_blank" rel="noopener" onclick="event.stopPropagation()">Anthropic is stealing researchers&#x27; work and banning their accounts?</a></div>
+      <div class="item-title-zh">Anthropic是否在窃取研究人员的工作并封禁他们的账号？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">Hacker News &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">anthropic · ethics · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Concerns have been raised regarding the ethical practices of Anthropic in handling researchers&#x27; inputs. The community is debating whether the company is unfairly restricting access while utilizing user data.</p>
+      <p class="summary-zh">关于Anthropic在处理研究人员输入方面的道德实践引发了担忧。社区正在争论该公司是否在利用用户数据的同时不公正地限制了账号访问。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="TECH" data-tags="[&quot;apple&quot;, &quot;smartwatch&quot;, &quot;deals&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale" target="_blank" rel="noopener" onclick="event.stopPropagation()">The Apple Watch Series 12 is back to its best price ahead of the new year</a></div>
+      <div class="item-title-zh">Apple Watch Series 12在新年前夕回归最佳折扣价</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">apple · smartwatch · deals</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Apple Watch Series 12 is currently available for $299 at major retailers like Amazon and Best Buy. This represents a $100 discount, making it a great time to buy before the new year.</p>
+      <p class="summary-zh">Apple Watch Series 12目前在亚马逊和百思买等主流零售商处售价299美元。这相当于100美元的折扣，是新年前购买的最佳时机。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="TECH" data-tags="[&quot;threejs&quot;, &quot;webgl&quot;, &quot;animation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://github.com/fournarin/claymation" target="_blank" rel="noopener" onclick="event.stopPropagation()">Claymation with Three.js</a></div>
+      <div class="item-title-zh">使用Three.js制作粘土动画</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">threejs · webgl · animation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article explores the technical implementation of creating a claymation aesthetic using the Three.js library. It provides insights into how developers can achieve unique 3D visual styles on the web.</p>
+      <p class="summary-zh">本文探讨了如何利用Three.js库实现粘土动画风格的技术细节。文章展示了开发者如何在网页上实现独特的3D视觉效果。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;recruitment&quot;, &quot;reverseengineering&quot;, &quot;automation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268324#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[酷工作] 招聘：逆向风控自动化工程师</a></div>
+      <div class="item-title-zh">招聘：逆向风控自动化工程师</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">recruitment · reverseengineering · automation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A remote position is available for an automation engineer specializing in reverse engineering and risk control. The role requires experience in protocol analysis and maintaining automated traffic systems.</p>
+      <p class="summary-zh">现招聘一名远程逆向风控自动化工程师。该岗位要求具备协议分析经验，并负责维护自动化流量系统及对抗风控策略。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;macos&quot;, &quot;ai&quot;, &quot;translation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268323#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 我做了个 Mac 视频翻译 App，正在外测，欢迎大家体验</a></div>
+      <div class="item-title-zh">分享自制Mac视频翻译App，开放测试</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">macos · ai · translation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The developer has created &#x27;MeloMonster,&#x27; a Mac application for video translation and dubbing. It supports local processing, multi-speaker voice cloning, and project-based terminology management.</p>
+      <p class="summary-zh">开发者创作了Mac应用“妙小兽”，用于视频翻译与配音。该软件支持本地处理、多人音色克隆以及基于项目的术语库管理。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;github&quot;, &quot;dns&quot;, &quot;infrastructure&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</a></div>
+      <div class="item-title-zh">重构GitHub的DNS：构建更简单、更有弹性的架构</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">GitHub Blog &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">github · dns · infrastructure</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">GitHub engineers detail the process of re-architecting their DNS stack to improve resilience. The new design simplifies the resolver and record synchronization systems to prevent service outages.</p>
+      <p class="summary-zh">GitHub工程师详细介绍了重构其DNS架构以提高弹性的过程。新设计简化了解析器和记录同步系统，从而有效防止服务中断。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;macos&quot;, &quot;utility&quot;, &quot;software&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268322#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[macOS] 菜单栏工具推荐 stablebar</a></div>
+      <div class="item-title-zh">macOS菜单栏工具推荐：StableBar</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">macos · utility · software</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">StableBar is a new macOS utility that replaces the native system menu bar with a more customizable and aesthetic alternative. Users report it helps hide unwanted icons and improves overall desktop organization.</p>
+      <p class="summary-zh">StableBar是一款新的macOS工具，可替代原生的菜单栏，提供更高的自定义度和美观度。用户称它可以隐藏多余图标并改善桌面布局。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;cybersecurity&quot;, &quot;news&quot;, &quot;publishing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack" target="_blank" rel="noopener" onclick="event.stopPropagation()">Springer Nature’s websites have been offline for days after a cyberattack</a></div>
+      <div class="item-title-zh">Springer Nature网站在遭受网络攻击后持续关闭数日</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cybersecurity · news · publishing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Springer Nature, a major academic publisher, has kept several websites offline for three days following a cyberattack. The company is currently investigating the incident and has suspended systems to ensure security.</p>
+      <p class="summary-zh">知名学术出版商Springer Nature在遭受网络攻击后，多个网站已下线三天。公司目前正在调查此事，并暂停了部分系统以确保安全。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;mcp&quot;, &quot;automation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268321#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 把 Squoosh 做成了本地 MCP，可以直接跟 Agent 说「保留尺寸，把截图压到 100 KB 以内」</a></div>
+      <div class="item-title-zh">将Squoosh做成本地MCP，通过Agent实现智能图片压缩</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · mcp · automation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer has integrated the Squoosh image encoder into an MCP tool, allowing AI agents to perform intelligent, size-constrained image compression locally. This avoids file uploads and offers precise control over output size.</p>
+      <p class="summary-zh">开发者将Squoosh图像编码器接入MCP工具，使AI Agent能够在本地进行智能的尺寸受限压缩。这避免了上传文件，并能精确控制输出大小。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="FINA" data-tags="[&quot;outlook&quot;, &quot;mindset&quot;, &quot;investing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980630-2026-is-over-dont-look-back-in-anger?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">2026 Is Over - Don&#x27;t Look Back In Anger</a></div>
+      <div class="item-title-zh">2026年已终结 - 不要带着愤怒回头</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">outlook · mindset · investing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article discusses the transition past 2026, advising against harboring negative emotions about past market or life events. It encourages readers to look forward rather than ruminating on previous setbacks.</p>
+      <p class="summary-zh">本文探讨了告别2026年的意义，建议人们不要对过去的市场或生活挫折怀有愤怒。它鼓励读者向前看，而非沉溺于过往的遗憾中。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;downgrade&quot;, &quot;reits&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980629-curbline-properties-the-high-pffo-multiple-warrants-a-sell-rating-downgrade?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Curbline Properties: The High P/FFO Multiple Warrants A Sell (Rating Downgrade)</a></div>
+      <div class="item-title-zh">Curbline Properties：高P/FFO倍数引发卖出评级下调</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · downgrade · reits</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Curbline Properties has received a rating downgrade due to its high price-to-FFO multiple. Investors are cautioned that the current valuation may not be justified by its financial performance.</p>
+      <p class="summary-zh">由于高市盈率（P/FFO）倍数，Curbline Properties遭到了评级下调。投资者被警告称，目前的估值可能与其财务表现不符。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;methanex&quot;, &quot;commodities&quot;, &quot;valuation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980628-methanex-looks-cheap-until-you-change-the-price-of-a-tonne?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Methanex Looks Cheap Until You Change The Price Of A Tonne</a></div>
+      <div class="item-title-zh">Methanex看起来很便宜，直到你改变了每吨的价格假设</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">methanex · commodities · valuation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Methanex appears undervalued at first glance, but its stock attractiveness is highly sensitive to shifts in commodity pricing. The analysis suggests that changing the underlying price assumptions significantly alters the investment thesis.</p>
+      <p class="summary-zh">乍看之下Methanex估值偏低，但其投资吸引力对大宗商品价格波动极为敏感。分析指出，调整价格假设会彻底改变其投资逻辑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;garrettmotion&quot;, &quot;stocks&quot;, &quot;analysis&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980627-garrett-motion-this-ride-isnt-over-yet?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Garrett Motion: This Ride Isn&#x27;t Over Yet</a></div>
+      <div class="item-title-zh">Garrett Motion：这段旅程尚未结束</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">garrettmotion · stocks · analysis</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Garrett Motion continues to be a subject of interest, suggesting the investment story has more chapters ahead. The article analyzes the company&#x27;s prospects beyond current market volatility.</p>
+      <p class="summary-zh">Garrett Motion仍是市场关注的焦点，暗示其投资故事还有后续。文章分析了该公司在当前市场波动之外的发展前景。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;ares&quot;, &quot;xplr&quot;, &quot;cleanenergy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980625-ares-managements-xplr-acquisition-renewed-interest-in-clean-energy-growth?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ares Management&#x27;s XPLR Acquisition: Renewed Interest In Clean Energy Growth</a></div>
+      <div class="item-title-zh">Ares Management收购XPLR：对清洁能源增长的重新关注</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ares · xplr · cleanenergy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Ares Management&#x27;s acquisition of XPLR signals a strategic pivot toward the clean energy sector. This move highlights a growing institutional interest in long-term sustainable growth assets.</p>
+      <p class="summary-zh">Ares Management收购XPLR标志着其向清洁能源领域的战略转移。此举凸显了机构投资者对长期可持续增长资产日益增长的兴趣。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;retirement&quot;, &quot;socialsecurity&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life</a></div>
+      <div class="item-title-zh">社会保障局对62岁退休的定义更新，附带养老金削减警告</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · socialsecurity · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The Social Security Administration has introduced new terminology for claiming benefits at 62. Officials warn that choosing this &#x27;minimum&#x27; age could result in a permanent 45% reduction in lifetime payouts.</p>
+      <p class="summary-zh">社会保障局引入了62岁领取福利的新定义。官员警告称，选择这一“最低”年龄领取可能会导致终身福利被永久削减45%。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;retirement&quot;, &quot;healthcare&quot;, &quot;planning&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The retirement cost families aren’t talking about</a></div>
+      <div class="item-title-zh">家庭在退休规划中忽视的开支</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · healthcare · planning</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Many families fail to distinguish between standard healthcare and long-term care costs until they are actually facing them. Proper planning is essential to avoid the financial strain of unexpected elderly care.</p>
+      <p class="summary-zh">许多家庭在面临现实之前，往往分不清基础医疗保健和长期护理开支的区别。提前规划对于规避意外的养老财务压力至关重要。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="FINA" data-tags="[&quot;markets&quot;, &quot;geopolitics&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Markets face two new threats as a wild year draws to a close</a></div>
+      <div class="item-title-zh">随着野蛮一年接近尾声，市场面临两大新威胁</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">markets · geopolitics · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Investors are navigating new risks as the year concludes, specifically involving chip export controls and rising geopolitical tensions with Cuba. These factors have contributed to market volatility on Monday.</p>
+      <p class="summary-zh">随着年度结束，投资者正面临新的风险，特别是芯片出口管制和与古巴日益紧张的地缘政治关系。这些因素导致了周一的市场波动。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="SCI" data-tags="[&quot;spacex&quot;, &quot;starlink&quot;, &quot;hacking&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/" target="_blank" rel="noopener" onclick="event.stopPropagation()">A SpaceX Odyssey: Hacking the Starlink User Terminal</a></div>
+      <div class="item-title-zh">SpaceX奥德赛：破解星链用户终端</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Hacker News &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">spacex · starlink · hacking</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This piece discusses the security researchers&#x27; efforts to hack and analyze the hardware of SpaceX&#x27;s Starlink user terminals. It highlights vulnerabilities and the technical intricacies of the satellite internet hardware.</p>
+      <p class="summary-zh">本文讨论了安全研究人员破解并分析SpaceX星链用户终端硬件的努力。文章重点介绍了卫星互联网硬件的漏洞及技术复杂性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;dna&quot;, &quot;biology&quot;, &quot;environment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The ambitious plan to catalogue all life on Earth through DNA barcoding</a></div>
+      <div class="item-title-zh">通过DNA条形码编目地球上所有生命的雄心勃勃计划</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">dna · biology · environment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientists have logged DNA barcodes for 1.7 million animal species, a critical step for monitoring global biodiversity. This digital registry aims to track the impact of climate change on various ecosystems.</p>
+      <p class="summary-zh">科学家已为170万个物种记录了DNA条形码，这是监测全球生物多样性的关键步骤。该数字注册旨在追踪气候变化对不同生态系统的影响。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;health&quot;, &quot;technology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/" target="_blank" rel="noopener" onclick="event.stopPropagation()">This invisible light could make indoor air safer</a></div>
+      <div class="item-title-zh">这种隐形光可能使室内空气更安全</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · health · technology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New UVC light technology is being tested as a way to disinfect indoor air by killing airborne viruses. These invisible beams offer a potential breakthrough in preventing the spread of influenza and other pathogens.</p>
+      <p class="summary-zh">新型UVC光技术正作为一种通过消灭空气传播病毒来净化室内空气的方法进行测试。这些隐形光束在预防流感和其他病原体传播方面具有潜力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;space&quot;, &quot;astronomy&quot;, &quot;technology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/" target="_blank" rel="noopener" onclick="event.stopPropagation()">What’s next in space for 2027</a></div>
+      <div class="item-title-zh">2027年太空领域的未来展望</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">space · astronomy · technology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">2027 marks the 70th anniversary of the space age, prompting discussions on future lunar exploration and satellite technology. Experts look forward to milestones that will define the next decade of space flight.</p>
+      <p class="summary-zh">2027年是太空时代70周年，引发了对未来月球探索和卫星技术的讨论。专家们期待着将定义未来十年太空飞行的新里程碑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;science&quot;, &quot;sleep&quot;, &quot;brain&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">How white and pink noise really affect your sleep and your brain</a></div>
+      <div class="item-title-zh">白噪音和粉红噪音对睡眠和大脑的真实影响</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">science · sleep · brain</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Research explores the cognitive effects of different &#x27;colored&#x27; noises, highlighting potential benefits for sleep and even neurodegenerative conditions. However, the study warns that these noises are not universal cures.</p>
+      <p class="summary-zh">研究探讨了不同“彩色”噪音对认知的深层影响，强调了其在改善睡眠甚至治疗神经退行性疾病方面的潜力，但也指出它们并非万能药。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;medicine&quot;, &quot;science&quot;, &quot;health&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trump says he will not sign bill that puts tight limits on AI chip exports</a></div>
+      <div class="item-title-zh">2027年有望获得具有里程碑意义的迷幻药物审批</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">BBC &middot; 8h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">medicine · science · health</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Upcoming regulatory reviews in 2027 could lead to the approval of psychedelic drugs for therapeutic use in the US. This represents a significant shift in treating chronic anxiety and treatment-resistant depression.</p>
+      <p class="summary-zh">2027年即将到来的监管审查可能导致在美国批准迷幻药物的临床治疗用途。这代表了在治疗慢性焦虑和抗药性抑郁症方面的重要转变。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="WORLD" data-tags="[&quot;google&quot;, &quot;gmail&quot;, &quot;account&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268325#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[Google] 收日区 gmail 老号</a></div>
+      <div class="item-title-zh">求购日区老Gmail账号</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · gmail · account</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A user is searching to purchase an older Gmail account registered in the Japan region. These types of accounts are often sought after for specific regional access or services.</p>
+      <p class="summary-zh">一名用户正在寻求购买注册于日本地区的旧版Gmail账号。此类账号通常因特定地区访问权限或服务需求而受到青睐。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;retirement&quot;, &quot;family&quot;, &quot;lifestyle&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year</a></div>
+      <div class="item-title-zh">“我应该为了当保姆祖母而退休吗？”是今年最热门的退休问题</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">retirement · family · lifestyle</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An increasing number of people are facing pressure from family members to quit their jobs for caregiving duties. This highlights a growing societal debate regarding personal life goals versus family obligations.</p>
+      <p class="summary-zh">越来越多的人面临家庭成员要求其辞职承担看护义务的压力。这凸显了关于个人生活目标与家庭责任之间日益增长的社会辩论。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;trump&quot;, &quot;ai&quot;, &quot;exportcontrol&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trump refuses to sign tougher AI export control bill — but will let it become law</a></div>
+      <div class="item-title-zh">特朗普拒绝签署更严格的AI出口管制法案，但允许其生效</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">trump · ai · exportcontrol</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">President Trump has stated he will not sign a bill limiting AI chip exports to China, citing concerns over damaging international relations. However, he intends to let the legislation become law without his signature.</p>
+      <p class="summary-zh">特朗普总统表示，他不会签署限制对华AI芯片出口的法案，理由是担心损害国际关系。但他打算让该法案在不经其签字的情况下生效。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;bangladesh&quot;, &quot;politics&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</a></div>
+      <div class="item-title-zh">被废黜的总理谢赫·哈西娜在返回孟加拉国失败后发誓要再次尝试</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bangladesh · politics · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Former Bangladeshi PM Sheikh Hasina remains committed to returning from exile despite a death sentence pending in her home country. Her political determination continues to create diplomatic and security uncertainty.</p>
+      <p class="summary-zh">尽管面临国内的死刑判决，孟加拉国前总理谢赫·哈西娜仍坚持要结束流亡回国。她的政治决心持续引发外交和安全上的不确定性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;education&quot;, &quot;society&quot;, &quot;learning&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Landmark approvals of psychedelic drugs expected in 2027</a></div>
+      <div class="item-title-zh">教育的新目标，绝不是换套题来做</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">New Scientist &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">education · society · learning</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article argues that true educational reform requires a deeper shift in focus beyond just academic testing. It emphasizes the importance of holistic development and experiencing diverse learning pathways.</p>
+      <p class="summary-zh">本文指出，真正的教育改革需要更深层次的观念转变，而非仅仅更换考题。它强调了全面发展和体验多元学习路径的重要性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;serbia&quot;, &quot;politics&quot;, &quot;election&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121230" target="_blank" rel="noopener" onclick="event.stopPropagation()">一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势</a></div>
+      <div class="item-title-zh">塞尔维亚学生运动在总统选举中宣布获胜</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 13h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">serbia · politics · election</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A student-led movement in Serbia has claimed victory in the presidential election, with candidate Radomir Saičić securing a dominant vote share. The result suggests a significant political shift driven by the younger generation.</p>
+      <p class="summary-zh">塞尔维亚的学生运动宣布在总统选举中获胜，候选人Radomir Saičić赢得了绝大多数选票。结果表明，年轻一代正推动显著的政治变革。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;ukraine&quot;, &quot;russia&quot;, &quot;military&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121734" target="_blank" rel="noopener" onclick="event.stopPropagation()">派早报：国补带动销售超 2.4 万亿，将优化实施机制</a></div>
+      <div class="item-title-zh">泽连斯基称使用乌克兰自制弹道导弹和巡航导弹打击俄罗斯</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 18h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ukraine · russia · military</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">President Zelensky announced that Ukraine has successfully deployed its domestically produced ballistic and cruise missiles in operations against Russia. This marks a critical milestone in the country&#x27;s defense manufacturing capabilities.</p>
+      <p class="summary-zh">泽连斯基总统宣布，乌克兰已成功在对俄作战中部署了国产弹道导弹和巡航导弹。这标志着乌克兰国防制造能力的一个关键里程碑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;scifi&quot;, &quot;books&quot;, &quot;literature&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</a></div>
+      <div class="item-title-zh">约翰·斯卡尔齐选择他最喜欢的科幻小说</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 18h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">scifi · books · literature</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Renowned sci-fi author John Scalzi shares his top pick for the best science fiction novel. He highlights a compelling tale set on a dangerous planet, offering a writer&#x27;s perspective on the genre&#x27;s best work.</p>
+      <p class="summary-zh">知名科幻作家约翰·斯卡尔齐分享了他最喜欢的科幻小说。他推荐了一部关于危险星球的引人入胜的故事，并从创作者视角解读了该流派的杰作。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-27.html">2026-12-27</a>
+<a class="archive-date" href="/archive/2026-12-26.html">2026-12-26</a>
+<a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">32 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">17:26 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-27.html">2026-12-27</a>
+<a class="archive-date" href="/archive/2026-12-26.html">2026-12-26</a>
+<a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+<a class="archive-date" href="/archive/2026-12-13.html">2026-12-13</a>
+<a class="archive-date" href="/archive/2026-12-12.html">2026-12-12</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-28';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
