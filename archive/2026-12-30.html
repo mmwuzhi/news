@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">28</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">5</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">7</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2026-12-30 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Wed Dec 30 2026 &middot; 28 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;video&quot;, &quot;remote&quot;, &quot;recruitment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268887#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[酷工作] ai 视频制作大量要人了，纯线上办公
+AI 内容生成专员（视频剪辑）8-20k
+AI 内容编辑（AI 短剧生成师/ 画面生成方向）15-18k
+AI 短剧制作 8-22k</a></div>
+      <div class="item-title-zh">AI视频制作大量招聘，纯线上办公</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · video · remote · recruitment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Multiple AI video content generation roles are currently hiring for fully remote positions with salaries ranging from 8k to 22k. The positions focus on video editing, AI-generated visuals, and short drama production.</p>
+      <p class="summary-zh">多个AI视频制作岗位现正招聘，提供纯远程办公机会，月薪8k至22k。工作内容涵盖视频剪辑、AI画面生成及短剧制作。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="TECH" data-tags="[&quot;google&quot;, &quot;gemini&quot;, &quot;ai&quot;, &quot;cybersecurity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google’s Gemini AI code breach is being investigated by the FBI</a></div>
+      <div class="item-title-zh">谷歌Gemini AI代码泄露正受FBI调查</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">google · gemini · ai · cybersecurity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The FBI is investigating a cyberattack on Google that resulted in the theft of source code from two recently released Gemini AI models. Google is collaborating with authorities to resolve the security breach.</p>
+      <p class="summary-zh">FBI正调查一起针对谷歌的网络攻击，此次攻击导致其两款Gemini AI模型的源代码被窃。谷歌正与当局合作以处理此次安全泄露事件。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="TECH" data-tags="[&quot;switchbot&quot;, &quot;eink&quot;, &quot;hardware&quot;, &quot;gadget&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on" target="_blank" rel="noopener" onclick="event.stopPropagation()">SwitchBot’s new AI Art Frame made me rethink color E Ink</a></div>
+      <div class="item-title-zh">SwitchBot新款AI艺术相框让我重新审视彩色墨水屏</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">switchbot · eink · hardware · gadget</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The second-generation SwitchBot Art Frame has changed the author&#x27;s perception of color E Ink displays. The device offers a vibrant quality that makes E Ink a compelling option for displaying digital art.</p>
+      <p class="summary-zh">第二代SwitchBot艺术相框改变了作者对彩色墨水屏的看法。该设备出色的显示质量使其成为展示数字艺术的有力选择。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="TECH" data-tags="[&quot;gaming&quot;, &quot;strategy&quot;, &quot;toomanylemons&quot;, &quot;guide&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268886#reply2" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 给 too many lemons 做了个攻略站，街上堆了 10 亿个柠檬，第一步是攒 3 美元买榨汁器</a></div>
+      <div class="item-title-zh">给《Too Many Lemons》做了个攻略站，第一步是攒3美元买榨汁机</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gaming · strategy · toomanylemons · guide</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A player created a community strategy guide for the game &#x27;Too Many Lemons&#x27;. The guide helps beginners optimize their early-game workflow, specifically regarding purchasing initial equipment.</p>
+      <p class="summary-zh">有玩家为游戏《Too Many Lemons》制作了一份攻略站。该攻略旨在帮助新手优化游戏初期流程，特别是如何购买关键工具。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;startup&quot;, &quot;marketing&quot;, &quot;reddit&quot;, &quot;twitter&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268885#reply7" target="_blank" rel="noopener" onclick="event.stopPropagation()">[程序员] 自己做东西去海外搞冷启动，被 X 和 Reddit 的风控折腾麻了</a></div>
+      <div class="item-title-zh">程序员：自己做东西出海搞冷启动，被X和Reddit的风控搞疯了</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">startup · marketing · reddit · twitter</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer recounts the difficulties of gaining early traction for an overseas product on platforms like X and Reddit. Strict automated moderation and shadow-banning have made organic growth nearly impossible.</p>
+      <p class="summary-zh">一名开发者讲述了在X和Reddit等平台进行海外冷启动的艰难历程。严苛的自动化审核机制导致推广极其困难。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;amd&quot;, &quot;docker&quot;, &quot;gpu&quot;, &quot;opensource&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268884#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[硬件] AMD 显卡直接跑 NVIDIA Docker，招募测试者</a></div>
+      <div class="item-title-zh">硬件：AMD显卡直接跑NVIDIA Docker，招募测试者</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">amd · docker · gpu · opensource</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer has created a tool to run NVIDIA Docker directly on AMD GPUs without conversion. They are now seeking volunteers to test compatibility and provide feedback for further development.</p>
+      <p class="summary-zh">一名开发者制作了一款工具，支持在AMD显卡上直接运行NVIDIA Docker。目前正在招募测试者以优化兼容性并获取反馈。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;privacy&quot;, &quot;fingerprinting&quot;, &quot;security&quot;, &quot;terminal&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color" target="_blank" rel="noopener" onclick="event.stopPropagation()">Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]</a></div>
+      <div class="item-title-zh">给互联网深度用户指纹识别：谎言、该死的谎言与 Term=Xterm-256color</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">privacy · fingerprinting · security · terminal</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This technical piece explores the methods used to fingerprint users who spend significant time online. It analyzes how specific terminal configurations can be used as unique identifiers.</p>
+      <p class="summary-zh">该文探讨了针对重度互联网用户进行指纹识别的方法。文章分析了特定的终端配置如何被用作用户唯一标识符。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;ios&quot;, &quot;app&quot;, &quot;pets&quot;, &quot;productivity&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1268883#reply20" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 做了一个把「地图迷雾 + 3D 养宠」结合起来的 iOS App：100% 本地无账号、后台耗电 &lt;2%，今天上了 PH，送 10 个永久 Pro 码</a></div>
+      <div class="item-title-zh">做了一个把「地图迷雾 + 3D 养宠」结合的 iOS App，已上架</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ios · app · pets · productivity</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A developer launched a new iOS app called &#x27;Pufflet Odyssey&#x27; that combines location-based map fog clearing with 3D virtual pet care. The app prioritizes user privacy and energy efficiency.</p>
+      <p class="summary-zh">开发者推出了一款名为《云宝奇遇》的iOS应用，结合了地图迷雾探险与3D宠物养成。该应用主打隐私保护与低功耗。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="FINA" data-tags="[&quot;nvidia&quot;, &quot;stocks&quot;, &quot;penguin&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981094-penguin-solutions-q1-preview-undervalued-nvidia-partner-with-strong-backlogs?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs</a></div>
+      <div class="item-title-zh">Penguin Solutions Q1前瞻：被低估的英伟达合作伙伴，积压订单强劲</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · stocks · penguin · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Penguin Solutions is viewed as an undervalued partner of Nvidia with significant order backlogs expected to drive performance. Analysts are watching the company closely as it heads into the first quarter.</p>
+      <p class="summary-zh">Penguin Solutions被视为英伟达的低估合作伙伴，强劲的订单积压有望推动其表现。市场正密切关注该公司进入第一季度的动态。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="FINA" data-tags="[&quot;mplx&quot;, &quot;growth&quot;, &quot;investment&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4980980-mplx-growth-comes-to-the-forefront-in-2027?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">MPLX: Growth Comes To The Forefront In 2027</a></div>
+      <div class="item-title-zh">MPLX：增长在2027年成为焦点</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mplx · growth · investment · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MPLX is positioned for significant growth by 2027, with strategic initiatives coming to the forefront. Investors are anticipating long-term value creation from the company&#x27;s evolving business model.</p>
+      <p class="summary-zh">MPLX正处于实现显著增长的关键阶段，战略布局将在2027年凸显。投资者期待其不断演变的商业模式能带来长期价值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="FINA" data-tags="[&quot;nvidia&quot;, &quot;stock&quot;, &quot;investing&quot;, &quot;ai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981093-nvidia-why-i-just-doubled-my-position-before-2027?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Nvidia: Why I Just Doubled My Position Before 2027</a></div>
+      <div class="item-title-zh">英伟达：为什么我在2027年前加仓一倍</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">nvidia · stock · investing · ai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The author explains the rationale behind doubling their investment position in Nvidia before 2027. They believe the company&#x27;s continued dominance in the AI hardware market justifies this confidence.</p>
+      <p class="summary-zh">作者解释了为何在2027年前将英伟达的持仓翻倍。他们认为英伟达在人工智能硬件市场的持续主导地位支撑了这一信心。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="FINA" data-tags="[&quot;bakerhughes&quot;, &quot;expro&quot;, &quot;divestment&quot;, &quot;energy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981092-baker-hughes-divesting-from-subsea-investing-in-expro?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Baker Hughes: Divesting From Subsea, Investing In Expro</a></div>
+      <div class="item-title-zh">贝克休斯：剥离海底业务，投资Expro</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">bakerhughes · expro · divestment · energy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Baker Hughes has decided to divest its subsea operations to focus on strategic investments in Expro. This shift is intended to streamline their portfolio and enhance long-term profitability.</p>
+      <p class="summary-zh">贝克休斯决定剥离海底业务，转而对Expro进行战略投资。此举旨在优化资产组合并提升长期盈利能力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;lifezonemetals&quot;, &quot;acquisition&quot;, &quot;finance&quot;, &quot;risks&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981091-lifezone-metals-an-831-million-sale-with-too-many-unknowns?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Lifezone Metals: An $831 Million Sale With Too Many Unknowns</a></div>
+      <div class="item-title-zh">Lifezone Metals：一笔充满未知数的8.31亿美元收购</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">lifezonemetals · acquisition · finance · risks</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Lifezone Metals faces scrutiny over an $831 million deal that remains clouded by significant unknowns. Analysts are questioning the long-term viability and risk profile of this major transaction.</p>
+      <p class="summary-zh">Lifezone Metals的一项8.31亿美元收购案因充满了未知数而受到质疑。分析师对这笔重大交易的长期可行性及风险状况存疑。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;401k&quot;, &quot;finance&quot;, &quot;debt&quot;, &quot;retirement&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?</a></div>
+      <div class="item-title-zh">我应该动用401(k)来偿还信用卡债务吗？失业了会怎样？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">401k · finance · debt · retirement</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Managing debt while saving for retirement is a major challenge for many workers. Financial experts provide guidance on the risks of tapping into 401(k) plans to cover immediate debts.</p>
+      <p class="summary-zh">在偿还债务的同时平衡退休储蓄是许多劳动者的重大挑战。财务专家针对动用401(k)偿还债务的风险提供了建议。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;stocks&quot;, &quot;investing&quot;, &quot;tax&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">6 stocks that look attractive because they are beaten down by tax-loss selling</a></div>
+      <div class="item-title-zh">6只因年底节税抛售而被低估的股票</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stocks · investing · tax · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">January presents opportunities for investors to purchase high-quality stocks that were sold off in December for tax-loss harvesting. Analysts identify six names that currently look attractive.</p>
+      <p class="summary-zh">一月是投资者买入因税务抛售而被低估优质股的好时机。分析师筛选出了六只目前极具吸引力的个股。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;savings&quot;, &quot;401k&quot;, &quot;finance&quot;, &quot;planning&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?</a></div>
+      <div class="item-title-zh">退休人员担心401(k)耗尽，为什么我们却把薪水当成无限的？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">savings · 401k · finance · planning</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This piece discusses the psychological disconnect between how retirees manage their savings and how workers view their current income. It encourages more prudent financial planning among the youth.</p>
+      <p class="summary-zh">文章探讨了退休人员管理储蓄的方式与上班族看待收入心态之间的差异。它鼓励年轻人进行更审慎的财务规划。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="SCI" data-tags="[&quot;health&quot;, &quot;science&quot;, &quot;nutrition&quot;, &quot;fitness&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The surprising truth about how much protein you really need</a></div>
+      <div class="item-title-zh">关于你需要多少蛋白质的惊人真相</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">health · science · nutrition · fitness</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Scientific research suggests that while adequate protein is essential for preventing muscle loss, excessive intake offers diminishing returns. Balancing intake is key for long-term health as we age.</p>
+      <p class="summary-zh">科学研究指出，适量蛋白质对预防肌肉流失至关重要，但过量摄入益处有限。随年龄增长，平衡蛋白质摄入是健康的关键。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="SCI" data-tags="[&quot;neuroscience&quot;, &quot;ai&quot;, &quot;jobs&quot;, &quot;technology&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Job titles of the future: Neural implant trainer</a></div>
+      <div class="item-title-zh">未来的工作头衔：神经植入训练师</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">neuroscience · ai · jobs · technology</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">As neural implant technology advances, a new profession has emerged: the neural implant trainer. These specialists help patients adapt to brain-computer interfaces to restore lost functions like speech.</p>
+      <p class="summary-zh">随着神经植入技术的进步，一种新职业应运而生：神经植入训练师。这些专家帮助患者适应脑机接口，以恢复语音等功能。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="SCI" data-tags="[&quot;climate&quot;, &quot;environment&quot;, &quot;energy&quot;, &quot;2026&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Here are the climate highs and lows of 2026</a></div>
+      <div class="item-title-zh">2026年的气候高点与低谷</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">climate · environment · energy · 2026</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">2026 was a year of extreme climate fluctuations, featuring both record-breaking renewable energy adoption and significant environmental setbacks. The report outlines the complex landscape of global climate action.</p>
+      <p class="summary-zh">2026年是气候剧烈波动的一年，既有可再生能源的破纪录普及，也有严重的环境挫折。报告概述了全球气候行动的复杂局面。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;mit&quot;, &quot;technology&quot;, &quot;innovation&quot;, &quot;2027&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Roundtables: Unveiling the 10 Breakthrough Technologies of 2027</a></div>
+      <div class="item-title-zh">圆桌会议：揭秘2027年十大突破性技术</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">mit · technology · innovation · 2027</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MIT Technology Review editors discuss the top ten breakthrough technologies poised to change the world in 2027. The list focuses on innovations with the potential for the greatest societal impact.</p>
+      <p class="summary-zh">麻省理工科技评论的编辑们讨论了2027年最具影响力的十大突破性技术。该榜单侧重于具备巨大社会影响潜力的创新成果。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;books&quot;, &quot;science&quot;, &quot;reading&quot;, &quot;education&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605971-the-best-new-popular-science-books-of-january-2027/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best new popular-science books of January 2027</a></div>
+      <div class="item-title-zh">2027年1月最佳科普书推荐</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">books · science · reading · education</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A curated list of the best new popular-science books released in January 2027. The selection includes works from prominent authors like Geoffrey Hinton.</p>
+      <p class="summary-zh">推荐了2027年1月出版的最佳科普书籍。榜单涵盖了杰弗里·辛顿等知名作者的作品。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="WORLD" data-tags="[&quot;gucci&quot;, &quot;kering&quot;, &quot;business&quot;, &quot;luxury&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Gucci owner shares fall after its boss said they &#x27;milk&#x27; big spenders &#x27;like cows&#x27;</a></div>
+      <div class="item-title-zh">Gucci母公司股价下跌，CEO被指将高消费客户称为“奶牛”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gucci · kering · business · luxury</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Shares of Kering fell after reports emerged that its leadership compared top-tier customers to &#x27;cows&#x27; being milked. The company later clarified that these comments did not represent the true spirit of their internal discussions.</p>
+      <p class="summary-zh">在有报道称开云集团高层将高端客户比作“奶牛”后，公司股价应声下跌。开云集团随后澄清称，这些言论并不代表其讨论的核心与本质。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="WORLD" data-tags="[&quot;finance&quot;, &quot;socialsecurity&quot;, &quot;retirement&quot;, &quot;advice&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">The year’s most popular Moneyist letter came from a Walmart worker in his 70s</a></div>
+      <div class="item-title-zh">年度最热门Moneyist信件来自一位70多岁的沃尔玛员工</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · socialsecurity · retirement · advice</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A letter from a Walmart worker in his 70s topped the list of most popular financial advice columns this year. Other popular topics included the future of Social Security and marital financial disputes.</p>
+      <p class="summary-zh">一位70多岁的沃尔玛员工写的来信成为今年最受欢迎的理财专栏。其他热门议题还包括社会保障的未来及婚姻中的财务纠纷。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="WORLD" data-tags="[&quot;family&quot;, &quot;dispute&quot;, &quot;law&quot;, &quot;life&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?</a></div>
+      <div class="item-title-zh">哥哥接纳了父亲，现在却要把姐姐们赶出家门，我该怎么办？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">family · dispute · law · life</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A family dispute has emerged after a brother who took in their father moved to evict his sisters from the family home. The situation highlights the complexities of familial obligations and inheritance.</p>
+      <p class="summary-zh">一名男子在接纳父亲后，试图将姐姐们赶出祖屋，引发了家庭纠纷。该事件突显了家庭责任与遗产问题的复杂性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="WORLD" data-tags="[&quot;russia&quot;, &quot;ukraine&quot;, &quot;war&quot;, &quot;conflict&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</a></div>
+      <div class="item-title-zh">俄罗斯与乌克兰在新年停火前发动致命袭击</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">russia · ukraine · war · conflict</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Military strikes occurred between Russia and Ukraine just before a planned ceasefire for the New Year. The incident coincided with a scheduled prisoner exchange, complicating diplomatic efforts.</p>
+      <p class="summary-zh">俄罗斯与乌克兰在新年停火协议前夕爆发了致命袭击。此次冲突发生时正值预定的囚犯交换期，令外交努力复杂化。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;usa&quot;, &quot;cuba&quot;, &quot;diplomacy&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</a></div>
+      <div class="item-title-zh">特朗普称袭击后美国与古巴“每日对话”</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">usa · cuba · diplomacy · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The US and Cuba are engaging in daily diplomatic discussions following recent military strikes. International criticism, including comments from the UN, continues to mount regarding the incident.</p>
+      <p class="summary-zh">在近期军事打击后，美国与古巴保持着每日外交对话。包括联合国在内的国际社会对此次事件的批评声持续高涨。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;review&quot;, &quot;media&quot;, &quot;culture&quot;, &quot;2026&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/121770" target="_blank" rel="noopener" onclick="event.stopPropagation()">看什么·特别篇 | 为你的 2026 年度最佳颁个奖</a></div>
+      <div class="item-title-zh">看什么·特别篇 | 为你的2026年度最佳颁个奖</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 7h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">review · media · culture · 2026</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This special feature encourages readers to reflect on and celebrate their favorite media and works from 2026. Users are invited to nominate and honor the items that left a lasting impression.</p>
+      <p class="summary-zh">本专题鼓励读者回顾并评选出自己心中的2026年度最佳作品。用户受邀提名并嘉奖那些令自己难以忘怀的内容。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;cuba&quot;, &quot;usa&quot;, &quot;politics&quot;, &quot;war&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Cubans tell of anxiety and fears over what could follow US strikes</a></div>
+      <div class="item-title-zh">古巴人谈论对美国袭击后局势的焦虑与恐惧</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 17h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cuba · usa · politics · war</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Cuban citizens express uncertainty and fear regarding the future following the recent US strikes on a shipyard. The atmosphere in Havana remains tense as people watch for further developments.</p>
+      <p class="summary-zh">在美军对造船厂发动袭击后，古巴民众表达了对未来局势的不安与恐惧。哈瓦那气氛紧张，人们正关注事态的进一步发展。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-29.html">2026-12-29</a>
+<a class="archive-date" href="/archive/2026-12-28.html">2026-12-28</a>
+<a class="archive-date" href="/archive/2026-12-27.html">2026-12-27</a>
+<a class="archive-date" href="/archive/2026-12-26.html">2026-12-26</a>
+<a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">28 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">14:51 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-29.html">2026-12-29</a>
+<a class="archive-date" href="/archive/2026-12-28.html">2026-12-28</a>
+<a class="archive-date" href="/archive/2026-12-27.html">2026-12-27</a>
+<a class="archive-date" href="/archive/2026-12-26.html">2026-12-26</a>
+<a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+<a class="archive-date" href="/archive/2026-12-16.html">2026-12-16</a>
+<a class="archive-date" href="/archive/2026-12-15.html">2026-12-15</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2026-12-30';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
