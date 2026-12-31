@@ -6,7 +6,239 @@
 <atom:link href="https://news.wuwuwu.cc/feed.xml" rel="self" type="application/rss+xml"/>
 <description>每日中英双语科技与世界新闻摘要 · summarized by Gemini</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:51:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:00:20 +0000</lastBuildDate>
+<item>
+<title>Linux Wayland 本地语音输入工具 voice-type</title>
+<link>https://www.v2ex.com/t/1269172#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1269172#reply0</guid>
+<pubDate>Thu, 31 Dec 2026 14:57:35 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[Linux] 做了一个 Linux Wayland 本地中英混输语音输入工具 voice-type</strong></p><p>The author developed a local voice-to-text input tool for Linux Wayland to address the lack of native voice typing options. It functions by pasting transcribed text into input fields and supports running models on local CPU or GPU hardware.</p><p>作者为 Linux Wayland 开发了一款本地语音输入工具，通过粘贴方式实现语音转文字。该工具支持在本地 CPU 或 GPU 上运行模型，解决了系统缺乏原生语音输入的问题。</p><p>Tags: linux · wayland · ai · input</p>]]></description>
+</item>
+<item>
+<title>长程 Agent 的性能设计与运行时瓶颈排查</title>
+<link>https://www.v2ex.com/t/1269171#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1269171#reply0</guid>
+<pubDate>Thu, 31 Dec 2026 14:56:06 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>[分享创造] 长程 Agent 的性能设计：我们在 Agent Foundation (a13n) 上排查的 6 个运行时瓶颈</strong></p><p>The maintainer of the Agent Foundation (a13n) project shares performance optimization insights for long-running agents. They highlight solutions such as content pagination and efficient page file management to solve reading and latency bottlenecks.</p><p>Agent Foundation 项目维护者分享了长程 Agent 的性能优化经验，重点介绍了通过内容分页和页面文件管理来解决读取延迟瓶颈的方案。</p><p>Tags: agent · performance · optimization · backend</p>]]></description>
+</item>
+<item>
+<title>俄乌双方在新年停火期间交换数百名战俘</title>
+<link>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Thu, 31 Dec 2026 14:55:56 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</strong></p><p>Russia and Ukraine exchanged hundreds of prisoners during a 48-hour truce. Tragically, a teenager was killed by a Russian drone in Kharkiv on the first day of the ceasefire.</p><p>俄乌双方在 48 小时停火期内交换了数百名战俘。停火首日，哈尔科夫一名少年不幸遭俄军无人机袭击身亡。</p><p>Tags: russia · ukraine · war · ceasefire</p>]]></description>
+</item>
+<item>
+<title>FOMC 会议纪要揭示 2027 年 AI 经济投资方向</title>
+<link>https://seekingalpha.com/article/4981315-fomc-minutes-reveal-much-about-where-one-should-invest-in-the-2027-ai-economy?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4981315-fomc-minutes-reveal-much-about-where-one-should-invest-in-the-2027-ai-economy?source=feed_all_articles</guid>
+<pubDate>Thu, 31 Dec 2026 14:50:41 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>FOMC Minutes Reveal Much About Where One Should Invest In The 2027 AI Economy</strong></p><p>The latest FOMC minutes provide critical insights into the economic climate for 2027. Investors can derive specific guidance on capital allocation within the evolving artificial intelligence sector.</p><p>最新的 FOMC 会议纪要为 2027 年的经济环境提供了关键见解。投资者可从中获取人工智能领域资本配置的具体方向。</p><p>Tags: fomc · ai · investment · economy</p>]]></description>
+</item>
+<item>
+<title>Reformation：增长是真实的，利润取决于关税影响</title>
+<link>https://seekingalpha.com/article/4981314-reformation-the-growth-is-real-the-margin-story-is-a-tariff-round-trip?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4981314-reformation-the-growth-is-real-the-margin-story-is-a-tariff-round-trip?source=feed_all_articles</guid>
+<pubDate>Thu, 31 Dec 2026 14:49:32 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Reformation: The Growth Is Real, The Margin Story Is A Tariff Round Trip</strong></p><p>Reformation demonstrates strong growth, but its profit margins remain tied to global trade policies. Investors must weigh the company&#x27;s expansion against the potential impact of fluctuating tariffs.</p><p>Reformation 表现出强劲的增长势头，但其利润率仍受国际贸易政策的影响。投资者需权衡业务扩张与潜在关税波动带来的风险。</p><p>Tags: reformation · finance · tariffs · growth</p>]]></description>
+</item>
+<item>
+<title>2026 年热门理财专栏回顾：房产与职场难题</title>
+<link>https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories</guid>
+<pubDate>Thu, 31 Dec 2026 14:46:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.</strong></p><p>MarketWatch reviews its most popular personal-finance columns from 2026. Key topics included navigating high housing costs and managing difficult workplace dynamics.</p><p>MarketWatch 回顾了 2026 年最受欢迎的个人理财文章。主要话题包括应对高昂的住房成本以及处理职场人际关系问题。</p><p>Tags: finance · housing · workplace · review</p>]]></description>
+</item>
+<item>
+<title>分享创造：将广告效果融入割草游戏的尝试</title>
+<link>https://www.v2ex.com/t/1269169#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1269169#reply0</guid>
+<pubDate>Thu, 31 Dec 2026 14:43:31 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 搞了个割草游戏，把广告效果做到游戏里</strong></p><p>An indie developer released a new mower-style game that integrates advertising mechanics directly into the gameplay. The creator invites players to experience this experimental approach.</p><p>一位独立开发者发布了一款割草游戏，将广告效果巧妙地融入了核心玩法中。开发者欢迎玩家尝试并提供反馈。</p><p>Tags: indiedev · gaming · advertising · creative</p>]]></description>
+</item>
+<item>
+<title>如何评估个人财富水平？2027 年理财指南</title>
+<link>https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories</link>
+<guid isPermaLink="true">https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories</guid>
+<pubDate>Thu, 31 Dec 2026 14:43:00 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.</strong></p><p>MarketWatch explores essential personal finance questions for 2027, with a focus on wealth comparison. A significant portion of popular reader interest remained centered on real estate ownership.</p><p>MarketWatch 探讨了 2027 年关键的个人理财话题，重点关注财富水平评估。房产持有依然是读者最关心的领域之一。</p><p>Tags: wealth · finance · realestate · planning</p>]]></description>
+</item>
+<item>
+<title>RAM 与 DRAM：内存存储行业被低估</title>
+<link>https://seekingalpha.com/article/4981313-ram-and-dram-memory-and-storage-sectors-are-fully-discounted-for-a-bust-that-may-not-occur?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4981313-ram-and-dram-memory-and-storage-sectors-are-fully-discounted-for-a-bust-that-may-not-occur?source=feed_all_articles</guid>
+<pubDate>Thu, 31 Dec 2026 14:42:53 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>RAM &amp; DRAM: Memory &amp; Storage Sectors Are Fully Discounted For A Bust That May Not Occur</strong></p><p>The memory and storage sectors are currently discounted due to fears of an industry bust. However, market conditions suggest that this predicted downturn may not manifest as expected.</p><p>由于对行业衰退的担忧，内存与存储板块目前处于折价状态。然而市场状况表明，预期的低迷可能并不会如期发生。</p><p>Tags: ram · dram · semiconductor · market</p>]]></description>
+</item>
+<item>
+<title>自研 Web 3D 世界 Tellawynn 正式上线</title>
+<link>https://www.v2ex.com/t/1269168#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1269168#reply0</guid>
+<pubDate>Thu, 31 Dec 2026 14:42:24 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 赶在 2026 最后一天把自研的 Web 3D 世界 Tellawynn 上线了，欢迎来 5084 米雪山上放盏跨年天灯</strong></p><p>Tellawynn, a browser-based 3D world built with Three.js, launched just in time for New Year. It features procedurally generated landscapes and interactive spaces without requiring user registration.</p><p>基于 Three.js 开发的网页 3D 世界 Tellawynn 已在跨年之际正式上线。该平台无需注册即可进入，提供包含随机地形的沉浸式交互体验。</p><p>Tags: web3d · threejs · virtualworld · browser</p>]]></description>
+</item>
+<item>
+<title>纽约梅隆银行：财报季关注 AI 潜力</title>
+<link>https://seekingalpha.com/article/4981312-bank-of-new-york-mellon-ai-in-focus-during-bank-earnings-season-shares-are-cheap?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4981312-bank-of-new-york-mellon-ai-in-focus-during-bank-earnings-season-shares-are-cheap?source=feed_all_articles</guid>
+<pubDate>Thu, 31 Dec 2026 14:40:30 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>Bank of New York Mellon: AI In Focus During Bank Earnings Season, Shares Are Cheap</strong></p><p>As bank earnings season begins, BNY Mellon highlights the significant role of AI in driving financial performance. The company&#x27;s shares are currently considered undervalued by some analysts.</p><p>随着银行财报季开启，纽约梅隆银行强调了 AI 在推动金融业绩方面的作用。目前部分分析师认为该行股价处于低估状态。</p><p>Tags: banking · ai · earnings · stocks</p>]]></description>
+</item>
+<item>
+<title>AI 可能已部分破解数学界的“大统一理论”</title>
+<link>https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Thu, 31 Dec 2026 14:39:29 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>‘Grand unified theory’ of maths may have been partly solved by AI</strong></p><p>An anonymous GitHub post claims that AI has helped prove a central component of the Langlands programme. If verified, this would mark a massive breakthrough in bridging disparate mathematical fields.</p><p>GitHub 上的一篇匿名文章称，AI 协助证明了朗兰兹纲领的核心部分。若经证实，这将是架起不同数学领域桥梁的重大突破。</p><p>Tags: ai · mathematics · research · langlands</p>]]></description>
+</item>
+<item>
+<title>2027 年我首选的三只科技股</title>
+<link>https://seekingalpha.com/article/4981311-my-top-three-tech-stocks-for-2027?source=feed_all_articles</link>
+<guid isPermaLink="true">https://seekingalpha.com/article/4981311-my-top-three-tech-stocks-for-2027?source=feed_all_articles</guid>
+<pubDate>Thu, 31 Dec 2026 14:37:11 +0000</pubDate>
+<category>FINA</category>
+<description><![CDATA[<p><strong>My Top Three Tech Stocks For 2027</strong></p><p>This article analyzes the top three tech stock picks for 2027. It focuses on companies poised for significant growth based on current market trends and innovation trajectories.</p><p>本文分析了 2027 年最值得关注的三只科技股。重点考察了基于当前市场趋势和创新路径具有巨大增长潜力的公司。</p><p>Tags: stocks · tech · investment · 2027</p>]]></description>
+</item>
+<item>
+<title>旧机改造后续：刷入 Linux 并制作 AI 助手</title>
+<link>https://www.v2ex.com/t/1269167#reply0</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1269167#reply0</guid>
+<pubDate>Thu, 31 Dec 2026 14:30:42 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>[分享创造] 来交作业了，之前咨询 v 友们关于买二手机的事情的后续</strong></p><p>A follow-up to previous advice on purchasing second-hand phones details the author&#x27;s experience. They successfully purchased a OnePlus 9 Pro, installed Linux, and built a custom AI assistant.</p><p>作者分享了购买二手手机后的改造经历。他购入一加 9 Pro 后成功刷入 Linux 系统，并自制了一个 AI 助手。</p><p>Tags: linux · ai · hardware · diy</p>]]></description>
+</item>
+<item>
+<title>一个包含 9502 种编程语言的自复制循环</title>
+<link>https://ghuntley.com/quine/</link>
+<guid isPermaLink="true">https://ghuntley.com/quine/</guid>
+<pubDate>Thu, 31 Dec 2026 13:55:13 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>9,502 programming languages in one self-reproducing loop</strong></p><p>A fascinating project demonstrates a self-reproducing loop capable of traversing 9,502 different programming languages. The community discusses the technical complexity and implementation details.</p><p>一个极具趣味的项目展示了一个能够穿梭于 9502 种编程语言的自复制循环。社区成员讨论了其技术复杂性与实现细节。</p><p>Tags: programming · code · loop · languages</p>]]></description>
+</item>
+<item>
+<title>克什米尔雪崩致至少 31 人死亡</title>
+<link>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Thu, 31 Dec 2026 13:29:33 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>At least 31 dead and dozens missing after avalanche buries Kashmir village</strong></p><p>A massive avalanche struck a remote valley in Kashmir, resulting in at least 31 deaths. Search and rescue operations continue as dozens remain missing.</p><p>克什米尔一处偏远山谷发生大规模雪崩，造成至少 31 人死亡。搜救工作仍在紧张进行，仍有数十人失踪。</p><p>Tags: kashmir · avalanche · disaster · news</p>]]></description>
+</item>
+<item>
+<title>2026 年度艺术回顾：数据中心风波与 AI 冲击</title>
+<link>https://www.theverge.com/tech/1063368/art-2026-best</link>
+<guid isPermaLink="true">https://www.theverge.com/tech/1063368/art-2026-best</guid>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>2026: a year in art on The Verge</strong></p><p>The Verge reviews a turbulent 2026 marked by controversies over AI data centers and cultural shifts. It highlights the pervasive influence of new technology on everyday artistic expression.</p><p>The Verge 回顾了动荡的 2026 年，重点关注 AI 数据中心争议与文化变迁。文章探讨了新技术对日常艺术表现的深远影响。</p><p>Tags: art · ai · culture · 2026</p>]]></description>
+</item>
+<item>
+<title>伊朗发出警告，美国考虑重大打击行动</title>
+<link>https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Thu, 31 Dec 2026 12:33:17 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes</strong></p><p>Tensions escalate as Iran signals military readiness following reports that the US is discussing major combat operations. Oil prices reacted sharply to the uncertainty.</p><p>在有报道称美国讨论重大作战行动后，伊朗发出军事准备警告。市场对紧张局势做出反应，油价随即大幅上涨。</p><p>Tags: iran · usa · war · oil</p>]]></description>
+</item>
+<item>
+<title>AI 提示词性能调优讨论</title>
+<link>https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+<guid isPermaLink="true">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+<pubDate>Thu, 31 Dec 2026 12:15:39 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>Performance Prompts</strong></p><p>Hacker News community discusses the nuances of optimizing performance prompts for AI models. Experts share best practices for achieving consistent and efficient results.</p><p>Hacker News 社区讨论了 AI 提示词性能优化的细节。专家分享了获得稳健且高效输出的最佳实践。</p><p>Tags: ai · prompt · optimization · llm</p>]]></description>
+</item>
+<item>
+<title>2026 年最重大的电力博弈</title>
+<link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+<guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>2026’s biggest power play</strong></p><p>Meta&#x27;s massive new AI data center in Louisiana sparked conflict over energy resources. The project’s power demand forced local utilities to plan for new fossil fuel plants, highlighting the environmental cost of AI.</p><p>Meta 在路易斯安那州建设的新型 AI 数据中心引发了电力资源冲突。其巨大的能耗迫使当地电力公司规划新建化石能源电厂，凸显了 AI 的环境成本。</p><p>Tags: ai · energy · data · environment</p>]]></description>
+</item>
+<item>
+<title>梅赛德斯-AMG GT 55：电动车的动力与声浪</title>
+<link>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</link>
+<guid isPermaLink="true">https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>TECH</category>
+<description><![CDATA[<p><strong>Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas</strong></p><p>The 2027 Mercedes-AMG GT 55 delivers the visceral experience of a V8 engine while being fully electric. It showcases advancements in automotive sound simulation and performance tuning.</p><p>2027 款梅赛德斯-AMG GT 55 作为纯电车型，却能提供 V8 引擎般的感官体验。该车展示了模拟声浪与性能调校技术的突破。</p><p>Tags: mercedes · electric · car · performance</p>]]></description>
+</item>
+<item>
+<title>哥本哈根：引领清洁航运之路</title>
+<link>https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/</link>
+<guid isPermaLink="true">https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/</guid>
+<pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>How Copenhagen charts a path forward for clean shipping</strong></p><p>Denmark is working to decarbonize its massive shipping industry to align with climate goals. Innovative solutions like electric ferries serve as models for cleaner maritime transport.</p><p>丹麦正致力于减少其庞大航运业的碳排放以实现气候目标。电动渡轮等创新解决方案为清洁海运提供了示范。</p><p>Tags: shipping · climate · denmark · sustainability</p>]]></description>
+</item>
+<item>
+<title>2027 年 1 月科幻新书推荐</title>
+<link>https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>The best new science-fiction books of January 2027</strong></p><p>A curated list of must-read science fiction books for January 2027. Highlights include a notable entry into the genre by author Chuck Palahniuk.</p><p>推荐了 2027 年 1 月必读的科幻书籍清单。其中包括 Chuck Palahniuk 进军该领域的新作，不容错过。</p><p>Tags: books · scifi · reading · literature</p>]]></description>
+</item>
+<item>
+<title>Claude 模型数据验证分析</title>
+<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+<guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+<pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
+<category>AI</category>
+<description><![CDATA[<p><strong>Claude Sift Beacon Evidence</strong></p><p>Hacker News community engages in a technical discussion regarding Claude model data evidence. Users examine the verification process and accuracy of AI-generated insights.</p><p>Hacker News 社区针对 Claude 模型的数据证据展开技术讨论。用户们分析了 AI 生成洞察的验证流程及其准确性。</p><p>Tags: ai · claude · llm · analysis</p>]]></description>
+</item>
+<item>
+<title>古巴人谈美国空袭：希望生活改善但质疑打击作用</title>
+<link>https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Thu, 31 Dec 2026 08:35:33 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help</strong></p><p>Following US airstrikes, citizens in Havana express deep concerns about their future. While they desire improved living conditions, many question whether foreign military action is the solution.</p><p>美国空袭后，哈瓦那民众对未来深感忧虑。尽管他们渴望生活改善，但许多人质疑外国军事行动是否能解决问题。</p><p>Tags: cuba · usa · strikes · politics</p>]]></description>
+</item>
+<item>
+<title>猪器官移植临床试验加速</title>
+<link>https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+<guid isPermaLink="true">https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>Pig-organ transplants are gaining momentum like never before</strong></p><p>Three clinical trials involving pig kidney transplants are set to accelerate in 2027. Medical researchers believe these procedures are nearing the threshold of becoming routine medical practice.</p><p>2027 年，三项猪肾移植临床试验将进入加速阶段。医学研究人员认为，该类手术正趋于常规化，前景广阔。</p><p>Tags: medical · transplant · biotech · science</p>]]></description>
+</item>
+<item>
+<title>特朗普签署法案禁止中国汽车进入美国市场</title>
+<link>https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Thu, 31 Dec 2026 07:20:23 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>Trump signs legislation to ban Chinese cars from US market</strong></p><p>The US has enacted legislation banning Chinese-made cars from the domestic market. Washington cites national security and the protection of local jobs as primary motivations.</p><p>美国颁布法案，禁止中国制造的汽车进入美国市场。华盛顿称此举旨在维护国家安全并保护国内就业岗位。</p><p>Tags: politics · trade · automotive · usa</p>]]></description>
+</item>
+<item>
+<title>城市漫游指南：神户的山海散步</title>
+<link>https://sspai.com/post/121822</link>
+<guid isPermaLink="true">https://sspai.com/post/121822</guid>
+<pubDate>Thu, 31 Dec 2026 03:04:55 +0000</pubDate>
+<category>WORLD</category>
+<description><![CDATA[<p><strong>城市漫游指南：在神户、在山与海之间散步</strong></p><p>A guide to walking through Kobe, Japan, exploring the city&#x27;s unique geography nestled between mountains and the sea. The article highlights the charm of Japanese urban planning.</p><p>一份神户漫游指南，带你领略这座介于山海之间的城市魅力。文章展现了日本城市规划中独特的空间感。</p><p>Tags: travel · kobe · urban · guide</p>]]></description>
+</item>
+<item>
+<title>EPA 决定暂时保留在线档案库</title>
+<link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
+<guid isPermaLink="true">https://www.theverge.com/policy/1063798/epa-web-archive-delay</guid>
+<pubDate>Wed, 30 Dec 2026 22:59:07 +0000</pubDate>
+<category>SCI</category>
+<description><![CDATA[<p><strong>The EPA won’t pull the plug on its online archive just yet</strong></p><p>The EPA reversed its initial plan to shut down its searchable web archive by year-end. Scientists and environmental groups successfully lobbied for the preservation of these historical records.</p><p>美国环保署撤回了年底关闭在线档案库的计划。科学界和环保团体成功游说保留了这些重要的历史记录。</p><p>Tags: epa · archives · science · environment</p>]]></description>
+</item>
 <item>
 <title>AI视频制作大量招聘，纯线上办公</title>
 <link>https://www.v2ex.com/t/1268887#reply0</link>
@@ -1329,278 +1561,6 @@ AI 短剧制作 8-22k</strong></p><p>Multiple AI video content generation roles 
 <pubDate>Thu, 24 Dec 2026 15:30:00 +0000</pubDate>
 <category>SCI</category>
 <description><![CDATA[<p><strong>Aqara’s feature-rich smart thermostat is 25 percent off for today only</strong></p><p>Scientists have identified the specific neurons in the nipple that sense suckling and trigger lactation. This discovery may lead to better support for individuals facing difficulties with breastfeeding.</p><p>科学家发现了乳头中感知吮吸并触发母乳分泌的具体神经元。这一发现可能为解决哺乳困难提供更好的支持。</p><p>Tags: science · biology · health</p>]]></description>
-</item>
-<item>
-<title>程序员：有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？</title>
-<link>https://www.v2ex.com/t/1267393#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1267393#reply0</guid>
-<pubDate>Thu, 24 Dec 2026 14:32:08 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[程序员] 有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？</strong></p><p>A programmer is considering leaving their job due to the rising threat of AI layoffs. They are seeking advice from those who have achieved stable monthly earnings of over 10k through indie development.</p><p>一名程序员因担忧AI导致裁员，萌生了离开职场的想法。他正在向同行咨询如何通过独立开发实现稳定月入过万。</p><p>Tags: 程序员 · 独立开发 · 职业规划</p>]]></description>
-</item>
-<item>
-<title>Universal Logistics Holdings可能会继续处于卡车运输周期，但融资使其具有风险</title>
-<link>https://seekingalpha.com/article/4980166-universal-logistics-holdings-will-probably-continue-riding-the-trucking-cycle-but-financing-makes-it-risky?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4980166-universal-logistics-holdings-will-probably-continue-riding-the-trucking-cycle-but-financing-makes-it-risky?source=feed_all_articles</guid>
-<pubDate>Thu, 24 Dec 2026 14:30:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Universal Logistics Holdings Will Probably Continue Riding The Trucking Cycle, But Financing Makes It Risky</strong></p><p>Universal Logistics Holdings is expected to continue navigating the trucking market cycle. However, its current financing structure poses significant risks to investors.</p><p>Universal Logistics Holdings预计将继续在卡车运输市场周期中运营。然而，其现有的融资结构给投资者带来了显著风险。</p><p>Tags: 运输业 · 股票 · 融资</p>]]></description>
-</item>
-<item>
-<title>标普500 2027年市场展望：科技股将再次领先</title>
-<link>https://seekingalpha.com/article/4980196-sp500-2027-market-outlook-tech-will-lead-the-way-again?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4980196-sp500-2027-market-outlook-tech-will-lead-the-way-again?source=feed_all_articles</guid>
-<pubDate>Thu, 24 Dec 2026 14:29:30 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>S&amp;P 500 2027 Market Outlook: Tech Will Lead The Way Again</strong></p><p>The 2027 outlook for the S&amp;P 500 predicts that the technology sector will regain its leadership position. Market analysts suggest continued growth in tech-driven innovation.</p><p>标普500指数2027年市场展望预测科技板块将再次引领市场。分析师认为科技驱动的创新将带动持续增长。</p><p>Tags: 标普500 · 科技股 · 市场分析</p>]]></description>
-</item>
-<item>
-<title>Vertiv：在不被烧伤的情况下为AI热潮提供动力</title>
-<link>https://seekingalpha.com/article/4980195-vertiv-powering-the-ai-boom-without-getting-burned?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4980195-vertiv-powering-the-ai-boom-without-getting-burned?source=feed_all_articles</guid>
-<pubDate>Thu, 24 Dec 2026 14:24:14 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Vertiv: Powering The AI Boom Without Getting Burned</strong></p><p>Vertiv is positioning itself to support the infrastructure needs of the AI boom. The company must balance rapid expansion with operational efficiency to avoid potential pitfalls.</p><p>Vertiv正致力于支撑AI热潮所需的基础设施建设。该公司需在快速扩张与运营效率之间取得平衡，以规避潜在风险。</p><p>Tags: vertiv · ai基础设施 · 投资</p>]]></description>
-</item>
-<item>
-<title>WAGN：在净资产价值实现两位数增长后重温帕伯莱的最高信念投资</title>
-<link>https://seekingalpha.com/article/4980193-wagn-revisiting-pabrais-highest-conviction-investments-after-a-double-digit-nav-gain?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4980193-wagn-revisiting-pabrais-highest-conviction-investments-after-a-double-digit-nav-gain?source=feed_all_articles</guid>
-<pubDate>Thu, 24 Dec 2026 14:22:54 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>WAGN: Revisiting Pabrai&#x27;s Highest-Conviction Investments After A Double-Digit NAV Gain</strong></p><p>Following a significant double-digit gain in net asset value, WAGN&#x27;s investment portfolio is under review. Investors are re-evaluating Pabrai’s core conviction stocks.</p><p>在净资产价值取得两位数大幅增长后，WAGN的投资组合备受关注。投资者正在重新评估帕伯莱的核心高信念股票。</p><p>Tags: wagn · 投资组合 · 帕伯莱</p>]]></description>
-</item>
-<item>
-<title>CAIE：将自动回调收益票据民主化的ETF</title>
-<link>https://seekingalpha.com/article/4980192-caie-etf-that-democratized-autocallable-yield-notes?source=feed_all_articles</link>
-<guid isPermaLink="true">https://seekingalpha.com/article/4980192-caie-etf-that-democratized-autocallable-yield-notes?source=feed_all_articles</guid>
-<pubDate>Thu, 24 Dec 2026 14:22:50 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>CAIE: ETF That Democratized Autocallable Yield Notes</strong></p><p>The CAIE ETF aims to make autocallable yield notes accessible to a broader range of investors. This move democratizes access to complex structured financial products.</p><p>CAIE ETF旨在让更广泛的投资者能够接触到自动回调收益票据。此举推动了复杂结构化金融产品的普惠化。</p><p>Tags: etf · 金融工具 · 理财</p>]]></description>
-</item>
-<item>
-<title>【分享创造】非常好用的 markdown 编辑器</title>
-<link>https://www.v2ex.com/t/1267392#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1267392#reply0</guid>
-<pubDate>Thu, 24 Dec 2026 14:17:43 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 非常好用的 markdown 编辑器</strong></p><p>MarkLite is an open-source local desktop editor designed for developers and writers. It offers a distraction-free environment with support for multiple formats and no cloud tracking.</p><p>MarkLite是一款面向开发者和写作者的开源本地桌面编辑器。它提供纯净的写作环境，支持多种格式，且不涉及任何云端追踪。</p><p>Tags: markdown · 开源 · 编辑器</p>]]></description>
-</item>
-<item>
-<title>【分享创造】一个非技术出身的人，用AI做了第二个出海工具站</title>
-<link>https://www.v2ex.com/t/1267391#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1267391#reply0</guid>
-<pubDate>Thu, 24 Dec 2026 14:16:52 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 一个非技术出身的人，用 AI 做了第二个出海工具站，分享一下近期的实践</strong></p><p>A non-technical entrepreneur successfully built a second global tool website using AI. They emphasize the strategy of finding user needs before developing the product.</p><p>一名非技术背景的创业者利用AI成功打造了第二个出海工具网站。他强调了先挖掘用户需求再进行产品开发的策略。</p><p>Tags: 出海 · ai应用 · 创业</p>]]></description>
-</item>
-<item>
-<title>【分享创造】做了个本地Swift代理PrefixLens，用来抓Claude/OpenAI Prompt Cache失效字节</title>
-<link>https://www.v2ex.com/t/1267389#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1267389#reply0</guid>
-<pubDate>Thu, 24 Dec 2026 14:06:28 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>[分享创造] 做了个本地 Swift 代理 PrefixLens，用来抓 Claude/OpenAI Prompt Cache 突然失效的具体字节位置（MIT CLI 开源）</strong></p><p>PrefixLens is a local Swift-based proxy tool for debugging Prompt Cache failures in Claude and OpenAI API calls. It highlights exact byte offsets where caching mechanisms fail.</p><p>PrefixLens是一款基于Swift的本地代理工具，用于调试Claude和OpenAI API中Prompt缓存失效的问题。它能精确标注缓存失效的字节位置。</p><p>Tags: swift · openai · claude</p>]]></description>
-</item>
-<item>
-<title>【WORLD】WORLD 0.90.4｜七岛地块汇总（12/24）</title>
-<link>https://www.v2ex.com/t/1267387#reply0</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1267387#reply0</guid>
-<pubDate>Thu, 24 Dec 2026 13:51:49 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>[WORLD] WORLD 0.90.4｜七岛地块汇总（12/24）</strong></p><p>This report summarizes the land distribution and pricing across seven islands in the WORLD project as of December 24. Most plots remain unsold with varying price ranges.</p><p>本报告汇总了截至12月24日WORLD项目中七座岛屿的地块分布与价格情况。大多数地块尚未售出，价格区间分布广泛。</p><p>Tags: 虚拟地产 · 数据汇总 · world</p>]]></description>
-</item>
-<item>
-<title>Loyal Puli 1.5</title>
-<link>https://loyal.ai/puli1.5</link>
-<guid isPermaLink="true">https://loyal.ai/puli1.5</guid>
-<pubDate>Thu, 24 Dec 2026 13:33:24 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Loyal Puli 1.5</strong></p><p>Loyal Puli 1.5 has been released, bringing updates to its software functionality. Users and developers are discussing the latest changes in community forums.</p><p>Loyal Puli 1.5版本正式发布，带来了多项软件功能更新。用户和开发者正在社区论坛中讨论最新变动。</p><p>Tags: 软件更新 · 开发 · 技术</p>]]></description>
-</item>
-<item>
-<title>乌克兰及欧洲盟友呼吁将48小时停火协议延长至1月</title>
-<link>https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Thu, 24 Dec 2026 13:27:00 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Ukraine and European allies call for 48-hour truce to extend into January</strong></p><p>Ukraine, along with the UK and France, is pushing to extend the current ceasefire by at least two weeks. They are seeking diplomatic support to maintain the truce into January.</p><p>乌克兰及英国、法国等盟友正在推动将当前的停火协议延长至少两周。他们寻求外交支持，以确保停火能够持续至1月份。</p><p>Tags: 乌克兰 · 停火协议 · 外交</p>]]></description>
-</item>
-<item>
-<title>圣诞节前向家人借钱公平吗？</title>
-<link>https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories</guid>
-<pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>Is it fair to ask a family member for a loan right before Christmas?</strong></p><p>The article discusses the ethical and interpersonal complexities of asking family members for loans during the holidays. It highlights the importance of setting boundaries in financial relationships.</p><p>文章探讨了在假期期间向家人借钱所涉及的道德和人际关系复杂性。它强调了在财务关系中建立界限的重要性。</p><p>Tags: 借贷 · 家庭关系 · 理财</p>]]></description>
-</item>
-<item>
-<title>股市尚未见底，但我为何依然选择买入</title>
-<link>https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories</guid>
-<pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.</strong></p><p>Despite indicators suggesting further market downturns, the author explains their strategy for buying stocks during periods of high volatility. They argue that specific market signals justify the risk.</p><p>尽管有迹象表明股市将进一步下跌，作者解释了自己在高波动时期的买入策略。他们认为特定的市场信号证明了这种风险是合理的。</p><p>Tags: 股市 · 投资策略 · vix</p>]]></description>
-</item>
-<item>
-<title>我是不讨喜同事的秘密圣诞老人，我该送他那本25美元的《人性的弱点》吗？</title>
-<link>https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories</guid>
-<pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</strong></p><p>An office worker debates the appropriateness of giving a self-help book to an unpopular colleague as a Secret Santa gift. The dilemma touches on workplace etiquette and office social dynamics.</p><p>一名员工正在纠结是否要在秘密圣诞老人活动中向不受欢迎的同事赠送一本自助书籍。这个困境涉及职场礼仪与人际关系。</p><p>Tags: 职场 · 圣诞节 · 人际交往</p>]]></description>
-</item>
-<item>
-<title>Meta员工曾知晓AI答案可能导致流量流失</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
-<pubDate>Thu, 24 Dec 2026 13:08:03 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Meta employees knew AI answers might ‘drive traffic away from publishers’</strong></p><p>Internal documents reveal that Meta employees discussed how their AI models could divert traffic away from publishers. This information surfaced during a copyright lawsuit.</p><p>内部文件披露，Meta员工曾讨论其AI模型如何导致发布商流量流失。这一信息是在版权诉讼期间浮出水面的。</p><p>Tags: meta · 版权 · ai</p>]]></description>
-</item>
-<item>
-<title>山姆·奥特曼警告AI正变得比人类更聪明，并提议设立联邦监管措施</title>
-<link>https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories</guid>
-<pubDate>Thu, 24 Dec 2026 13:05:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails</strong></p><p>OpenAI CEO Sam Altman warns that AI intelligence is outpacing humans and proposes federal oversight. He suggests placing limits on the cognitive capabilities of future AI systems.</p><p>OpenAI首席执行官山姆·奥特曼警告称，AI的智慧正超越人类，并提议进行联邦监管。他建议限制未来AI系统的认知能力。</p><p>Tags: openai · 山姆·奥特曼 · ai监管</p>]]></description>
-</item>
-<item>
-<title>这里有25份可以在圣诞节前买到的贴心数字礼物</title>
-<link>https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026</link>
-<guid isPermaLink="true">https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026</guid>
-<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Here are 25 thoughtful digital gifts you can still pick up before Christmas</strong></p><p>As Christmas shipping deadlines approach, this guide suggests 25 digital gifts that can be purchased instantly. These alternatives avoid delivery delays and shipping fees.</p><p>随着圣诞节快递截止日期临近，本指南推荐了25份可以即时购买的数字礼物。这些替代方案避免了物流延误与运费成本。</p><p>Tags: 圣诞礼物 · 数字产品 · 生活方式</p>]]></description>
-</item>
-<item>
-<title>我们终于知道了触发母乳分泌的神经元</title>
-<link>https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>We finally know which neurons trigger the release of breast milk</strong></p><p>Scientists have identified specific nipple neurons that sense suckling and trigger lactation. This discovery may explain breastfeeding difficulties and guide future medical treatments.</p><p>科学家发现了感应吮吸并触发母乳分泌的特定乳头神经元。这一发现可能有助于解释母乳喂养困难的原因，并指导未来的医疗方案。</p><p>Tags: 神经科学 · 生物学 · 母乳喂养</p>]]></description>
-</item>
-<item>
-<title>英伟达如何从全球最有价值公司的宝座上跌落，一张图看懂</title>
-<link>https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories</link>
-<guid isPermaLink="true">https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories</guid>
-<pubDate>Thu, 24 Dec 2026 12:55:00 +0000</pubDate>
-<category>FINA</category>
-<description><![CDATA[<p><strong>How Nvidia tumbled from its perch as the world’s most valuable company — in one chart</strong></p><p>A visual analysis charts Nvidia&#x27;s stock performance over the past two years alongside major events. The report explains the factors that led to its shift in market valuation.</p><p>一份视觉分析图表追踪了英伟达过去两年的股票表现及关键事件。该报告解释了导致其市场估值变动的核心因素。</p><p>Tags: 英伟达 · 股票 · 数据分析</p>]]></description>
-</item>
-<item>
-<title>马斯克的SpaceX称限制乌克兰卫星速度是因无人机作战</title>
-<link>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Thu, 24 Dec 2026 12:52:12 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Musk&#x27;s SpaceX says it restricted satellite speeds in Ukraine over drone warfare</strong></p><p>SpaceX stated it limited satellite internet speeds in Ukraine to prevent the misuse of its technology in drone warfare. The move was a response to unauthorized activity.</p><p>SpaceX表示限制了乌克兰的卫星上网速度，以防止其技术在无人机作战中被滥用。此举是对未经授权活动的直接回应。</p><p>Tags: spacex · 马斯克 · 无人机</p>]]></description>
-</item>
-<item>
-<title>Meta被令停止在荷兰销售智能眼镜</title>
-<link>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands</link>
-<guid isPermaLink="true">https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands</guid>
-<pubDate>Thu, 24 Dec 2026 12:34:55 +0000</pubDate>
-<category>TECH</category>
-<description><![CDATA[<p><strong>Meta ordered to stop selling smart glasses in the Netherlands</strong></p><p>A Dutch court has ordered Meta to cease sales of its smart glasses in the Netherlands. The ruling cites failure to implement privacy safeguards required by GDPR.</p><p>荷兰法院已下令Meta停止在其国内销售智能眼镜。该裁决指出，Meta未能落实GDPR所要求的隐私保护措施。</p><p>Tags: meta · 隐私 · 智能眼镜</p>]]></description>
-</item>
-<item>
-<title>黄仁勋称英伟达现在将成为一家前沿AI模型公司</title>
-<link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-<guid isPermaLink="true">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
-<pubDate>Thu, 24 Dec 2026 11:33:09 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Jensen Huang says Nvidia will now be a frontier AI model company</strong></p><p>Jensen Huang announced that Nvidia is pivoting to become a developer of frontier AI models. This move signals an expansion from hardware manufacturing to software intelligence.</p><p>黄仁勋宣布英伟达将转型成为一家前沿AI模型公司。此举标志着其业务重心从硬件制造向软件智能的重大扩展。</p><p>Tags: 英伟达 · 黄仁勋 · ai模型</p>]]></description>
-</item>
-<item>
-<title>暴风雨般的平安夜及更多交通中断影响数百万美国人</title>
-<link>https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Thu, 24 Dec 2026 11:15:33 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>A stormy Christmas Eve and more travel disruption ahead for millions of Americans</strong></p><p>Severe weather on Christmas Eve is causing widespread travel disruptions across the US. Millions face flight cancellations and flood warnings, impacting holiday plans.</p><p>平安夜的恶劣天气正导致美国全国范围内的交通中断。数以百万计的民众面临航班取消和洪水预警，严重影响了假期出行。</p><p>Tags: 气象 · 圣诞假期 · 交通</p>]]></description>
-</item>
-<item>
-<title>AI正在给人们带来极端的“未来冲击”</title>
-<link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</guid>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>AI is giving people an extreme case of future shock</strong></p><p>The rapid advancement of AI is causing significant societal anxiety, often referred to as future shock. Professors and experts are observing how individuals cope with such swift technological shifts.</p><p>AI的迅猛发展正在引发被称为“未来冲击”的社会焦虑。教授与专家们正在观察人们如何应对如此快速的技术变迁。</p><p>Tags: 未来冲击 · ai社会影响 · 心理</p>]]></description>
-</item>
-<item>
-<title>30岁开始的养老计划，为了80岁还能独立拉屎</title>
-<link>https://sspai.com/post/121231</link>
-<guid isPermaLink="true">https://sspai.com/post/121231</guid>
-<pubDate>Thu, 24 Dec 2026 09:30:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>30 岁开始的养老计划，为了 80 岁还能独立拉屎</strong></p><p>A lighthearted but practical guide on personal health and financial planning starting at age 30. The goal is to ensure independence and quality of life in old age.</p><p>这是一篇关于从30岁起进行个人健康与财务规划的实用指南。其核心目标是确保在老年时依然能够拥有独立自主的生活质量。</p><p>Tags: 养老 · 健康管理 · 生活方式</p>]]></description>
-</item>
-<item>
-<title>我们很快就会知道禁止社交媒体是否能提升儿童的心理健康</title>
-<link>https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-<guid isPermaLink="true">https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>We’ll soon find out if banning social media boosts children’s mental health</strong></p><p>A 2027 clinical trial will provide the first randomized evidence on whether banning social media improves children&#x27;s mental health. The results are highly anticipated by researchers.</p><p>一项2027年的临床试验将提供首个随机证据，以验证禁止社交媒体是否能提升儿童心理健康。研究界对该结果充满期待。</p><p>Tags: 心理健康 · 社交媒体 · 青少年</p>]]></description>
-</item>
-<item>
-<title>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</title>
-<link>https://www.fermionresearch.com/research/neutrino-2/</link>
-<guid isPermaLink="true">https://www.fermionresearch.com/research/neutrino-2/</guid>
-<pubDate>Thu, 24 Dec 2026 06:01:58 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</strong></p><p>The release of Neutrino-2, a 26-billion parameter reasoning model, demonstrates significant optimization, running efficiently within 4.8 GB of memory.</p><p>Neutrino-2模型正式发布，该具有260亿参数的推理模型展示了出色的优化能力，仅需4.8GB内存即可运行。</p><p>Tags: 大模型 · 优化 · 推理</p>]]></description>
-</item>
-<item>
-<title>新加坡公交车司机在高速公路追逐后被警方击毙</title>
-<link>https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss</guid>
-<pubDate>Thu, 24 Dec 2026 04:06:39 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Singapore bus driver shot dead by police after dramatic expressway chase</strong></p><p>A dramatic expressway chase in Singapore involving a bus resulted in a fatal police shooting. Numerous vehicles were damaged, and multiple people sustained injuries.</p><p>新加坡发生了一起涉及公交车的惊险高速公路追逐事件，最终导致一名司机被警方击毙。多辆汽车受损，多人受轻伤。</p><p>Tags: 新加坡 · 社会新闻 · 警务</p>]]></description>
-</item>
-<item>
-<title>震惊瘫坐之余，我们如何思考AI“神迹”</title>
-<link>https://sspai.com/post/121024</link>
-<guid isPermaLink="true">https://sspai.com/post/121024</guid>
-<pubDate>Thu, 24 Dec 2026 03:08:02 +0000</pubDate>
-<category>AI</category>
-<description><![CDATA[<p><strong>震惊瘫坐之余，我们如何思考 AI「神迹」</strong></p><p>This piece explores how to maintain philosophical and emotional composure in the age of rapid AI progress. It encourages readers to find peace amid technological disruption.</p><p>本文探讨了在AI飞速发展的时代，我们应如何保持哲学与情感上的从容。它鼓励读者在技术颠覆中寻找内心的平静。</p><p>Tags: 哲学 · ai感悟 · 心理</p>]]></description>
-</item>
-<item>
-<title>农作物基喷气燃料的问题</title>
-<link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-<guid isPermaLink="true">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</guid>
-<pubDate>Wed, 23 Dec 2026 19:17:45 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>Open-source AI backers are organizing for a Washington fight</strong></p><p>While sustainable aviation fuels made from crops seem eco-friendly, they present hidden challenges. The article evaluates the environmental costs and scalability issues of relying on land-intensive biofuels.</p><p>尽管由农作物制成的可持续航空燃料看似环保，但它们存在隐性挑战。文章评估了依赖土地密集型生物燃料的环境成本与扩展性问题。</p><p>Tags: environment · aviation · energy</p>]]></description>
-</item>
-<item>
-<title>基于作物的喷气燃料的问题</title>
-<link>https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/</guid>
-<pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-<category>SCI</category>
-<description><![CDATA[<p><strong>The problem with crop-based jet fuel</strong></p><p>The article analyzes the environmental and practical challenges of producing sustainable aviation fuel from crops like corn and soybeans. It highlights the complexities of scaling these alternatives.</p><p>文章分析了利用玉米和大豆等作物生产可持续航空燃料所面临的环境与实践挑战。它强调了扩大这些替代燃料产能的复杂性。</p><p>Tags: 航空燃料 · 绿色能源 · 环境</p>]]></description>
-</item>
-<item>
-<title>查看我们对边境死亡调查背后的数据</title>
-<link>https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/</guid>
-<pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>See the data behind our investigation of deaths at the border</strong></p><p>MIT Tech Review releases the data from its investigation into border deaths near surveillance sites. The goal is to provide researchers and journalists with open access to the findings.</p><p>MIT科技评论公布了其关于边境监视区死亡事件调查的数据。此举旨在为研究人员和记者提供对调查结果的开放访问。</p><p>Tags: 边境 · 数据公开 · 新闻调查</p>]]></description>
-</item>
-<item>
-<title>联邦监控视频或许能揭示边境死亡的真相，但地方调查员却看不到</title>
-<link>https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/</link>
-<guid isPermaLink="true">https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/</guid>
-<pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-<category>WORLD</category>
-<description><![CDATA[<p><strong>Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.</strong></p><p>The investigation reveals a gap in access to federal surveillance footage regarding border-related deaths. Families and local authorities often lack the evidence needed for transparency.</p><p>调查揭示了获取边境死亡事件联邦监控录像的困难。受害者家属和地方当局往往缺乏实现透明度所需的关键证据。</p><p>Tags: 边境 · 监控 · 真相调查</p>]]></description>
 </item>
 </channel>
 </rss>
