@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Daily Brief</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='5' y='23' font-size='20' font-family='monospace' fill='%235fb3a1'>&#9658;</text></svg>">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Daily Brief RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Daily Brief JSON Feed" href="/feed.json">
+
+</head>
+<body>
+
+<div id="app">
+  <!-- Desktop window chrome -->
+  <div class="window-chrome">
+    <div class="chrome-dots">
+      <div class="chrome-dot chrome-dot-r"></div>
+      <div class="chrome-dot chrome-dot-y"></div>
+      <div class="chrome-dot chrome-dot-g"></div>
+    </div>
+    <span class="chrome-title">daily-brief &#8212; zsh</span>
+    <button class="theme-btn" id="theme-btn-d">light</button>
+  </div>
+
+  <!-- Mobile header -->
+  <div class="mobile-header">
+    <span class="mobile-title">daily-brief</span>
+    <button class="theme-btn" id="theme-btn-m">light</button>
+  </div>
+
+  <!-- Mobile category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="ALL">ALL</button>
+<button class="cat-tab" data-cat="AI">AI</button>
+<button class="cat-tab" data-cat="TECH">TECH</button>
+<button class="cat-tab" data-cat="FINA">FINA</button>
+<button class="cat-tab" data-cat="SCI">SCI</button>
+<button class="cat-tab" data-cat="WORLD">WORLD</button>
+
+  </div>
+
+  <!-- Three columns -->
+  <div class="columns">
+
+    <!-- LEFT: category filter -->
+    <aside class="col-left">
+      <div class="sidebar-hdr">filter</div>
+      <nav class="cat-nav">
+        <button class="cat-btn active" data-cat="ALL"><span>ALL</span><span class="cat-count">33</span></button>
+<button class="cat-btn" data-cat="AI"><span>AI</span><span class="cat-count">1</span></button>
+<button class="cat-btn" data-cat="TECH"><span>TECH</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="FINA"><span>FINA</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="SCI"><span>SCI</span><span class="cat-count">8</span></button>
+<button class="cat-btn" data-cat="WORLD"><span>WORLD</span><span class="cat-count">8</span></button>
+
+      </nav>
+    </aside>
+
+    <!-- MAIN: articles -->
+    <main class="col-main">
+      <div class="brief-hdr">
+        <div class="prompt-line">
+          <span class="c-accent">you@news</span><span class="c-dim"> ~ $ </span>brief --date 2027-01-01 --lang bilingual
+        </div>
+        <div class="brief-block">
+          <div class="brief-title">&#9658; DAILY BRIEF</div>
+          <div class="brief-meta">Fri Jan 01 2027 &middot; 33 stories &middot; summarized by gemini-3.1-flash-lite</div>
+        </div>
+      </div>
+      <div class="active-label" id="active-label"></div>
+      <div id="items-list">
+        
+<div class="item expanded" data-id="1" data-cat="AI" data-tags="[&quot;ai&quot;, &quot;china&quot;, &quot;agent&quot;, &quot;llm&quot;]">
+  <div class="item-row">
+    <span class="item-idx">01</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1269337#reply2" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享发现] 国产 Personal Agent 现在什么水平，祝大家新年快乐</a></div>
+      <div class="item-title-zh">国产 Personal Agent 现在什么水平？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">AI</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="1" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="1" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · china · agent · llm</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The article evaluates the current state of domestic Chinese AI personal agents like Ali&#x27;s Qianwen Go and Tencent&#x27;s Xiaoyuan. It compares them against international peers like ChatGPT Dots and Gemini Agent.</p>
+      <p class="summary-zh">本文探讨了阿里、腾讯等国产个人 AI 代理的现状。作者将其与国际主流产品进行了横向对比，评估其发展水平。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="2" data-cat="TECH" data-tags="[&quot;ai&quot;, &quot;chrome&quot;, &quot;agent&quot;, &quot;automation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">02</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1269341#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] Mearl 3.16：复用 Chrome 登录态给 AI Agent 调接口——兼容 OpenCLI / bb-browser，新增免开标签页 CSRF 注入与后台 Cookie 保活</a></div>
+      <div class="item-title-zh">Mearl 3.16：复用 Chrome 登录态给 AI Agent 调接口</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="2" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="2" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · chrome · agent · automation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Mearl 3.16 introduces seamless browser integration for AI agents to use existing login states without needing headless browsers. This update adds native OpenCLI compatibility and improved session maintenance for background tasks.</p>
+      <p class="summary-zh">Mearl 3.16 允许 AI Agent 直接复用 Chrome 登录态，无需开启无头浏览器。新版本增强了对 OpenCLI 的兼容性，并优化了后台任务的 Cookie 保活机制。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="3" data-cat="TECH" data-tags="[&quot;wechat&quot;, &quot;ai&quot;, &quot;chatgpt&quot;, &quot;automation&quot;]">
+  <div class="item-row">
+    <span class="item-idx">03</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1269340#reply0" target="_blank" rel="noopener" onclick="event.stopPropagation()">[分享创造] 新年第一天，我把 Dot 拉进了微信桥！</a></div>
+      <div class="item-title-zh">新年第一天，我把 Dot 拉进了微信桥！</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="3" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="3" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">wechat · ai · chatgpt · automation</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The developer has integrated the personal AI assistant &#x27;Dot&#x27; into their WeChat bridge project. This allows users to chat with Dot directly or collaborate with it alongside local AI tools in group chats.</p>
+      <p class="summary-zh">作者将 AI 助手 Dot 接入了微信桥项目，实现了在微信中与 Dot 的私聊及群聊协作。这一工具让用户无需切换平台即可调用云端 AI 能力。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="4" data-cat="TECH" data-tags="[&quot;api&quot;, &quot;llm&quot;, &quot;ai&quot;, &quot;openai&quot;]">
+  <div class="item-row">
+    <span class="item-idx">04</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1269338#reply1" target="_blank" rel="noopener" onclick="event.stopPropagation()">[推广] [推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3</a></div>
+      <div class="item-title-zh">自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="4" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="4" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">api · llm · ai · openai</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A new API gateway service offers competitive pricing for various frontier AI models including GPT-6.3 and Claude Opus. The service features automated fingerprint testing to ensure consistent model performance.</p>
+      <p class="summary-zh">一家提供 AI API 中转服务的平台上线，支持多种主流模型且定价透明。该平台通过自动检测机制保证模型性能，拒绝降智。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="5" data-cat="TECH" data-tags="[&quot;macbook&quot;, &quot;repair&quot;, &quot;hardware&quot;]">
+  <div class="item-row">
+    <span class="item-idx">05</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.v2ex.com/t/1269336#reply9" target="_blank" rel="noopener" onclick="event.stopPropagation()">[MacBook Pro] 昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？</a></div>
+      <div class="item-title-zh">MacBook Pro 进水维修经历与避坑指南</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">V2EX &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="5" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="5" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">macbook · repair · hardware</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A user shares their experience of repairing a water-damaged MacBook Pro after getting a high quote from an official store. The story details the risks and process of opting for third-party home repair services.</p>
+      <p class="summary-zh">用户分享了 MacBook Pro 进水后寻求官方与第三方维修的曲折经历。文章重点讨论了上门维修的安全隐患及价格差异。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="6" data-cat="TECH" data-tags="[&quot;law&quot;, &quot;ai&quot;, &quot;regulation&quot;, &quot;tech&quot;]">
+  <div class="item-row">
+    <span class="item-idx">06</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener" onclick="event.stopPropagation()">Meet the new tech laws of 2027</a></div>
+      <div class="item-title-zh">2027 年的新科技法规</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="6" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="6" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">law · ai · regulation · tech</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New laws in 2027 address AI transparency, social media algorithms for children, and digital mental health. These regulations mark a significant shift toward increased tech accountability in multiple states.</p>
+      <p class="summary-zh">2027 年多项科技新规生效，重点监管 AI 透明度、儿童社交网络算法及数字心理健康。这标志着对科技行业的监管力度进一步加强。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="7" data-cat="TECH" data-tags="[&quot;ces&quot;, &quot;tech&quot;, &quot;gadgets&quot;]">
+  <div class="item-row">
+    <span class="item-idx">07</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/tech/1063871/ces-2027-what-to-expect" target="_blank" rel="noopener" onclick="event.stopPropagation()">What to expect at CES 2027</a></div>
+      <div class="item-title-zh">CES 2027 有什么值得期待的？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">The Verge &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="7" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="7" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ces · tech · gadgets</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The annual CES tech show returns to Las Vegas next week. Attendees can expect a mix of cutting-edge innovation, unique gadgets, and an analysis of the industry&#x27;s latest failures and successes.</p>
+      <p class="summary-zh">CES 2027 将于下周在拉斯维加斯开幕。展会将展示最新的科技产品与创新演示，同时也将复盘行业的成败经验。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="8" data-cat="TECH" data-tags="[&quot;localhost&quot;, &quot;development&quot;, &quot;web&quot;]">
+  <div class="item-row">
+    <span class="item-idx">08</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" target="_blank" rel="noopener" onclick="event.stopPropagation()">localhost has automatic subdomains</a></div>
+      <div class="item-title-zh">localhost 具有自动子域名功能</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="8" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="8" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">localhost · development · web</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A technical discussion regarding the automatic resolution of subdomains on localhost. The thread explores how developers can optimize local environment configurations.</p>
+      <p class="summary-zh">关于 localhost 如何实现自动解析子域名的技术讨论。探讨了开发者在本地环境中进行配置优化的方法。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="9" data-cat="TECH" data-tags="[&quot;anthropic&quot;, &quot;account&quot;, &quot;security&quot;]">
+  <div class="item-row">
+    <span class="item-idx">09</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://news.ycombinator.com/item?id=51145835" target="_blank" rel="noopener" onclick="event.stopPropagation()">Tell HN: You can&#x27;t ever change your Anthropic email</a></div>
+      <div class="item-title-zh">Anthropic 账号邮箱无法更改</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">TECH</span>
+        <span class="source-time">Hacker News &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="9" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="9" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">anthropic · account · security</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A warning to users that Anthropic accounts do not support email address changes. This platform limitation has caused frustration for users seeking to migrate or update account credentials.</p>
+      <p class="summary-zh">提醒用户 Anthropic 账号不支持更改关联邮箱。这一平台局限性给需要迁移或更新账号信息的开发者带来了不便。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="10" data-cat="FINA" data-tags="[&quot;stock&quot;, &quot;ai&quot;, &quot;finance&quot;, &quot;investment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">10</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981445-thomson-reuters-ai-disruption-fears-cut-stock-in-half-but-its-still-expensive?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Thomson Reuters: AI Disruption Fears Cut The Stock In Half, But It&#x27;s Still Expensive</a></div>
+      <div class="item-title-zh">汤森路透：AI 颠覆担忧使股价腰斩，但估值依然过高</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="10" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="10" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stock · ai · finance · investment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Thomson Reuters faces significant stock price pressure due to investor fears regarding AI disruption. Despite the correction, the company&#x27;s valuation remains expensive compared to historical metrics.</p>
+      <p class="summary-zh">受 AI 行业颠覆性担忧的影响，汤森路透股价遭遇重挫。尽管股价减半，但分析认为其估值水平依然过高。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="11" data-cat="FINA" data-tags="[&quot;stock&quot;, &quot;software&quot;, &quot;finance&quot;, &quot;investment&quot;]">
+  <div class="item-row">
+    <span class="item-idx">11</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981443-my-top-three-software-stocks-in-2027?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">My Top Three Software Stocks In 2027</a></div>
+      <div class="item-title-zh">2027 年我最看好的三只软件股票</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="11" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="11" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">stock · software · finance · investment</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This article highlights three top-performing software stocks expected to lead the market in 2027. It analyzes their competitive advantages and growth potential in the evolving tech landscape.</p>
+      <p class="summary-zh">文章分析了 2027 年最具潜力的三只软件股。重点关注了它们在当前科技环境下的核心竞争力和增长前景。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="12" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;money&quot;, &quot;housing&quot;]">
+  <div class="item-row">
+    <span class="item-idx">12</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.</a></div>
+      <div class="item-title-zh">你的财务状况在同龄人中处于什么水平？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="12" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="12" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · money · housing</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">MarketWatch presents the most popular personal finance stories of the year, focusing on wealth comparison and home ownership. It offers readers a framework to evaluate their financial standing against peers.</p>
+      <p class="summary-zh">MarketWatch 回顾了年度最受关注的理财文章，重点在于房屋买卖与财富水平评估。文章旨在帮助读者客观衡量自己的财务状况。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="13" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;stock&quot;, &quot;amex&quot;, &quot;banking&quot;]">
+  <div class="item-row">
+    <span class="item-idx">13</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981442-american-express-cheap-next-to-mastercard-but-not-so-much-next-to-jpm?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">American Express: Cheap Next To Mastercard But Not So Much Next To JPM</a></div>
+      <div class="item-title-zh">美国运通：相比万事达卡显得便宜，但对比摩根大通则不然</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="13" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="13" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · stock · amex · banking</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The analysis compares the valuation of American Express against financial giants like Mastercard and JPM. It suggests that while Amex appears affordable in some contexts, its valuation is complex relative to peers.</p>
+      <p class="summary-zh">分析对比了美国运通与万事达卡及摩根大通的估值。研究指出，美国运通的相对价格取决于所选择的对比对象。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="14" data-cat="FINA" data-tags="[&quot;housing&quot;, &quot;mortgage&quot;, &quot;finance&quot;, &quot;economy&quot;]">
+  <div class="item-row">
+    <span class="item-idx">14</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.</a></div>
+      <div class="item-title-zh">抵押贷款利率维持在 7% 以上，房市艰难一年</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; just now</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="14" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="14" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">housing · mortgage · finance · economy</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The housing market continues to struggle in 2026 as mortgage rates remain stubbornly above 7%. Expectations for a market reset in 2027 remain pessimistic given current economic conditions.</p>
+      <p class="summary-zh">由于抵押贷款利率持续居高不下，2026 年房地产市场表现低迷。对于 2027 年的市场回暖，前景依然不容乐观。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="15" data-cat="FINA" data-tags="[&quot;ai&quot;, &quot;energy&quot;, &quot;investment&quot;, &quot;stock&quot;]">
+  <div class="item-row">
+    <span class="item-idx">15</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981435-ameren-profit-from-the-ai-boom-without-picking-a-winner?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ameren: Profit From The AI Boom Without Picking A Winner</a></div>
+      <div class="item-title-zh">Ameren：如何在不挑选赢家的情况下从 AI 热潮中获利</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="15" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="15" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">ai · energy · investment · stock</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Ameren is presented as a strategic investment play to benefit from the AI boom via increased electricity demand. This approach avoids the volatility of directly picking individual AI tech winners.</p>
+      <p class="summary-zh">文章建议通过投资 Ameren 等电力公司，间接从 AI 热潮中获利。这种策略旨在捕捉行业增长的红利，同时规避科技股的高波动性。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="16" data-cat="FINA" data-tags="[&quot;gold&quot;, &quot;silver&quot;, &quot;investment&quot;, &quot;finance&quot;]">
+  <div class="item-row">
+    <span class="item-idx">16</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://seekingalpha.com/article/4981444-silver-gold-impermanence-of-things?source=feed_all_articles" target="_blank" rel="noopener" onclick="event.stopPropagation()">Silver, Gold And The Impermanence Of Things</a></div>
+      <div class="item-title-zh">白银、黄金与事物的无常</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">Seeking Alpha &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="16" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="16" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gold · silver · investment · finance</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An exploration of precious metals as a hedge against economic uncertainty and the impermanence of financial assets. It reflects on the role of gold and silver in long-term wealth preservation.</p>
+      <p class="summary-zh">探讨了贵金属在抵御经济不确定性中的作用，并反思了金融资产的易逝性。文章强调了黄金与白银在财富保值方面的价值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="17" data-cat="FINA" data-tags="[&quot;finance&quot;, &quot;investment&quot;, &quot;advice&quot;]">
+  <div class="item-row">
+    <span class="item-idx">17</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?</a></div>
+      <div class="item-title-zh">财务顾问目标收益率达双位数，该怀疑吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">FINA</span>
+        <span class="source-time">MarketWatch &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="17" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="17" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">finance · investment · advice</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An investor questions the realistic nature of double-digit returns promised by their financial adviser. The article examines the risks associated with high-yield portfolio strategies.</p>
+      <p class="summary-zh">投资者对财务顾问提出的两位数预期收益率表示怀疑。文章分析了此类高收益投资组合策略背后的潜在风险。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="18" data-cat="SCI" data-tags="[&quot;scifi&quot;, &quot;literary&quot;, &quot;future&quot;]">
+  <div class="item-row">
+    <span class="item-idx">18</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Until breathing feels good</a></div>
+      <div class="item-title-zh">直到呼吸变得舒适（科幻短文）</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="18" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="18" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">scifi · literary · future</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">This piece explores futuristic scenarios through a narrative lens. It reflects on the human condition amidst technological advancement and environmental change.</p>
+      <p class="summary-zh">本文通过叙事视角探讨了未来情境，反思了科技进步与环境变化下的人类生存状态。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="19" data-cat="SCI" data-tags="[&quot;astronomy&quot;, &quot;eclipse&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">19</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Why the 2027 total solar eclipse will be especially spectacular</a></div>
+      <div class="item-title-zh">为什么 2027 年的日全食将格外壮观</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 5h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="19" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="19" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">astronomy · eclipse · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A total solar eclipse on August 2, 2027, is expected to draw millions of spectators across Spain and North Africa. Astronomers highlight why this specific event is scientifically and visually exceptional.</p>
+      <p class="summary-zh">2027 年 8 月 2 日的日全食预计将吸引数百万观众。天文学家解释了为何此次日全食具有极高的科学与观赏价值。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="20" data-cat="SCI" data-tags="[&quot;tedchiang&quot;, &quot;literature&quot;, &quot;scifi&quot;]">
+  <div class="item-row">
+    <span class="item-idx">20</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605180-read-an-extract-from-stories-of-your-life-and-others-by-ted-chiang/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">Read an extract from Stories of Your Life and Others by Ted Chiang</a></div>
+      <div class="item-title-zh">阅读特德·姜《你一生的故事》选段</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="20" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="20" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">tedchiang · literature · scifi</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">New Scientist highlights a selection from Ted Chiang’s acclaimed short story collection. The excerpt focuses on deep themes of human understanding and existence.</p>
+      <p class="summary-zh">New Scientist 刊登了特德·姜短篇小说集中的精彩选段。内容深度探讨了人类理解力与存在意义等主题。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="21" data-cat="SCI" data-tags="[&quot;chemistry&quot;, &quot;books&quot;, &quot;science&quot;]">
+  <div class="item-row">
+    <span class="item-idx">21</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2604780-the-new-scientist-book-clubs-verdict-on-the-age-of-alchemy-a-fantastic-romp-through-chemistry/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry</a></div>
+      <div class="item-title-zh">《炼金术时代》：一场奇妙的化学历史之旅</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="21" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="21" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">chemistry · books · science</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">The New Scientist Book Club explores Kit Chapman’s history of chemistry. Members praise the book for turning complex historical science into an engaging narrative.</p>
+      <p class="summary-zh">New Scientist 读书俱乐部推荐了基特·查普曼的化学史著作。成员们称赞该书将复杂的科学历史演变成了一段引人入胜的叙事。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="22" data-cat="SCI" data-tags="[&quot;environment&quot;, &quot;pollution&quot;, &quot;dow&quot;]">
+  <div class="item-row">
+    <span class="item-idx">22</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Dow dumped record amount of likely cancer-causing toxin into Mississippi River</a></div>
+      <div class="item-title-zh">陶氏化学向密西西比河排放了创纪录的疑似致癌毒素</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">Hacker News &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="22" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="22" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">environment · pollution · dow</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Reports reveal that Dow Chemical discharged massive amounts of suspected carcinogenic toxins into the Mississippi River. The incident highlights ongoing environmental accountability issues.</p>
+      <p class="summary-zh">报告显示，陶氏化学向密西西比河排放了大量疑似致癌毒素。该事件凸显了工业污染与环境监管的严峻挑战。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="23" data-cat="SCI" data-tags="[&quot;math&quot;, &quot;ai&quot;, &quot;science&quot;, &quot;breakthrough&quot;]">
+  <div class="item-row">
+    <span class="item-idx">23</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">‘Grand unified theory’ of maths may have been partly solved by AI</a></div>
+      <div class="item-title-zh">数学的“大统一理论”可能已部分被 AI 破解</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="23" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="23" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">math · ai · science · breakthrough</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">An anonymous GitHub post claims a breakthrough in the Langlands programme, a fundamental pillar of modern mathematics. If verified, the AI-assisted proof could reshape the entire field.</p>
+      <p class="summary-zh">GitHub 上的一则匿名帖子声称在数学界的“朗兰兹纲领”上取得了突破。若经证实，这一 AI 辅助的证明将彻底改变数学领域。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="24" data-cat="SCI" data-tags="[&quot;environment&quot;, &quot;shipping&quot;, &quot;green&quot;, &quot;denmark&quot;]">
+  <div class="item-row">
+    <span class="item-idx">24</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/" target="_blank" rel="noopener" onclick="event.stopPropagation()">How Copenhagen charts a path forward for clean shipping</a></div>
+      <div class="item-title-zh">哥本哈根如何为清洁航运铺路</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">MIT Tech Review &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="24" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="24" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">environment · shipping · green · denmark</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Denmark is working to mitigate emissions in the shipping industry, which accounts for a significant portion of its total output. The city&#x27;s efforts showcase how innovation can drive green transition.</p>
+      <p class="summary-zh">丹麦正致力于减少航运业的碳排放，该行业占据了其总排放量的较大比例。哥本哈根的努力展示了创新如何推动绿色转型。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="25" data-cat="SCI" data-tags="[&quot;books&quot;, &quot;scifi&quot;, &quot;reading&quot;]">
+  <div class="item-row">
+    <span class="item-idx">25</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener" onclick="event.stopPropagation()">The best new science-fiction books of January 2027</a></div>
+      <div class="item-title-zh">2027 年 1 月份最佳科幻新书推荐</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">SCI</span>
+        <span class="source-time">New Scientist &middot; 1d ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="25" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="25" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">books · scifi · reading</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A curated list of new science fiction releases for January 2027. Highlights include works from renowned authors making their foray into the genre.</p>
+      <p class="summary-zh">推荐了 2027 年 1 月份发布的最佳科幻新书。其中不乏著名作家跨界创作的重磅作品。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="26" data-cat="WORLD" data-tags="[&quot;copyright&quot;, &quot;film&quot;, &quot;culture&quot;]">
+  <div class="item-row">
+    <span class="item-idx">26</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein" target="_blank" rel="noopener" onclick="event.stopPropagation()">Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</a></div>
+      <div class="item-title-zh">贝拉·卢戈西的《德古拉》与波利斯·卡洛夫的《科学怪人》进入公有领域</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">The Verge &middot; 1h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="26" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="26" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">copyright · film · culture</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Iconic 1931 horror films, including &#x27;Dracula&#x27; and &#x27;Frankenstein&#x27;, have officially entered the US public domain. This allows for free use and creative repurposing of these classic works by the general public.</p>
+      <p class="summary-zh">1931 年的经典恐怖片《德古拉》与《科学怪人》正式进入美国公有领域。这意味着大众可以自由使用及二次创作这些作品。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="27" data-cat="WORLD" data-tags="[&quot;lifestyle&quot;, &quot;retirement&quot;, &quot;advice&quot;]">
+  <div class="item-row">
+    <span class="item-idx">27</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories" target="_blank" rel="noopener" onclick="event.stopPropagation()">My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?</a></div>
+      <div class="item-title-zh">丈夫想退休并去日本旅行，让他等待有错吗？</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">MarketWatch &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="27" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="27" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">lifestyle · retirement · advice</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A reader seeks advice on a marital conflict regarding retirement timing and travel plans. The dilemma highlights the tension between differing career stages and personal goals within a marriage.</p>
+      <p class="summary-zh">读者就丈夫希望退休去日本旅游的问题寻求建议。这反映了夫妻双方在退休节奏和生活目标上的矛盾。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="28" data-cat="WORLD" data-tags="[&quot;kashmir&quot;, &quot;disaster&quot;, &quot;news&quot;]">
+  <div class="item-row">
+    <span class="item-idx">28</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">News of Kashmir avalanche did not reach outside world for days, locals tell BBC</a></div>
+      <div class="item-title-zh">克什米尔雪崩新闻数日未传出，当地居民称遭外界遗忘</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 2h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="28" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="28" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">kashmir · disaster · news</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Local villagers in Kashmir report being left to search for survivors alone after a deadly avalanche. Communication networks and road access remained blocked for days, cutting them off from external help.</p>
+      <p class="summary-zh">克什米尔发生雪崩后，由于通讯中断与交通受阻，当地村民在数日内未获任何外部救援。居民称他们被迫独自展开搜救。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="29" data-cat="WORLD" data-tags="[&quot;newyear&quot;, &quot;celebration&quot;, &quot;world&quot;]">
+  <div class="item-row">
+    <span class="item-idx">29</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">In pictures: World rings in new year with spectacular celebrations</a></div>
+      <div class="item-title-zh">全球迎接新年：盛大的庆典影像</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 3h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="29" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="29" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">newyear · celebration · world</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Communities around the world celebrated the start of 2027 with spectacular events. This photo essay captures the joy and diversity of New Year&#x27;s celebrations across different continents.</p>
+      <p class="summary-zh">全球多地以盛大的庆典迎接 2027 年。图片集展示了世界各地民众庆祝新年的欢乐场景与多样风情。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="30" data-cat="WORLD" data-tags="[&quot;gaza&quot;, &quot;israel&quot;, &quot;conflict&quot;]">
+  <div class="item-row">
+    <span class="item-idx">30</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Israeli strikes kill 13 Palestinians in Gaza, rescuers say</a></div>
+      <div class="item-title-zh">以色列袭击加沙导致 13 名巴勒斯坦人死亡</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="30" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="30" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">gaza · israel · conflict</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Following the inauguration of Prime Minister Gadi Eisenkot, Israeli strikes in Gaza have escalated. Rescuers confirm at least 13 casualties as violence continues daily.</p>
+      <p class="summary-zh">在以色列总理加迪·埃森科特上台并誓言终结哈马斯统治后，加沙地带遭遇袭击。救援人员确认此次袭击造成至少 13 名巴勒斯坦人死亡。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="31" data-cat="WORLD" data-tags="[&quot;cuba&quot;, &quot;trump&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">31</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">Raúl Castro says Cuba will &#x27;overcome obstacles&#x27; as Trump says Castros could leave country</a></div>
+      <div class="item-title-zh">劳尔·卡斯特罗称古巴将克服困难，特朗普称卡斯特罗家族可能离开</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 4h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="31" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="31" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">cuba · trump · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">Raúl Castro remains defiant regarding Cuba&#x27;s challenges, while President Trump suggests the Castro family could leave the country. Tensions persist as international pressure mounts.</p>
+      <p class="summary-zh">劳尔·卡斯特罗表示古巴将克服困难，而特朗普总统则声称卡斯特罗家族可能离开该国。美古关系随着国际压力的上升而持续紧张。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="32" data-cat="WORLD" data-tags="[&quot;film&quot;, &quot;recommendation&quot;, &quot;culture&quot;]">
+  <div class="item-row">
+    <span class="item-idx">32</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://sspai.com/post/122079" target="_blank" rel="noopener" onclick="event.stopPropagation()">本周看什么 | 最近值得一看的 9 部作品</a></div>
+      <div class="item-title-zh">本周看什么：近期值得一看的 9 部影视作品</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">少数派 &middot; 6h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="32" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="32" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">film · recommendation · culture</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">A curated list of nine recommended works, including films like &#x27;Dune 3&#x27; and documentaries. It provides a helpful guide for audiences looking for high-quality entertainment this week.</p>
+      <p class="summary-zh">精选了 9 部近期值得观看的影视作品，包括《沙丘 3》及各类纪录片。旨在为观众提供高质量的休闲指南。</p>
+    </div>
+  </div>
+</div>
+<div class="item" data-id="33" data-cat="WORLD" data-tags="[&quot;iran&quot;, &quot;trump&quot;, &quot;politics&quot;]">
+  <div class="item-row">
+    <span class="item-idx">33</span>
+    <div class="item-body">
+      <div class="item-title-en"><a href="https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener" onclick="event.stopPropagation()">&#x27;Nothing imminent&#x27; planned against Iran, Trump says after reports he was weighing strikes</a></div>
+      <div class="item-title-zh">特朗普：对伊朗暂无即刻的打击计划</div>
+      <div class="item-meta-row">
+        <span class="cat-badge">WORLD</span>
+        <span class="source-time">BBC &middot; 9h ago</span>
+        <div class="votes">
+          <button class="vote-btn" data-id="33" data-val="1">&#8593;</button>
+          <button class="vote-btn" data-id="33" data-val="-1">&#8595;</button>
+        </div>
+      </div>
+      <div class="item-tags">iran · trump · politics</div>
+    </div>
+    <span class="expand-arrow">&#9658;</span>
+  </div>
+  <div class="item-summary">
+    <div class="item-summary-inner">
+      <p class="summary-en">President Trump clarifies that there are &#x27;nothing imminent&#x27; regarding strikes against Iran, following reports of heightened tensions. Both sides continue to trade rhetoric over recent events.</p>
+      <p class="summary-zh">针对打击伊朗的传闻，特朗普总统表示目前没有即刻的行动计划。双方就近期事件继续展开言语博弈。</p>
+    </div>
+  </div>
+</div>
+      </div>
+    </main>
+
+    <!-- RIGHT: archive + inferred prefs + status -->
+    <aside class="col-right">
+      <div class="col-right-top">
+        <div class="sidebar-hdr">archive</div>
+        <div class="archive-list">
+          <a class="archive-date" href="/archive/2026-12-31.html">2026-12-31</a>
+<a class="archive-date" href="/archive/2026-12-30.html">2026-12-30</a>
+<a class="archive-date" href="/archive/2026-12-29.html">2026-12-29</a>
+<a class="archive-date" href="/archive/2026-12-28.html">2026-12-28</a>
+<a class="archive-date" href="/archive/2026-12-27.html">2026-12-27</a>
+<a class="archive-date" href="/archive/2026-12-26.html">2026-12-26</a>
+<a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+
+        </div>
+      </div>
+      <div class="prefs-panel">
+        <div class="prefs-body" id="prefs-desktop"></div>
+      </div>
+      <div class="status-bar">
+        <div class="c-accent">&#10003; done</div>
+        <div class="c-dim">33 fetched</div>
+        <div class="c-dim">next ~24h</div>
+        <div class="c-dim">15:30 UTC</div>
+      </div>
+    </aside>
+
+  </div><!-- /.columns -->
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav">
+    <button id="btn-archive">archive</button>
+    <button id="btn-prefs">prefs</button>
+  </nav>
+</div><!-- /#app -->
+
+<!-- Mobile bottom sheets (fixed, outside #app) -->
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet-archive">
+  <div class="sheet-hdr">
+    <span class="sheet-title">archive</span>
+    <button class="sheet-close" data-sheet="archive">&#215;</button>
+  </div>
+  <div class="sheet-body archive-list">
+    <a class="archive-date" href="/archive/2026-12-31.html">2026-12-31</a>
+<a class="archive-date" href="/archive/2026-12-30.html">2026-12-30</a>
+<a class="archive-date" href="/archive/2026-12-29.html">2026-12-29</a>
+<a class="archive-date" href="/archive/2026-12-28.html">2026-12-28</a>
+<a class="archive-date" href="/archive/2026-12-27.html">2026-12-27</a>
+<a class="archive-date" href="/archive/2026-12-26.html">2026-12-26</a>
+<a class="archive-date" href="/archive/2026-12-25.html">2026-12-25</a>
+<a class="archive-date" href="/archive/2026-12-24.html">2026-12-24</a>
+<a class="archive-date" href="/archive/2026-12-23.html">2026-12-23</a>
+<a class="archive-date" href="/archive/2026-12-22.html">2026-12-22</a>
+<a class="archive-date" href="/archive/2026-12-20.html">2026-12-20</a>
+<a class="archive-date" href="/archive/2026-12-19.html">2026-12-19</a>
+<a class="archive-date" href="/archive/2026-12-18.html">2026-12-18</a>
+<a class="archive-date" href="/archive/2026-12-17.html">2026-12-17</a>
+
+  </div>
+</div>
+<div class="sheet" id="sheet-prefs">
+  <div class="sheet-hdr">
+    <span class="sheet-title">preferences</span>
+    <button class="sheet-close" data-sheet="prefs">&#215;</button>
+  </div>
+  <div class="sheet-body prefs-body" id="prefs-mobile"></div>
+</div>
+
+<script>
+var SUPA_URL='https://namqxbtzdzrenejhrawo.supabase.co';
+var SUPA_KEY='sb_publishable_0wxHDZhA-0iNjhJJ2vytMQ_IUMVHs0j';
+var TODAY='2027-01-01';
+</script>
+<script src="/assets/app.js"></script>
+</body>
+</html>
